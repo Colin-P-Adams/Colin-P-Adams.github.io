@@ -23,13 +23,14 @@ main:
 # Money and Banking online textbook (left sidebar on /money-and-banking/ pages)
 money-and-banking:
   - title: "Money and Banking"
+    class: "book-title"
     children:
-      - title: "Book Home"
+      - title: "Contents"
         url: /money-and-banking/
       - title: "All Practice Problems"
         url: /money-and-banking/practice-problems/
 
-  - title: "Part I: Macroeconomics and Monetary Policy"
+  - title: "Part I<br>Macroeconomics and Monetary Policy"
     children:
       - title: "1. Money and Markets"
         url: /money-and-banking/money-and-markets/
@@ -44,7 +45,7 @@ money-and-banking:
       - title: "6. The Federal Funds Market"
         url: /money-and-banking/federal-funds-market/
 
-  - title: "Part II: Financial Markets"
+  - title: "Part II<br>Financial Markets"
     children:
       - title: "7. Time Value of Money"
         url: /money-and-banking/time-value-of-money/
@@ -57,7 +58,7 @@ money-and-banking:
       - title: "11. Active vs Passive Investing"
         url: /money-and-banking/active-vs-passive-investing/
 
-  - title: "Part III: New Topics in Finance"
+  - title: "Part III<br>New Topics in Finance"
     children:
       - title: "12. Prediction Markets"
         url: /money-and-banking/prediction-markets/

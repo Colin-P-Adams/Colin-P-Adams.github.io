@@ -16,21 +16,21 @@ Classical economists describe the whole economy with a model that looks a lot li
 
 <figure><img src="/images/money-and-banking/classical-economics/ad-sras.svg" alt="Aggregate demand and short-run aggregate supply. The downward-sloping AD curve and the upward-sloping SRAS curve cross at CPI star and Y star."></figure>
 
-### Short-Run Aggregate Supply
+### Short-Run Aggregate Supply (SRAS)
 
-**Short-Run Aggregate Supply (SRAS)** is the total quantity of goods and services that firms are willing to produce at each price level. It asks: how does production in the short run change when CPI changes? SRAS slopes upward for three reasons.
+How does production in the short run change when CPI changes? SRAS answers this question: it is the total quantity of goods and services that firms are willing to produce at each price level. SRAS slopes upward for three reasons.
 
 1. **Sticky Wage Theory**: if prices go up, wages take time to adjust because of contracts and slow renegotiation. Firms sell their goods for more but pay their workers the same, so profit margins increase and firms produce more.
 2. **Sticky Price Theory**: when average prices go up, some prices do not. Consumers buy more of the goods whose prices stayed the same, so those firms produce more.
 3. **Misconceptions Theory**: when prices increase, firms may confuse this with an increase in demand for their own product, even though all prices increased. Thinking their product is more popular, they produce more.
 
-### Aggregate Demand
+### Aggregate Demand (AD)
 
-**Aggregate Demand (AD)** is the total quantity of goods and services in the economy that people want to buy. AD slopes downward: when CPI increases, each dollar buys less, so people buy fewer goods and services.
+The buyers' side of the economy is AD: the total quantity of goods and services in the economy that people want to buy. AD slopes downward: when CPI increases, each dollar buys less, so people buy fewer goods and services.
 
-### Long-Run Aggregate Supply
+### Long-Run Aggregate Supply (LRAS)
 
-**Long-Run Aggregate Supply (LRAS)** is the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted. It asks a different question than SRAS: when CPI changes, what will *eventually* happen to production?
+SRAS only describes the short run. To ask what will *eventually* happen to production when CPI changes, we use LRAS: the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted.
 
 Any change has a short-run effect and a long-run effect. Suppose you fail the first exam. In the short run, you feel sad, mad, and maybe consider dropping the class. In the long run, will failing that exam affect you when you are 50? Maybe, but probably not. Short-run effects happen immediately. Long-run effects are what remain once you have adjusted to the change.
 

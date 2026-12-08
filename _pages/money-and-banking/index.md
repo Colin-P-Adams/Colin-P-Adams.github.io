@@ -3,7 +3,7 @@ title: "Money and Banking"
 permalink: /money-and-banking/
 ---
 
-A free online textbook for my *Money and Banking* course at Georgia College & State University. Each chapter explains the material from class, defines its key terms, and ends with practice problems. Click **Show answer** under any problem to check your work.
+These pages are a work in progress. I am building them to help students in my *Money and Banking* course at Georgia College & State University, and I add chapters as they are finished.
 
 All of the practice problems are also collected on one page: [All Practice Problems](/money-and-banking/practice-problems/).
 
