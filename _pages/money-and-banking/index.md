@@ -1,13 +1,13 @@
 ---
-title: "Money and Banking"
+title: "Table of Contents"
 permalink: /money-and-banking/
 ---
 
-These pages are a work in progress. I am building them to help students in my *Money and Banking* course at Georgia College & State University, and I add chapters as they are finished.
+<div class="contents-list" markdown="1">
 
-All of the practice problems are also collected on one page: [All Practice Problems](/money-and-banking/practice-problems/).
+- [Prologue](/money-and-banking/prologue/)
 
-## Part I: Macroeconomics and Monetary Policy
+## Part I: Macroeconomics
 
 - [Chapter 1: Money and Markets](/money-and-banking/money-and-markets/)
 - [Chapter 2: Classical Economics](/money-and-banking/classical-economics/)
@@ -28,3 +28,9 @@ All of the practice problems are also collected on one page: [All Practice Probl
 
 - [Chapter 12: Prediction Markets](/money-and-banking/prediction-markets/)
 - [Chapter 13: Cryptocurrency](/money-and-banking/cryptocurrency/)
+
+## Practice Problems
+
+- [All Practice Problems](/money-and-banking/practice-problems/)
+
+</div>

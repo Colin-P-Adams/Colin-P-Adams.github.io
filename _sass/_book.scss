@@ -254,3 +254,35 @@ details.collapsible-box > summary::before {
 details.collapsible-box[open] > summary::before {
   content: "\25BE\00a0";
 }
+
+/* Table of Contents page: chapter links styled like the sidebar, no bullets */
+.book .contents-list {
+  ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: $primary-color;
+    text-decoration: underline;
+  }
+}
+
+/* "On This Page": only the current section's subsections are shown */
+.book .toc__menu > li > ul {
+  display: none;
+}
+
+.book .toc__menu > li.toc-open > ul {
+  display: block;
+}

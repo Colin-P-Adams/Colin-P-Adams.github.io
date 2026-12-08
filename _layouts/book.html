@@ -42,6 +42,11 @@ layout: single
       if (next === current) return;
       if (current) current.classList.remove('toc-active');
       current = next; if (current) current.classList.add('toc-active');
+      /* Expand only the section that holds the current heading */
+      var top = current && current.closest('.toc__menu > li');
+      document.querySelectorAll('.book .toc__menu > li').forEach(function (li) {
+        li.classList.toggle('toc-open', li === top);
+      });
     }
     window.addEventListener('scroll', update, { passive: true });
     update();

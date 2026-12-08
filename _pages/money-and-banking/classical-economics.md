@@ -16,21 +16,21 @@ Classical economists describe the whole economy with a model that looks a lot li
 
 <figure><img src="/images/money-and-banking/classical-economics/ad-sras.svg" alt="Aggregate demand and short-run aggregate supply. The downward-sloping AD curve and the upward-sloping SRAS curve cross at CPI star and Y star."></figure>
 
-### Short-Run Aggregate Supply (SRAS)
+### Short-Run Aggregate Supply
 
-How does production in the short run change when CPI changes? SRAS answers this question: it is the total quantity of goods and services that firms are willing to produce at each price level. SRAS slopes upward for three reasons.
+**Short-Run Aggregate Supply (SRAS)** is the total quantity of goods and services that firms are willing to produce at each price level. It asks: how does production in the short run change when CPI changes? SRAS slopes upward for three reasons.
 
 1. **Sticky Wage Theory**: if prices go up, wages take time to adjust because of contracts and slow renegotiation. Firms sell their goods for more but pay their workers the same, so profit margins increase and firms produce more.
 2. **Sticky Price Theory**: when average prices go up, some prices do not. Consumers buy more of the goods whose prices stayed the same, so those firms produce more.
 3. **Misconceptions Theory**: when prices increase, firms may confuse this with an increase in demand for their own product, even though all prices increased. Thinking their product is more popular, they produce more.
 
-### Aggregate Demand (AD)
+### Aggregate Demand
 
-The buyers' side of the economy is AD: the total quantity of goods and services in the economy that people want to buy. AD slopes downward: when CPI increases, each dollar buys less, so people buy fewer goods and services.
+**Aggregate Demand (AD)** is the total quantity of goods and services in the economy that people want to buy. AD slopes downward: when CPI increases, each dollar buys less, so people buy fewer goods and services.
 
-### Long-Run Aggregate Supply (LRAS)
+### Long-Run Aggregate Supply
 
-SRAS only describes the short run. To ask what will *eventually* happen to production when CPI changes, we use LRAS: the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted.
+**Long-Run Aggregate Supply (LRAS)** is the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted. It asks a different question than SRAS: when CPI changes, what will *eventually* happen to production?
 
 Any change has a short-run effect and a long-run effect. Suppose you fail the first exam. In the short run, you feel sad, mad, and maybe consider dropping the class. In the long run, will failing that exam affect you when you are 50? Maybe, but probably not. Short-run effects happen immediately. Long-run effects are what remain once you have adjusted to the change.
 
@@ -103,16 +103,21 @@ Whether the economy starts in a recessionary gap or an inflationary gap, SRAS sh
 
 The economy only fixes itself if four things are true.
 
-1. **Wages are flexible**, so that wages can adjust during inflationary and recessionary gaps.
-2. **Prices are flexible**, so that CPI can freely increase or decrease.
-3. **People are rational.** Being **rational** means making decisions at the margin, only doing things when the marginal benefit is greater than the marginal cost.
-4. **Say's Law**: "Supply creates demand."
+### Wages Are Flexible
 
-The first three are straightforward. Say's Law needs more explanation.
+Wages must be able to adjust during inflationary and recessionary gaps. The whole chain reaction starts with wages falling when unemployment is high and rising when unemployment is low.
+
+### Prices Are Flexible
+
+CPI must be able to freely increase or decrease, so the economy can move along AD as SRAS shifts.
+
+### People Are Rational
+
+Being **rational** means making decisions at the margin, only doing things when the marginal benefit is greater than the marginal cost. Rational firms hire more workers when wages fall, and rational workers accept those jobs.
 
 ### Say's Law
 
-Say's Law is *not* saying that if you produce something, someone will buy it. To see what it does say, ask why you work or want to earn money. The answer is to consume! Suppose I earned $100. I can do two things with it.
+**Say's Law**: "Supply creates demand." Say's Law is *not* saying that if you produce something, someone will buy it. To see what it does say, ask why you work or want to earn money. The answer is to consume! Suppose I earned $100. I can do two things with it.
 
 1. **Spend the $100.** If people always spend all of their money, then supply creates demand: producing something of value leads to consumption. This is why we shifted the SRAS curve, not the AD curve, to "fix" the economy. The extra production creates its own demand.
 2. **Save the $100.** What happens then depends on where I save it.
@@ -125,16 +130,26 @@ As long as money saved gets spent by someone, production equals consumption, whe
 
 The economy might not "fix" itself if the assumptions of classical economics aren't true. Each assumption has reasons it may fail.
 
-1. **Wages may not be flexible.**
-   - A minimum wage that binds keeps wages from falling during a recessionary gap.
-   - Some firms pay **efficiency wages**: when a business pays more than the minimum amount the employee will accept. When the wage is set above equilibrium, more people want to work ($$Q^S$$) than firms want to hire ($$Q^D$$), and the wage does not fall to fix it.
+### Wages May Not Be Flexible
 
-   <figure><img src="/images/money-and-banking/classical-economics/labor-market-efficiency-wage.svg" alt="Labor market with the wage set above equilibrium. At that wage, the quantity of labor demanded Q D is less than the quantity supplied Q S."></figure>
-2. **Prices may not be flexible.** Firms face **menu costs**: the cost to change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly.
-3. **People may not be rational.** Keynes said people had "animal spirits," and their behavior is unpredictable.
-4. **Say's Law may not hold.** Financial markets don't operate perfectly all the time, and some money we save is not spent, so production does not equal consumption. Suppose I save $100 in the bank, but maybe only $90 of it is spent. Banks have to keep some of the money in case I want my $100 back. In that case, saving leads to less spending than spending would, and saving is worse for the economy. Does this actually happen? Is there money left over at banks? Yes! The market for loanable funds operates in a surplus, and the difference is held as reserves.
+- A minimum wage that binds keeps wages from falling during a recessionary gap.
+- Some firms pay **efficiency wages**: when a business pays more than the minimum amount the employee will accept. When the wage is set above equilibrium, more people want to work ($$Q^S$$) than firms want to hire ($$Q^D$$), and the wage does not fall to fix it.
 
-   <figure><img src="/images/money-and-banking/classical-economics/loanable-funds-reserves.svg" alt="Loanable funds market in a surplus. At the interest rate I star, the quantity demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled reserves."></figure>
+<figure><img src="/images/money-and-banking/classical-economics/labor-market-efficiency-wage.svg" alt="Labor market with the wage set above equilibrium. At that wage, the quantity of labor demanded Q D is less than the quantity supplied Q S."></figure>
+
+### Prices May Not Be Flexible
+
+Firms face **menu costs**: the cost to change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly.
+
+### People May Not Be Rational
+
+Keynes said people had "animal spirits," and their behavior is unpredictable.
+
+### Say's Law May Not Hold
+
+Financial markets don't operate perfectly all the time, and some money we save is not spent, so production does not equal consumption. Suppose I save $100 in the bank, but maybe only $90 of it is spent. Banks have to keep some of the money in case I want my $100 back. In that case, saving leads to less spending than spending would, and saving is worse for the economy. Does this actually happen? Is there money left over at banks? Yes! The market for loanable funds operates in a surplus, and the difference is held as reserves.
+
+<figure><img src="/images/money-and-banking/classical-economics/loanable-funds-reserves.svg" alt="Loanable funds market in a surplus. At the interest rate I star, the quantity demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled reserves."></figure>
 
 When these assumptions fail, the economy may not fix itself, or may take a very long time to. That is the starting point for the second mainstream view of macroeconomics in [Chapter 3: Keynesian Economics](/money-and-banking/keynesian-economics/).
 
