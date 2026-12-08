@@ -296,3 +296,22 @@ details.collapsible-box[open] > summary::before {
     margin-right: -1.5em;
   }
 }
+
+/* Long equations scroll sideways instead of spilling past the text column. */
+.book mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+/* Phones: a long inline formula scrolls sideways instead of widening the page. */
+@media screen and (max-width: 600px) {
+  .book mjx-container:not([display="true"]) {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    vertical-align: middle;
+    padding: 2px 0;
+  }
+}

@@ -7,7 +7,8 @@ for f in *.tikz; do
   n="${f%.tikz}"
   cat > _tmp.tex <<EOF
 \documentclass[tikz,border=6pt]{standalone}
-\usepackage{amsmath}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{positioning,trees}
 \begin{document}
 \input{$f}
 \end{document}

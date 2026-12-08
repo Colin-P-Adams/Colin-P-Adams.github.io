@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.01]
+            \node[font=\bfseries] at (250,490) {Yield Curve};
+            \draw[->] (0,0) -- (0,500) node[above] {Yield (\%)};
+            \draw[->] (0,0) -- (500,0) node[right] {Time to Maturity};
+            
+            \draw[thick, dotted] (50,150) .. controls (163.3,197.6) and (276.7,291.4) .. (390,431.5);
+            \node[right] at (390,431.5) {\textbf{YC}};
+            
+            \draw[thick] (50,150) .. controls (163.3,165.0) and (276.7,195.3) .. (390,241.1);
+            \node[right] at (390,241.1) {\textbf{YC$'$}};
+            
+            \draw[thick, dashed] (50,150) -- (420,150);
+            \node[right] at (420,150) {Expectations};
+            
+            \draw[dashed] (0,330) -- (300,330) -- (300,0);
+            \draw[dashed] (0,208) -- (300,208);
+            \draw[dashed] (0,150) -- (50,150) -- (50,0);
+            
+            \node[left] at (0,150) {3.0\%};
+            \node[left] at (0,208) {3.8\%};
+            \node[left] at (0,330) {5.5\%};
+            \node[below] at (50,0) {1 yr};
+            \node[below] at (300,0) {5 yr};
+        
+\end{tikzpicture}
