@@ -1,0 +1,248 @@
+/* ==========================================================================
+   MONEY AND BANKING ONLINE TEXTBOOK (/money-and-banking/ pages)
+   ========================================================================== */
+
+/* Left sidebar: chapter list (dark text instead of the header's white links) */
+.sidebar .nav__list {
+  font-size: 1rem;
+
+  a {
+    color: $text-color !important;
+    font-family: $sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    padding: 0.2em 0;
+  }
+
+  a:hover {
+    color: $primary-color !important;
+    text-decoration: underline;
+  }
+
+  .active,
+  .active:hover {
+    margin-left: 0;
+    padding: 0.2em 0.5em;
+    color: #fff !important;
+    background: $primary-color;
+    text-decoration: none;
+  }
+
+  li {
+    line-height: 1.35;
+  }
+
+  ul ul {
+    margin-left: 0;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .nav__sub-title {
+    margin: 0.75rem 0 0.25rem;
+    padding: 0.25rem 0;
+    color: $text-color;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+}
+
+/* Right sidebar: "On This Page" box. On wide screens the chapter text and the
+   box sit in two columns, and the box stays on screen while scrolling. On
+   narrower screens the box sits above the chapter text. */
+.book .sidebar__right {
+  float: none;
+  width: auto;
+  margin: 0 0 1.5em;
+
+  .toc {
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .toc__menu a.toc-active {
+    color: #000;
+    background: $lighter-gray;
+    box-shadow: inset 3px 0 0 $primary-color;
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .book {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    column-gap: 2.5em;
+    margin-right: -200px;
+
+    > * {
+      grid-column: 1;
+    }
+
+    > .sidebar__right {
+      grid-column: 2;
+      grid-row: 1 / span 999;
+      margin: 0;
+
+      .toc {
+        position: sticky;
+        top: 90px;
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+      }
+    }
+  }
+}
+
+/* Figures */
+.book figure {
+  display: block;
+  margin: 1.5em 0;
+  text-align: center;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  &.pair {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+
+    img {
+      max-width: 340px;
+      flex: 1 1 260px;
+    }
+  }
+}
+
+/* Practice problems */
+.book .problem {
+  margin-bottom: 1.75em;
+
+  > p:first-child strong:first-child {
+    margin-right: 0.25em;
+  }
+}
+
+.book ol.parts {
+  list-style: none;
+  counter-reset: part;
+  margin-left: 1.5em;
+  padding-left: 0;
+
+  > li {
+    counter-increment: part;
+    position: relative;
+    line-height: 1.5;
+    margin-bottom: 0.35em;
+
+    &::before {
+      content: "(" counter(part, lower-alpha) ")";
+      position: absolute;
+      left: -1.75em;
+    }
+  }
+}
+
+/* "Show answer" toggle: same look as the abstract toggle on the research page */
+details.answer-toggle {
+  margin: 0.25em 0 0.5em;
+
+  > summary {
+    cursor: pointer;
+    color: $primary-color;
+    font-weight: bold;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    outline: none;
+  }
+
+  > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  > summary::before {
+    content: "\25B8";
+    display: inline-block;
+    color: #666;
+  }
+
+  &[open] > summary::before {
+    content: "\25BE";
+  }
+
+  > .answer {
+    margin-top: 0.5em;
+    padding: 0.75em 1em;
+    border-left: 3px solid $border-color;
+    background: #fafafa;
+  }
+}
+
+/* Key terms */
+.book .key-terms p {
+  margin: 0 0 0.6em;
+  line-height: 1.5;
+}
+
+details.answer-toggle .when-open { display: none; }
+details.answer-toggle[open] .when-open { display: inline; }
+details.answer-toggle[open] .when-closed { display: none; }
+
+/* Collapsible boxes (chapter list and "On This Page"). They are always open on
+   wide screens and start closed on phones, so the chapter text comes first. */
+details.collapsible-box > summary {
+  display: none;
+}
+
+@media screen and (max-width: 1099px) {
+  .book .sidebar__right details.collapsible-box > summary {
+    display: block;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    font-family: $sans-serif;
+    font-weight: bold;
+    background: $primary-color;
+    border-radius: $border-radius;
+  }
+
+  .book .sidebar__right details.collapsible-box[open] > summary {
+    border-radius: $border-radius $border-radius 0 0;
+  }
+
+  .book .sidebar__right details.collapsible-box .toc .nav__title {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .sidebar .nav__list details.collapsible-box > summary {
+    display: block;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    font-family: $sans-serif;
+    font-weight: bold;
+    background: $primary-color;
+    border-radius: $border-radius;
+  }
+}
+
+details.collapsible-box > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.collapsible-box > summary::before {
+  content: "\25B8\00a0";
+}
+
+details.collapsible-box[open] > summary::before {
+  content: "\25BE\00a0";
+}

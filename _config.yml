@@ -247,6 +247,16 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Money and Banking online textbook
+  - scope:
+      path: "_pages/money-and-banking"
+      type: pages
+    values:
+      layout: book
+      author_profile: false
+      sitemap: false
+      sidebar:
+        nav: "money-and-banking"
   # _teaching
   - scope:
       path: ""

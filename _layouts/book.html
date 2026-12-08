@@ -1,0 +1,49 @@
+---
+layout: single
+---
+{% comment %}
+  Layout for the Money and Banking online textbook (/money-and-banking/ pages).
+  Left sidebar: chapter list (set in _config.yml defaults). Right sidebar: the
+  "On This Page" box, which each page adds with {% raw %}{% include toc %}{% endraw %}.
+{% endcomment %}
+<div class="book">
+{{ content }}
+</div>
+<script>
+  // Phones: start the chapter list and "On This Page" boxes closed.
+  (function () {
+    if (window.innerWidth < 1100) {
+      document.querySelectorAll('.book .sidebar__right details.collapsible-box')
+        .forEach(function (d) { d.open = false; });
+    }
+    if (window.innerWidth < 1024) {
+      document.querySelectorAll('.sidebar .nav__list details.collapsible-box')
+        .forEach(function (d) { d.open = false; });
+    }
+  })();
+</script>
+<script>
+  // Highlight the "On This Page" entry for the section currently on screen.
+  (function () {
+    var links = document.querySelectorAll('.book .toc__menu a');
+    if (!links.length) return;
+    var map = {};
+    links.forEach(function (a) { map[decodeURIComponent(a.hash.slice(1))] = a; });
+    var headings = Array.prototype.filter.call(
+      document.querySelectorAll('.book h2[id], .book h3[id]'),
+      function (h) { return map[h.id]; });
+    var current = null;
+    function update() {
+      var best = headings[0];
+      headings.forEach(function (h) {
+        if (h.getBoundingClientRect().top < window.innerHeight * 0.3) best = h;
+      });
+      var next = best && map[best.id];
+      if (next === current) return;
+      if (current) current.classList.remove('toc-active');
+      current = next; if (current) current.classList.add('toc-active');
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>

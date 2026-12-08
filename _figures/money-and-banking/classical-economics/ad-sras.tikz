@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.01]
+% Axes
+\draw[thick,->] (0,0) -- (0,500) node[above] {CPI};
+\draw[thick,->] (0,0) -- (500,0) node[right] {RGDP};
+% Demand line: downward-sloping, slope = -1
+\draw[thick] (50,450) -- (450,50);
+% Supply line: upward-sloping, slope = +1
+\draw[thick] (50,50) -- (450,450);
+% Equilibrium point
+\filldraw[black] (250,250) circle (6pt);
+% Dashed lines from equilibrium to both axes
+\draw[dashed, thick] (250,250) -- (250,0);
+\draw[dashed, thick] (250,250) -- (0,250);
+% Curve labels
+\node[font=\bfseries] at (470,450) {SRAS};
+\node[font=\bfseries] at (470,50) {AD};
+% Axis labels
+\node[left] at (0,250) {$CPI^*$};
+\node[below] at (250,0) {$Y^*$};
+\end{tikzpicture}

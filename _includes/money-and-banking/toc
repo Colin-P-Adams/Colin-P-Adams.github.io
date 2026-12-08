@@ -1,0 +1,10 @@
+<aside class="sidebar__right">
+<details class="collapsible-box" open>
+<summary>On This Page</summary>
+<nav class="toc" markdown="1">
+<header><h4 class="nav__title"><i class="fa fa-file-text"></i> On This Page</h4></header>
+*  Auto generated table of contents
+{:toc .toc__menu}
+</nav>
+</details>
+</aside>

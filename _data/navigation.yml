@@ -19,3 +19,47 @@ main:
 
   - title: "Contact"
     url: /contact/ 
+
+# Money and Banking online textbook (left sidebar on /money-and-banking/ pages)
+money-and-banking:
+  - title: "Money and Banking"
+    children:
+      - title: "Book Home"
+        url: /money-and-banking/
+      - title: "All Practice Problems"
+        url: /money-and-banking/practice-problems/
+
+  - title: "Part I: Macroeconomics and Monetary Policy"
+    children:
+      - title: "1. Money and Markets"
+        url: /money-and-banking/money-and-markets/
+      - title: "2. Classical Economics"
+        url: /money-and-banking/classical-economics/
+      - title: "3. Keynesian Economics"
+        url: /money-and-banking/keynesian-economics/
+      - title: "4. The Federal Reserve and the Money Supply"
+        url: /money-and-banking/federal-reserve-and-money-supply/
+      - title: "5. Monetary Policy"
+        url: /money-and-banking/monetary-policy/
+      - title: "6. The Federal Funds Market"
+        url: /money-and-banking/federal-funds-market/
+
+  - title: "Part II: Financial Markets"
+    children:
+      - title: "7. Time Value of Money"
+        url: /money-and-banking/time-value-of-money/
+      - title: "8. Bonds"
+        url: /money-and-banking/bonds/
+      - title: "9. The Yield Curve"
+        url: /money-and-banking/yield-curve/
+      - title: "10. Stocks"
+        url: /money-and-banking/stocks/
+      - title: "11. Active vs Passive Investing"
+        url: /money-and-banking/active-vs-passive-investing/
+
+  - title: "Part III: New Topics in Finance"
+    children:
+      - title: "12. Prediction Markets"
+        url: /money-and-banking/prediction-markets/
+      - title: "13. Cryptocurrency"
+        url: /money-and-banking/cryptocurrency/
