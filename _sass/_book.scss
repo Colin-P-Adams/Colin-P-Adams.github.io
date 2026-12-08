@@ -286,3 +286,13 @@ details.collapsible-box[open] > summary::before {
 .book .toc__menu > li.toc-open > ul {
   display: block;
 }
+
+/* Wide monitors: a little more space between the chapter list and the text.
+   The middle column keeps its width; it shifts right as a block. Phones and
+   smaller screens are unchanged. */
+@media screen and (min-width: 1400px) {
+  .page__inner-wrap:has(.book) {
+    margin-left: 1.5em;
+    margin-right: -1.5em;
+  }
+}
