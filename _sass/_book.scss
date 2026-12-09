@@ -387,3 +387,12 @@ details.collapsible-box[open] > summary::before {
     text-decoration: underline;
   }
 }
+
+/* The theme renders the left sidebar on its own layer (translate3d), which on
+   Windows draws its text thinner. Do the same for the "On This Page" box and the
+   hover panel so their text looks identical to the chapter list. */
+.book .sidebar__right > details,
+.toc-flyout {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}

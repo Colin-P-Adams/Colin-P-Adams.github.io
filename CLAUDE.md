@@ -6,6 +6,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 ## Colin's rules (always follow)
 
+0. **Keep this file up to date.** Whenever a significant change is made (a new rule or preference from Colin, a new
+   chapter, a change to how the book is built or laid out, a new tool or gotcha), update this file in the same commit.
 1. **Writing style:** no em dashes anywhere. Concise, direct, confident. No filler, no redundancy between sections.
 2. **Show before changing the look.** For any visual or layout change, build locally and send preview screenshots
    (before and after) first, then publish once Colin says yes. Number your options and thoughts.
@@ -81,6 +83,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
   (use `scale=0.02` and halve the numbers if more room is needed). In the page:
   `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="map"` for wider
   figures).
+- **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
+  text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look
+  identical. Both use 0.85rem.
 - **Teaching page** (`_pages/teaching.html`): Money and Banking shows Syllabus | Materials | Textbook.
 
 ## How to work
