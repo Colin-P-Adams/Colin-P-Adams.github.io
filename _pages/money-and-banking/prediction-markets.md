@@ -71,7 +71,7 @@ $$
 \text{Kalshi's Fee} = 0.07 \times 200 \times 0.58 \times (1 - 0.58) = \$3.4104 \approx \$3.42
 $$
 
-Kalshi always rounds up. Fees are highest on contracts priced near $0.50 and fall as the price nears $0 or $1. Since platforms earn their money on every trade, they don't care who wins. What they want is trading volume.
+Fees always round up. Fees are highest on contracts priced near $0.50 and fall as the price nears $0 or $1, so a trade at $0.25 per contract will have the same fee as one at $0.75 as long as it includes the same number of contracts. Since platforms earn their money on every trade, they don't care who wins. Their goal is to maximize trading volume.
 
 ## Pricing Contracts
 
