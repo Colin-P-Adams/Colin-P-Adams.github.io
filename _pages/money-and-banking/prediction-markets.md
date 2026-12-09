@@ -36,18 +36,7 @@ Compare this to traditional sports betting, either in person at a casino or thro
 
 ### Event Contracts vs Other Assets
 
-It helps to compare a derivative to the asset underneath it.
-
-| <span class="visually-hidden">Feature</span> | Underlying Asset | Derivative |
-|:---|:---|:---|
-| What you buy | A share of an S&P 500 index fund | A contract that pays $1 if the S&P 500 closes above 7,800 on Friday |
-| What you own | A small piece of 500 companies | A claim to $1 if the event happens |
-| Underlying asset | Itself | The S&P 500 |
-| Value comes from | The 500 companies' future profits | The level of the S&P 500 |
-| If the S&P 500 rises | You gain | The contract is more likely to pay, so its price rises |
-| Regulated by | SEC | CFTC |
-
-Event contracts are also related to **futures contracts**, which we will see again when we talk about **hedging**.
+Event contracts are closely related to **futures contracts**, which we will see again when we talk about **hedging**.
 
 | <span class="visually-hidden">Feature</span> | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
@@ -163,7 +152,6 @@ Now consider the same contract, but new data shows the unemployment rate increas
 
 The price decreases to match the new beliefs, and again the change in quantity is ambiguous.
 
-Here is one more. Consider Yes contracts on "Will a major regional bank fail this year?" One afternoon, a regional bank announces large losses on its bond holdings, and its depositors begin withdrawing their money. A bank run makes it more likely the bank fails, so traders believe a failure is more likely ($$b$$ increases). More traders think the contract is underpriced, so demand increases, and fewer think it is overpriced, so supply decreases. Just like the first graph above, the price and implied probability increase, and the change in quantity is ambiguous.
 
 ### First Movers and Market Makers
 
@@ -187,12 +175,9 @@ The title describes the question, but the rules are the contract. Take "Will the
 
 **Resolution Risk** is the risk that a contract resolves differently from what actually happened, causing it to pay out incorrectly. Most resolutions are straightforward: who wins a game or an election, whether a major event happens on or before a certain day, or whether an asset reaches a certain price. Others are much harder.
 
-- **Will it be above X degrees in NYC today?** It can be different temperatures in different parts of the city.
 - **Will there be a ceasefire?** What counts as a ceasefire? What if it is broken the following day?
 - **Will the Chair of the Fed say "recession" at their next press conference?** Does "recessionary" count?
 - **Will the unemployment rate be above 4.5% on this date?** The BLS issues initial unemployment numbers, then revises them as more data becomes available.
-- **What if the person the contract is about dies before the end date?** Should the contract be void, or paid as if the event didn't happen?
-- **Will X wear a suit before July?** What counts as a suit? A contract like this on Ukrainian President Zelensky gathered $237 million in trading volume in 2025. It was originally decided as Yes, then disputed. The suit's designer and many news outlets called it a suit, but the contract resolved No, since an earlier contract on a Zelensky suit had already set the precedent that a suit requires a tie.
 
 Let $$e$$ be the probability that a contract resolves incorrectly. A Yes contract pays $1 if the event happens and resolves correctly, or if the event doesn't happen but resolves incorrectly.
 
@@ -217,16 +202,6 @@ $$
 E[\text{Payoff of Yes}] &= 0.80(1 - 0.20) \times \$1 + (1 - 0.80)(0.20) \times \$1 \\
 &= \$0.64 + \$0.04 \\
 &= \$0.68 < \$0.80
-\end{aligned}
-$$
-
-With a 40% chance,
-
-$$
-\begin{aligned}
-E[\text{Payoff of Yes}] &= 0.80(1 - 0.40) \times \$1 + (1 - 0.80)(0.40) \times \$1 \\
-&= \$0.48 + \$0.08 \\
-&= \$0.56
 \end{aligned}
 $$
 
@@ -358,10 +333,8 @@ Recall that a **Public Good** is a good that is **non-rivalrous** and **non-excl
 Public goods are typically underprovided, since it is hard to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
 1. **When a government shutdown will end.** Businesses in DC can use this to plan staffing.
-2. **CPI and jobs numbers.** Surveys give one average as the forecast, and so do most existing forecasts, like the weather. Prediction markets give a range of likelihoods.
-3. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
-4. **Court rulings and whether bills pass.** Businesses facing new regulation can decide whether to invest in compliance now or wait.
-5. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
+2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
+3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
 Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else is a **Free Rider**: someone who benefits from a good, service, or group effort without paying or contributing their fair share. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
 
@@ -374,7 +347,6 @@ Who benefits from accurate forecasts? Everyone.
 - **Federal Reserve forecasts** tell us where the federal funds rate, inflation, and the economy are likely heading. Businesses can use these to plan ahead, similar to the yield curve, which raises the same question: can people planning for a recession cause the recession itself? Forecasts of the federal funds rate are also helpful when considering large purchases.
 - **Politics and policy** forecasts tell businesses and individuals about likely tax, trade, and regulatory policy. Will tariffs go up or down? Will the government shut down?
 - **Weather** forecasts are helpful for all the same reasons regular weather forecasts are.
-- **Sports** forecasts help fans decide whether to buy tickets and help local businesses decide how much to staff and stock. These are probably the least valuable forecasts for society.
 
 None of these people have to pay or trade to benefit. Prediction markets reduce uncertainty, which is valuable since people are risk averse, and they let people, businesses, and governments make better decisions. The forecast is free to everyone and paid for by incorrect traders.
 
@@ -392,11 +364,11 @@ Their expected profit is huge, so they should buy as many Yes contracts as they 
 
 ### Examples
 
-**The 2025 Nobel Peace Prize.** The eventual winner, María Corina Machado, sat at a 1% to 4% chance of winning for months. About 10 hours before the announcement, after the decision had been made, her price jumped to $0.73. A few accounts drove the jump with trades made around midnight in Norway, and three accounts combined made about $90,000. The Nobel Institute confirmed the information had leaked illegally. The market "knew" the winner about 10 hours before the announcement, and the new information was made public through the price.
+**The 2025 Nobel Peace Prize.** The eventual winner, María Corina Machado, sat at a 1% to 4% chance for months. About 10 hours before the announcement, a few accounts trading around midnight in Norway pushed her price to $0.73 and made about $90,000. The Nobel Institute confirmed the decision had leaked. The market "knew" the winner hours early, and the price made that information public.
 
-**President Trump's teleprompter operator.** **Mention Markets** are contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase, such as "Will the president say 'fake news' during his address?" Gabriel Perez had operated President Trump's teleprompter since 2016, so he saw draft speeches before they were delivered. From December 2025 to February 2026, he traded on mention markets about Trump's speeches and made about $107,500. He even sold positions mid-speech when Trump skipped lines containing the words he had bet on. Kalshi's surveillance flagged the trades and referred them to the CFTC. Perez had to return all of his profits, paid a $65,000 fine, and received a three-year trading ban. Notice that Perez made the prices more accurate than they would have been without his trading.
+**President Trump's teleprompter operator.** **Mention Markets** are contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase, such as "Will the president say 'fake news' during his address?" Gabriel Perez, who operated President Trump's teleprompter, saw draft speeches before they were delivered. From December 2025 to February 2026, he made about $107,500 trading on mention markets about those speeches. Kalshi flagged the trades and referred them to the CFTC, and Perez returned his profits, paid a $65,000 fine, and received a three-year trading ban. Even so, his trades made the prices more accurate.
 
-**The Maduro raid.** From December 27 to January 3, a new account placed 13 bets, totaling about $33,000 at long odds, that Maduro would be out of power by January 31, 2026. The US captured Maduro on January 3, and the account made a profit of about $410,000. Polymarket flagged the account and referred it to the Department of Justice. A special forces soldier involved in planning the operation was charged with commodities fraud, wire fraud, and theft of government information. This example shows that the price itself can leak secrets. The more efficient a market is, the harder it is to keep secrets.
+**The Maduro raid.** In the week before January 3, 2026, a new account bet about $33,000 at long odds that Maduro would be out of power by January 31. The US captured Maduro on January 3, and the account made about $410,000. A special forces soldier involved in planning the operation was charged with commodities fraud, wire fraud, and theft of government information. The price itself can leak secrets, and the more efficient a market is, the harder secrets are to keep.
 
 ### Should Insider Trading Be Legal?
 
@@ -410,9 +382,9 @@ Insider trading in prediction markets is essentially banned in the US.
 
 **The case against insider trading:**
 
-- **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) spent time and money producing the information. It allowed the employee to know it, often under an NDA, but not to trade on it. When insiders profit from something that isn't theirs, organizations share less information internally, trust fewer people, and spend more on security, which isn't good for anyone.
-- **Moral hazard.** Moral hazard is when one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to. An insider who can secretly change the outcome of the event they bet on hurts everyone who bet on the other side. A speechwriter can write certain words into a speech, causing the event to occur. This is similar to an athlete betting on their own team to lose. The contract isn't forecasting the event anymore, it is causing it.
-- **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or exit the market to protect themselves. Uninformed traders realize they keep losing and leave. But the losers are the ones who fund the forecast. If they leave, the market becomes thin and less accurate, and if enough of them leave, the market stops existing and we lose the forecast entirely.
+- **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) produced the information and let the employee know it, often under an NDA, but not trade on it. If insiders can profit from it, organizations share less internally and spend more on security.
+- **Moral hazard.** Moral hazard is when one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to. A speechwriter who bets on a word can simply write it into the speech, like an athlete betting on their own team to lose. The contract no longer forecasts the event, it causes it.
+- **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or leave, and uninformed traders who keep losing leave too. Since the losers fund the forecast, the market becomes thin and less accurate, and it can disappear entirely.
 - **Prices can leak secrets.** Decisions like military operations, court rulings, and Fed decisions are made expecting them to stay secret until they are announced.
 
 There is a tradeoff between any single forecast being accurate, thanks to insiders, and every other market being accurate. Prediction markets require two things to be true: contracts must resolve correctly ($$e \approx 0$$), and the game can't be rigged by insiders. These create trust, which lets us all benefit from accurate forecasts. Trust has been important in many of the markets we have studied. The goldsmiths' IOUs required trust that people could get their gold back. Fiat money works because people trust the government backing it. Classical economics works when people trust financial markets.
@@ -493,40 +465,35 @@ $$
 
 Without hedging, the farmer expects $92,800, but revenue could be as low as $76,000. With hedging, revenue is $92,800 with certainty.
 
-**Hedging a rate hike.** Suppose a business has an $800,000 variable-rate loan tied one-to-one to the federal funds rate, so a 0.25% increase in the federal funds rate raises its loan rate by 0.25%. If the Fed raises rates by 0.25 percentage points,
+**Hedging the weather.** An ice cream truck in New York City normally earns $50,000 in July, but a very rainy July keeps customers inside and cuts its revenue to $20,000. No futures contract exists for this, but an event contract does: "Will New York City get more than 6 inches of rain in July?" The Yes contract trades at $0.25 ($$p = 0.25$$), and the owner agrees with the market ($$b = 0.25$$).
 
 $$
-\text{Extra interest} = 0.0025 \times \$800{,}000 = \$2{,}000
+E[\text{Revenue unhedged}] = 0.25 \times \$20{,}000 + 0.75 \times \$50{,}000 = \$42{,}500
 $$
 
-A Yes contract on the Fed raising rates by 0.25 percentage points costs $0.70 ($$p = 0.70$$), so
-
-$$
-E[\text{Cost}] = 0.70 \times (-\$2{,}000) + 0.30 \times \$0 = -\$1{,}400
-$$
-
-The firm will owe either $0 more or $2,000 more. Suppose it buys $$N$$ Yes contracts.
+The truck is hurt if July is rainy, so the owner buys $$N$$ Yes contracts.
 
 $$
 \begin{aligned}
-\text{Profit if the Fed hikes} &= -\$2{,}000 + N(\$1 - \$0.70) = -\$2{,}000 + \$0.30N \\
-\text{Profit if the Fed doesn't hike} &= -N \times \$0.70
+\text{Revenue if rainy} &= \$20{,}000 + N(\$1 - \$0.25) = \$20{,}000 + \$0.75N \\
+\text{Revenue if not rainy} &= \$50{,}000 - N \times \$0.25
 \end{aligned}
 $$
 
-The firm should choose $$N$$ so there is no uncertainty about its profits.
+Choose $$N$$ so revenue is the same either way.
 
 $$
 \begin{aligned}
--\$2{,}000 + \$0.30N &= -N \times \$0.70 \\
-\Rightarrow N &= 2{,}000 \text{ contracts}
+\$20{,}000 + \$0.75N &= \$50{,}000 - \$0.25N \\
+\Rightarrow N &= 30{,}000 \text{ contracts} \\
+\text{Revenue} &= \$50{,}000 - \$0.25(30{,}000) = \$42{,}500
 \end{aligned}
 $$
 
-With 2,000 contracts, the company loses $1,400 no matter what, but it never loses $2,000. Two takeaways:
+The truck earns $42,500 no matter the weather. Two takeaways:
 
-1. Buy one contract for every dollar you would lose if the event occurs.
-2. The guaranteed loss is $$p \times \text{Loss if the event occurs} = 0.70 \times \$2{,}000 = \$1{,}400$$. This is the same as the expected cost without hedging, but now it is certain.
+1. Buy one contract for every dollar you would lose if the event occurs. The truck loses $30,000 in a rainy July, so it buys 30,000 contracts.
+2. The contracts cost $$p \times \text{Loss if the event occurs} = 0.25 \times \$30{,}000 = \$7{,}500$$. When your belief matches the market ($$b = p$$), this equals your expected loss without hedging, so hedging removes the risk without lowering expected revenue.
 
 **Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$b = 0.25$$).
 
