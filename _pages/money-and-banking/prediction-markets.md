@@ -30,6 +30,10 @@ Many states argue that sports contracts are gambling. After all, there is no rea
 
 The courts have disagreed. As of 2026, the federal appeals court covering New Jersey had ruled that the contracts are derivatives, implying they are legal federally, while the federal appeals court covering Nevada had ruled that they are sports gambling, implying it is up to the states to regulate them. A split like this is the kind of question the Supreme Court may ultimately settle.
 
+Compare this to traditional sports betting, either in person at a casino or through a sportsbook app. As of 2026, 39 states and Washington, DC allowed some form of it, while the 11 states shown in gray did not.
+
+<figure class="map"><img src="/images/money-and-banking/prediction-markets/ch-sports-betting-map.svg" alt="Map of legal sports betting by state in 2026. Sports betting, in person, online, or both, was legal in 39 states and Washington, DC. It was not legal in 11 states: Alabama, Alaska, California, Georgia, Hawaii, Idaho, Minnesota, Oklahoma, South Carolina, Texas, and Utah."></figure>
+
 ### Event Contracts vs Other Assets
 
 It helps to compare a derivative to the asset underneath it.
@@ -67,7 +71,7 @@ Finally, compare a contract to a regular sports bet.
 
 ### How Platforms Make Money
 
-Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it settles. Kalshi's fee as of 2026 is below, and Polymarket's is structured similarly.
+Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it settles. Kalshi's fee is below, and Polymarket's is structured similarly.
 
 $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
@@ -240,7 +244,7 @@ As the chance of an error increases, the expected payoff moves away from your be
 
 ## Resolution Dispute Protocols
 
-Kalshi and Polymarket each have their own system for disputed resolutions. The details below are as of 2026. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
+Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
 
 ### Kalshi's Centralized Resolution
 
@@ -396,7 +400,7 @@ Their expected profit is huge, so they should buy as many Yes contracts as they 
 
 ### Should Insider Trading Be Legal?
 
-As of 2026, insider trading in prediction markets is essentially banned in the US.
+Insider trading in prediction markets is essentially banned in the US.
 
 - The CFTC bans trading on information that was stolen or that you had a duty to keep confidential.
 - Government employees cannot trade on nonpublic government information.

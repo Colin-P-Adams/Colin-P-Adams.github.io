@@ -335,3 +335,8 @@ details.collapsible-box[open] > summary::before {
     color: $text-color;
   }
 }
+
+/* Maps are wider than the supply and demand graphs. */
+.book figure.map img {
+  max-width: 640px;
+}
