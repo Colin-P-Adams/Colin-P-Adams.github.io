@@ -12,7 +12,7 @@ There are two mainstream views of macroeconomics. This chapter covers the first,
 Classical economists describe the whole economy with a model that looks a lot like the goods market from Chapter 1. The difference is in what the axes measure.
 
 - **Consumer Price Index (CPI)**: a measure of prices in the economy over time. CPI takes the place of price.
-- **Real Gross Domestic Product (RGDP)**: the total market value of all goods and services produced, adjusted for inflation. RGDP takes the place of quantity. "Real" means adjusted for inflation, so RGDP only grows when we actually produce more, not when prices rise. For scale, US GDP in 2025 was $31.4 trillion.
+- **Real Gross Domestic Product (RGDP)**: the total market value of all goods and services produced, adjusted for inflation. RGDP takes the place of quantity. "Real" means adjusted for inflation, so RGDP only grows when we actually produce more, not when prices rise. For scale, US GDP was $31.4 trillion in 2025.
 
 <figure><img src="/images/money-and-banking/classical-economics/ad-sras.svg" alt="Aggregate demand and short-run aggregate supply. The downward-sloping AD curve and the upward-sloping SRAS curve cross at CPI star and Y star."></figure>
 

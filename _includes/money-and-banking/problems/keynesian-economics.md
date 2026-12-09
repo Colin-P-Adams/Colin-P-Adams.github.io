@@ -180,7 +180,7 @@ The vertical portion represents when the economy is at full employment. Thus out
 <div class="answer" markdown="1">
 
 1. A balanced budget is when the federal government's tax revenue must equal its expenditures (aka spending) each year. A budget deficit is when tax revenues are less than expenditures so the rest is financed via debt. A budget surplus is when tax revenues are greater than expenditures.
-2. A budget deficit. The US federal government has had a budget deficit every year since 2002.
+2. A budget deficit. As of 2026, the US federal government has had a budget deficit every year since 2002.
 3. A balanced budget makes recessionary gaps worse and worse since it requires expenditures to equal revenues. When we are in a recessionary gap, revenues are less so expenditures must be less. This results in contractionary fiscal policy which decreases aggregate demand which decreases tax revenues even more. This cycle continues and the recessionary gap cannot be fixed under a balanced budget.
 4. Higher aggregate demand increases tax revenues, so a balanced budget requires government spending to increase. This increases aggregate demand again, which increases tax revenues and government spending again. Since the economy is on the vertical portion of the AS curve, output stays at $$Y^N$$ and only prices rise. A balanced budget creates inflation when the economy is already at full employment.
 

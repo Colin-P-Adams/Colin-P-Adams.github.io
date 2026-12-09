@@ -11,7 +11,7 @@ Prediction markets let people trade on whether something will happen: who wins a
 
 An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, and its price is set by supply and demand.
 
-Consider a contract on which party wins the 2028 presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116. If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
+Consider a contract on which party wins the next presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116. If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
 
 The price also tells us what the market thinks will happen. **Implied Probability** is the probability of an outcome that is embedded in the price of the contract. It is simply the price. If Democratic party (Yes) sells for $0.58, the market implies the Democratic party has a 58% chance of winning.
 
@@ -22,13 +22,13 @@ The platform (Kalshi or Polymarket) never sells contracts itself. It is a middle
 
 ### Is This Legal?
 
-Prediction markets are available in almost every state, even where sports betting and online betting are not legal. The platform matches traders rather than betting against them, so there is no house like in a casino.
+As of 2026, prediction markets are available in almost every state, even where sports betting and online betting are not legal. The platform matches traders rather than betting against them, so there is no house like in a casino.
 
 Platforms argue their contracts are **Derivatives**, specifically swaps. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market, which Kalshi and Polymarket's US branch are.
 
 Many states argue that sports contracts are gambling. After all, there is no real difference between betting on Georgia to win and buying a contract that pays if Georgia wins. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest, and many states claim sports contracts are gaming. It has been largely resolved that elections are not games, so election contracts are legal.
 
-The courts are currently split. The federal appeals court covering New Jersey ruled that the contracts are derivatives, implying they are legal federally. The federal appeals court covering Nevada ruled that they are sports gambling, implying it is up to the states to regulate them. New Jersey has asked the Supreme Court to hear the case, and the Court has not yet decided whether it will.
+The courts have disagreed. As of 2026, the federal appeals court covering New Jersey had ruled that the contracts are derivatives, implying they are legal federally, while the federal appeals court covering Nevada had ruled that they are sports gambling, implying it is up to the states to regulate them. A split like this is the kind of question the Supreme Court may ultimately settle.
 
 ### Event Contracts vs Other Assets
 
@@ -67,7 +67,7 @@ Finally, compare a contract to a regular sports bet.
 
 ### How Platforms Make Money
 
-Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it settles. Kalshi's fee is below, and Polymarket's is structured similarly.
+Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it settles. Kalshi's fee as of 2026 is below, and Polymarket's is structured similarly.
 
 $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
@@ -185,7 +185,7 @@ The title describes the question, but the rules are the contract. Take "Will the
 
 - **Will it be above X degrees in NYC today?** It can be different temperatures in different parts of the city.
 - **Will there be a ceasefire?** What counts as a ceasefire? What if it is broken the following day?
-- **Will Kevin Warsh say "recession" at his next press conference?** Does "recessionary" count?
+- **Will the Chair of the Fed say "recession" at their next press conference?** Does "recessionary" count?
 - **Will the unemployment rate be above 4.5% on this date?** The BLS issues initial unemployment numbers, then revises them as more data becomes available.
 - **What if the person the contract is about dies before the end date?** Should the contract be void, or paid as if the event didn't happen?
 - **Will X wear a suit before July?** What counts as a suit? A contract like this on Ukrainian President Zelensky gathered $237 million in trading volume in 2025. It was originally decided as Yes, then disputed. The suit's designer and many news outlets called it a suit, but the contract resolved No, since an earlier contract on a Zelensky suit had already set the precedent that a suit requires a tie.
@@ -240,7 +240,7 @@ As the chance of an error increases, the expected payoff moves away from your be
 
 ## Resolution Dispute Protocols
 
-Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
+Kalshi and Polymarket each have their own system for disputed resolutions. The details below are as of 2026. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
 
 ### Kalshi's Centralized Resolution
 
@@ -302,7 +302,7 @@ The oracle does not make manipulation impossible.
 1. **"Ukraine agrees to Trump mineral deal before April?"** Yes jumped from $0.09 to about $1 out of nowhere and resolved Yes, even though no deal was signed. One UMA whale contributed 5 million tokens through 3 accounts, accounting for 25% of all votes, which led to an incorrect, premature resolution. Polymarket called it unprecedented but refused refunds.
 2. **UFO files declassification.** On 12/6/25, the price went from $0.05 to $0.90 after someone proposed that some procedural government documents counted as declassification. The $16 million market resolved Yes, even though no documents were released.
 
-There have been a handful of contracts where manipulation was suspected, and Polymarket has never overturned a resolution determined by the oracle, even when it said the result was wrong. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization is only about $35 million as of 2026. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
+There have been a handful of contracts where manipulation was suspected, and as of 2026, Polymarket had never overturned a resolution determined by the oracle, even when it said the result was wrong. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization was only about $35 million in 2026. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
 
 | | Kalshi | Polymarket |
 |:---|:---|:---|
@@ -396,7 +396,7 @@ Their expected profit is huge, so they should buy as many Yes contracts as they 
 
 ### Should Insider Trading Be Legal?
 
-Under the current rules, insider trading in prediction markets is essentially banned in the US.
+As of 2026, insider trading in prediction markets is essentially banned in the US.
 
 - The CFTC bans trading on information that was stolen or that you had a duty to keep confidential.
 - Government employees cannot trade on nonpublic government information.
