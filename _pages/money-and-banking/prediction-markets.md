@@ -59,7 +59,7 @@ The tables below compare event contracts to **futures contracts**, which we will
 
 ### How Platforms Make Money
 
-Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it resolves. Kalshi's fee is below, and Polymarket's is structured similarly although most complicated.
+Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup> The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it resolves. Kalshi's fee is below, and Polymarket's is structured similarly although most complicated.
 
 $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
@@ -544,6 +544,7 @@ Event contracts are not perfect substitutes for futures contracts.
 
 <ol class="footnotes-list">
 <li id="fn-1">Technically, Polymarket itself is a foreign company and not a DCM, but its US branch, Polymarket US, is a DCM. Going forward, I do not distinguish between Polymarket and Polymarket US. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-2">This is most similar to how casinos take a rake of the pot in poker. There the casino also doesn't care who wins since their profits are certain. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
