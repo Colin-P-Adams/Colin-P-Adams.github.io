@@ -219,8 +219,6 @@ $$
 
 As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. For the price to equal the implied probability, there must be little chance of error ($$e$$ close to 0). This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
 
-## Resolution Dispute Protocols
-
 Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
 
 ### Kalshi's Centralized Resolution
@@ -275,8 +273,6 @@ This is how the oracle discourages manipulation at every step:
 - **Proposers** risk $750 every time they propose and lose it if their proposal is wrong. False proposals are easy to catch, since anyone can check the source within minutes. Correct proposers get their money back plus a reward.
 - **Disputers** earn $375 for disputing a false proposal and lose $750 for disputing a correct one.
 - **Voters** gain tokens for voting with the majority and lose tokens for voting with the minority. Since votes are hidden until everyone has voted, no one can copy anyone else, and each voter has to guess how others will vote.
-
-### Manipulation Is Still Possible
 
 The oracle does not make manipulation impossible.
 
