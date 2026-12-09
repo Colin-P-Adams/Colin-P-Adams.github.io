@@ -62,11 +62,11 @@ Finally, compare a contract to a regular sports bet.
 
 | | Sportsbook Bet | Kalshi Contract |
 |:---|:---|:---|
-| What you buy | A $140 bet to win $60 on Georgia | 200 Georgia (Yes) contracts at $0.70 ($140) |
-| What you own | A claim against the sportsbook | A claim to $1 per contract if Georgia wins |
+| What you buy | A $140 bet to win $60 on the Braves | 200 Braves (Yes) contracts at $0.70 ($140) |
+| What you own | A claim against the sportsbook | A claim to $1 per contract if the Braves win |
 | Underlying asset | None | None |
 | Value comes from | The game | The game |
-| If Georgia takes the lead | Only the sportsbook's cash out offer changes | The contract is more likely to pay, so its price rises |
+| If the Braves take the lead | Only the sportsbook's cash out offer changes | The contract is more likely to pay, so its price rises |
 | Regulated by | State gaming commission | CFTC (disputed) |
 
 ### How Platforms Make Money
