@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.01]
+\draw[thick,->] (0,0) -- (0,500) node[above] {Price (\$) / Implied Probability};
+\draw[thick,->] (0,0) -- (500,0) node[right] {$Q$};
+\draw[dashed, thick] (0,400) -- (450,400);
+\node[left] at (0,400) {$\$1 = 100\%$};
+\node[left] at (0,0) {$\$0 = 0\%$};
+\node[font=\bfseries] at (250,490) {Contract Market};
+\draw[thick] (100,0) -- (400,300);
+\draw[thick] (100,400) -- (400,100);
+\draw[thick] (160,400) -- (460,100);
+\draw[dashed, thick] (250,150) -- (250,0);
+\draw[dashed, thick] (250,150) -- (0,150);
+\draw[dashed, thick] (280,180) -- (280,0);
+\draw[dashed, thick] (280,180) -- (0,180);
+\node[left] at (0,180) {$p'$};
+\node[left] at (0,145) {$p^*$};
+\node[below] at (240,0) {$Q^*$};
+\node[below] at (295,0) {$Q'$};
+\node[font=\bfseries, above] at (400,300) {S};
+\node[font=\bfseries, right] at (400,100) {D};
+\node[font=\bfseries, right] at (460,100) {D$'$};
+\end{tikzpicture}

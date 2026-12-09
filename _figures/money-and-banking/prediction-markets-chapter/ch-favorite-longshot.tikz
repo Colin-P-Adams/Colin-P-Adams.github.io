@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.02]
+\draw[thick,->] (0,0) -- (0,270) node[above] {Share Resolved Yes};
+\draw[thick,->] (0,0) -- (270,0);
+\node[below] at (125,-35) {Price (\$) / Implied Probability};
+\foreach \xx/\lab in {50/0.20,100/0.40,150/0.60,200/0.80,250/1.00} {\draw (\xx,0) -- (\xx,-4); \node[below] at (\xx,-4) {\$\lab};}
+\foreach \yy/\lab in {50/20,100/40,150/60,200/80,250/100} {\draw (0,\yy) -- (-4,\yy); \node[left] at (-4,\yy) {\lab\%};}
+\node[below left] at (0,0) {0};
+\draw[dashed, thick] (0,0) -- (250,250);
+\draw[very thick] (0,0) .. controls (85,20) and (165,230) .. (250,250);
+\node[right] at (252.5,252.5) {Efficient Price};
+\node[align=center] at (195,75) {Overpriced\\(happens less often)};
+\node[align=center] at (100,215) {Underpriced\\(happens more often)};
+\node[font=\bfseries] at (125,320) {Favorite-Longshot Bias};
+\end{tikzpicture}
