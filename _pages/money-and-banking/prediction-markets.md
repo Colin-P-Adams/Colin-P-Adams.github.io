@@ -87,18 +87,18 @@ Kalshi always rounds up. Fees are highest on contracts priced near $0.50 and fal
 
 ## Pricing Contracts
 
-Why would anyone buy or sell a contract? Because they believe the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$q$$ be your belief that the event happens.
+Why would anyone buy or sell a contract? Because they believe the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$b$$ be your belief that the event happens.
 
-- If $$p < q$$, you think the event is more likely than the market does. Buy Yes contracts or sell No contracts.
-
-$$
-E[\text{Profit of buying Yes}] = q \times \$1 - p = q - p > \$0
-$$
-
-- If $$p > q$$, you think the event is less likely than the market does. Buy No contracts or sell Yes contracts.
+- If $$p < b$$, you think the event is more likely than the market does. Buy Yes contracts or sell No contracts.
 
 $$
-E[\text{Profit of selling Yes}] = p - q > \$0
+E[\text{Profit of buying Yes}] = b \times \$1 - p = b - p > \$0
+$$
+
+- If $$p > b$$, you think the event is less likely than the market does. Buy No contracts or sell Yes contracts.
+
+$$
+E[\text{Profit of selling Yes}] = p - b > \$0
 $$
 
 Suppose a contract on the Fed raising interest rates is priced at $0.45, and you believe there is a 55% chance the Fed raises rates. Your expected profit on 400 contracts is
@@ -110,7 +110,7 @@ E[\text{Profit on 400 contracts}] &= \$0.10 \times 400 = \$40
 \end{aligned}
 $$
 
-The gap between $$p$$ and $$q$$ must be big enough that you still profit after the fee.
+The gap between $$p$$ and $$b$$ must be big enough that you still profit after the fee.
 
 $$
 \begin{aligned}
@@ -119,23 +119,23 @@ E[\text{Profit, net of fees}] &= \$40 - \$6.93 = \$33.07
 \end{aligned}
 $$
 
-Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.30, and you think there is only an 18% chance of a recession. Since $$q = 0.18 < p = 0.30$$, you think a recession is less likely than the market does, so you sell Yes contracts. Ignoring fees, selling 500 of them gives
+Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.30, and you think there is only an 18% chance of a recession. Since $$b = 0.18 < p = 0.30$$, you think a recession is less likely than the market does, so you sell Yes contracts. Ignoring fees, selling 500 of them gives
 
 $$
 \begin{aligned}
-E[\text{Profit of selling Yes}] &= p - q = 0.30 - 0.18 = \$0.12 \text{ per contract} \\
+E[\text{Profit of selling Yes}] &= p - b = 0.30 - 0.18 = \$0.12 \text{ per contract} \\
 E[\text{Profit of selling 500}] &= \$0.12 \times 500 = \$60
 \end{aligned}
 $$
 
-Remember, when you buy Yes, someone else is either buying No or selling Yes. Just like in the stock market, someone always takes the other side of your trade. We are also assuming traders are risk neutral. Risk averse traders need a larger gap between $$p$$ and $$q$$ before they are willing to trade.
+Remember, when you buy Yes, someone else is either buying No or selling Yes. Just like in the stock market, someone always takes the other side of your trade. We are also assuming traders are risk neutral. Risk averse traders need a larger gap between $$p$$ and $$b$$ before they are willing to trade.
 
 ### The Market for a Contract
 
 We can now draw the market for any Yes contract.
 
-- **Demand** is the traders who think $$q > p$$. The lower the price, the better the deal they think they are getting, and the more they want.
-- **Supply** is the traders who think $$q < p$$. The higher the price, the better the deal they think they are getting, and the more they want to sell.
+- **Demand** is the traders who think $$b > p$$. The lower the price, the better the deal they think they are getting, and the more they want.
+- **Supply** is the traders who think $$b < p$$. The higher the price, the better the deal they think they are getting, and the more they want to sell.
 
 The price can never go above $1 or below $0. The most a contract can pay is $1, so no one will ever pay more than that, and the least it can pay is $0, so no one will ever sell it for less.
 
@@ -147,8 +147,8 @@ Equilibrium is where the money betting the price is too low equals the money bet
 
 Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation. Consider the market for "Will the Fed raise interest rates at its next meeting?"
 
-- More traders now think the contract is underpriced ($$q > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes or sell No, so demand increases.
-- Fewer traders think the contract is overpriced ($$q < p$$). Fewer people want to sell Yes or buy No, so supply decreases.
+- More traders now think the contract is underpriced ($$b > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes or sell No, so demand increases.
+- Fewer traders think the contract is overpriced ($$b < p$$). Fewer people want to sell Yes or buy No, so supply decreases.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-up.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from p star to p prime while the quantity stays at Q star."></figure>
 
@@ -163,7 +163,7 @@ Now consider the same contract, but new data shows the unemployment rate increas
 
 The price decreases to match the new beliefs, and again the change in quantity is ambiguous.
 
-Here is one more. Consider Yes contracts on "Will a major regional bank fail this year?" One afternoon, a regional bank announces large losses on its bond holdings, and its depositors begin withdrawing their money. A bank run makes it more likely the bank fails, so traders believe a failure is more likely ($$q$$ increases). More traders think the contract is underpriced, so demand increases, and fewer think it is overpriced, so supply decreases. Just like the first graph above, the price and implied probability increase, and the change in quantity is ambiguous.
+Here is one more. Consider Yes contracts on "Will a major regional bank fail this year?" One afternoon, a regional bank announces large losses on its bond holdings, and its depositors begin withdrawing their money. A bank run makes it more likely the bank fails, so traders believe a failure is more likely ($$b$$ increases). More traders think the contract is underpriced, so demand increases, and fewer think it is overpriced, so supply decreases. Just like the first graph above, the price and implied probability increase, and the change in quantity is ambiguous.
 
 ### First Movers and Market Makers
 
@@ -198,13 +198,13 @@ Let $$e$$ be the probability that a contract resolves incorrectly. A Yes contrac
 
 $$
 \begin{aligned}
-Pr(\text{Event occurs, resolved Yes}) &= q(1 - e) \\
-Pr(\text{Event doesn't occur, resolved Yes}) &= (1 - q)e \\
-\Rightarrow E[\text{Payoff of Yes}] &= q(1 - e) \times \$1 + (1 - q)e \times \$1
+Pr(\text{Event occurs, resolved Yes}) &= b(1 - e) \\
+Pr(\text{Event doesn't occur, resolved Yes}) &= (1 - b)e \\
+\Rightarrow E[\text{Payoff of Yes}] &= b(1 - e) \times \$1 + (1 - b)e \times \$1
 \end{aligned}
 $$
 
-Suppose you believe there is an 80% chance the Fed raises the federal funds rate ($$q = 0.80$$). If there is no chance of an incorrect resolution ($$e = 0$$), the expected payoff equals your belief.
+Suppose you believe there is an 80% chance the Fed raises the federal funds rate ($$b = 0.80$$). If there is no chance of an incorrect resolution ($$e = 0$$), the expected payoff equals your belief.
 
 $$
 E[\text{Payoff of Yes}] = 0.80(1 - 0) \times \$1 + (1 - 0.80)(0) \times \$1 = \$0.80
@@ -323,7 +323,7 @@ Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all avail
 
 1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
 2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
-3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$q_i$$.
+3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$b_i$$.
 4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that **insider trading** may actually be beneficial, although it is illegal on CFTC regulated exchanges.
 5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. Traders couldn't profit from being right, so they would have no incentive to "share" their information by trading. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
 
@@ -363,7 +363,7 @@ Public goods are typically underprovided, since it is hard to profit from them. 
 4. **Court rulings and whether bills pass.** Businesses facing new regulation can decide whether to invest in compliance now or wait.
 5. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else is a **Free Rider**: someone who benefits from a good, service, or group effort without paying or contributing their fair share. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$q > p$$), you buy Yes, and if you are correct, you profit.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else is a **Free Rider**: someone who benefits from a good, service, or group effort without paying or contributing their fair share. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
@@ -382,10 +382,10 @@ None of these people have to pay or trade to benefit. Prediction markets reduce 
 
 **Insider Trading** is trading on important information that is not public, typically obtained through a job or position of trust. Once an insider trades, the price moves and reflects their information too.
 
-Suppose an insider believes an event is almost certain ($$q \approx 1$$) and the price is $0.15.
+Suppose an insider believes an event is almost certain ($$b \approx 1$$) and the price is $0.15.
 
 $$
-E[\text{Profit of buying Yes}] = q - p \approx \$1 - \$0.15 = \$0.85
+E[\text{Profit of buying Yes}] = b - p \approx \$1 - \$0.15 = \$0.85
 $$
 
 Their expected profit is huge, so they should buy as many Yes contracts as they can. The price rises dramatically to reflect what they know. The insider makes the forecast more accurate, which improves the public good. So should we allow insider trading in prediction markets? First, consider some examples.
@@ -421,8 +421,8 @@ There is a tradeoff between any single forecast being accurate, thanks to inside
 
 Who trades in prediction markets?
 
-1. **Speculators**, who believe $$q \neq p$$, so $$E[\text{Profit}] > 0$$.
-2. **Insiders**, who know more than the market ($$q \neq p$$), so $$E[\text{Profit}] > 0$$.
+1. **Speculators**, who believe $$b \neq p$$, so $$E[\text{Profit}] > 0$$.
+2. **Insiders**, who know more than the market ($$b \neq p$$), so $$E[\text{Profit}] > 0$$.
 3. **Hedgers**, who trade even at an expected loss ($$E[\text{Profit}] \leq 0$$).
 
 **Hedging** is taking a position that reduces a risk you already face. You aren't necessarily trying to profit from the trade. You are trying to make your outcome more certain at the expense of potential return.
@@ -528,7 +528,7 @@ With 2,000 contracts, the company loses $1,400 no matter what, but it never lose
 1. Buy one contract for every dollar you would lose if the event occurs.
 2. The guaranteed loss is $$p \times \text{Loss if the event occurs} = 0.70 \times \$2{,}000 = \$1{,}400$$. This is the same as the expected cost without hedging, but now it is certain.
 
-**Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$q = 0.25$$).
+**Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$b = 0.25$$).
 
 $$
 E[\text{Revenue unhedged}] = 0.25 \times \$0 + 0.75 \times \$40{,}000 = \$30{,}000
@@ -556,14 +556,14 @@ $$
 The firm expects to lose money on the contracts.
 
 $$
-E[\text{Profit on contracts}] = (q - p) \times N = (0.25 - 0.30) \times 40{,}000 = -\$2{,}000
+E[\text{Profit on contracts}] = (b - p) \times N = (0.25 - 0.30) \times 40{,}000 = -\$2{,}000
 $$
 
 Unhedged, the firm expects $30,000 in revenue, but it could earn $0 or $40,000. Hedged, it earns $28,000 for certain. The firm gives up $2,000 in expected revenue so that it never earns $0. Again, this is the same logic as insurance: a small certain cost to avoid a large loss.
 
 ### Hedging and the Bad-Times Bias
 
-Recall that Yes contracts on bad outcomes are slightly overpriced. Hedging helps explain why. Hedgers buy Yes on bad outcomes regardless of their beliefs $$q$$. Business owners buy "Fed raises rates," and workers buy "Unemployment rises." Hedgers add demand beyond the traders who think $$p \neq q$$, so demand increases and the price rises above the true probability.
+Recall that Yes contracts on bad outcomes are slightly overpriced. Hedging helps explain why. Hedgers buy Yes on bad outcomes regardless of their beliefs $$b$$. Business owners buy "Fed raises rates," and workers buy "Unemployment rises." Hedgers add demand beyond the traders who think $$p \neq b$$, so demand increases and the price rises above the true probability.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-hedgers.svg" alt="Low probability contract market where hedgers shift demand right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 

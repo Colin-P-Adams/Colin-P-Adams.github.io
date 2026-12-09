@@ -44,8 +44,8 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. Sell Yes contracts, since $$q = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
-2. $$E[\textit{Profit of selling Yes}] = p - q = 0.40 - 0.25 = \$0.15$$ per contract
+1. Sell Yes contracts, since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
+2. $$E[\textit{Profit of selling Yes}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract
 
    $$
    \$0.15\times200 = \$30
@@ -69,9 +69,9 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The market implies a 55% chance, so it thinks the S&amp;P 500 is less likely to finish higher than you do. Since $$q = 0.70 > p = 0.55$$, buy Yes contracts.
+1. The market implies a 55% chance, so it thinks the S&amp;P 500 is less likely to finish higher than you do. Since $$b = 0.70 > p = 0.55$$, buy Yes contracts.
 2. $$\$330 / \$0.55 = 600$$ contracts
-3. $$E[\text{Profit}] = (q - p)\times600 = (0.70-0.55)\times600 = \$90$$
+3. $$E[\text{Profit}] = (b - p)\times600 = (0.70-0.55)\times600 = \$90$$
 {: .parts}
 
 </div>
@@ -113,7 +113,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The minimum wage is a price floor above the market wage. Firms hire fewer workers while more people want to work, creating a surplus of labor (unemployment). Traders believe the unemployment rate is more likely to end the year above 5% ($$q$$ increases).
+1. The minimum wage is a price floor above the market wage. Firms hire fewer workers while more people want to work, creating a surplus of labor (unemployment). Traders believe the unemployment rate is more likely to end the year above 5% ($$b$$ increases).
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a5b-fig2.svg" alt="Supply and demand graph for the Yes contract on unemployment above 5 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
@@ -136,7 +136,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The checks increase consumption, so AD shifts right and the price level rises. Inflation above 4% becomes more likely ($$q$$ increases). More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
+1. The checks increase consumption, so AD shifts right and the price level rises. Inflation above 4% becomes more likely ($$b$$ increases). More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a6a-fig3.svg" alt="Supply and demand graph for the Yes contract on CPI inflation above 4 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 2. The price, and thus the implied probability, increases
@@ -159,7 +159,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. Higher unemployment makes it more likely the Fed engages in expansionary monetary policy, so traders believe a rate cut is more likely ($$q$$ increases)
+1. Higher unemployment makes it more likely the Fed engages in expansionary monetary policy, so traders believe a rate cut is more likely ($$b$$ increases)
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a7b-fig4.svg" alt="Supply and demand graph for the Yes contract on a Fed rate cut. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
@@ -182,14 +182,14 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. Recession contract: traders believe a recession is more likely ($$q$$ increases), so demand increases and supply decreases.
+1. Recession contract: traders believe a recession is more likely ($$b$$ increases), so demand increases and supply decreases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a8a-fig5.svg" alt="Supply and demand graph for the Yes contract on a recession. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 
-   Fed contract: traders believe a rate hike is less likely ($$q$$ decreases), so demand decreases and supply increases.
+   Fed contract: traders believe a rate hike is less likely ($$b$$ decreases), so demand decreases and supply increases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a8a-fig6.svg" alt="Supply and demand graph for the Yes contract on a Fed rate hike. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
-2. A shrinking economy makes a recession more likely. It also makes the Fed more likely to engage in expansionary monetary policy (lowering rates) rather than raising them. The news raises $$q$$ for the recession contract and lowers $$q$$ for the rate hike contract.
+2. A shrinking economy makes a recession more likely. It also makes the Fed more likely to engage in expansionary monetary policy (lowering rates) rather than raising them. The news raises $$b$$ for the recession contract and lowers $$b$$ for the rate hike contract.
 {: .parts}
 
 </div>
@@ -208,7 +208,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The yield curve inverted. An inverted yield curve has preceded nearly every recession, so traders believe a recession is more likely ($$q$$ increases).
+1. The yield curve inverted. An inverted yield curve has preceded nearly every recession, so traders believe a recession is more likely ($$b$$ increases).
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases. The implied probability increases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a9b-fig7.svg" alt="Supply and demand graph for the Yes contract on a recession next year. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
@@ -230,7 +230,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. Index funds must hold every stock in the S&amp;P 500 in proportion to its size, so they will all sell their General Motors shares. This selling pushes General Motors' stock price down, so traders believe it is less likely to finish the month higher ($$q$$ decreases).
+1. Index funds must hold every stock in the S&amp;P 500 in proportion to its size, so they will all sell their General Motors shares. This selling pushes General Motors' stock price down, so traders believe it is less likely to finish the month higher ($$b$$ decreases).
 2. Fewer traders think the contract is underpriced, so demand decreases. More traders think it is overpriced, so supply increases.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a10b-fig8.svg" alt="Supply and demand graph for the Yes contract on General Motors' stock finishing the month higher. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
@@ -252,10 +252,10 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The profits were what analysts expected, so the report contains no new information. The &#36;0.55 price already reflected those expected profits. Beliefs ($$q$$) do not change, so neither curve shifts and the price stays at &#36;0.55.
+1. The profits were what analysts expected, so the report contains no new information. The &#36;0.55 price already reflected those expected profits. Beliefs ($$b$$) do not change, so neither curve shifts and the price stays at &#36;0.55.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a11a-fig9.svg" alt="Supply and demand graph for the Yes contract on AMD's stock. Neither curve shifts, so the price stays at p star equals 55 cents."></figure>
-2. No. A good quarter was already expected and priced in, so $$q = p$$ and $$E[\text{Profit}] = q - p = \$0$$. Like the stock market, you cannot beat an efficient market by trading on public information.
+2. No. A good quarter was already expected and priced in, so $$b = p$$ and $$E[\text{Profit}] = b - p = \$0$$. Like the stock market, you cannot beat an efficient market by trading on public information.
 {: .parts}
 
 </div>
@@ -312,7 +312,7 @@ $$
 3. The market makers sell each Yes contract for &#36;0.49, but it is now worth &#36;0.60
 
    $$
-   E[\textit{Profit of selling Yes}] = p - q = 0.49 - 0.60 = -\$0.11 \textit{ per contract}
+   E[\textit{Profit of selling Yes}] = p - b = 0.49 - 0.60 = -\$0.11 \textit{ per contract}
    $$
 {: .parts}
 
@@ -333,11 +333,11 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. With no belief given, $$q = p = 0.60$$
+1. With no belief given, $$b = p = 0.60$$
 
    $$
    \begin{aligned}
-   E[\textit{Payoff of Yes}] &= q(1-e)\times\$1 + (1-q)e\times\$1 \\
+   E[\textit{Payoff of Yes}] &= b(1-e)\times\$1 + (1-b)e\times\$1 \\
                &= 0.60(1-0.10)\times\$1 + (1-0.60)0.10\times\$1 \\
                &= \$0.54 + \$0.04 = \$0.58 < \$0.60
    \end{aligned}
@@ -376,7 +376,7 @@ $$
    $$
    E[\text{Profit}] = \$0.77 - \$0.75 = \$0.02 \textit{ per contract}
    $$
-2. $$E[\text{Profit}] = q - p = 0.80 - 0.75 = \$0.05$$ per contract
+2. $$E[\text{Profit}] = b - p = 0.80 - 0.75 = \$0.05$$ per contract
 {: .parts}
 
 </div>
@@ -505,7 +505,7 @@ $$
    \end{aligned}
    $$
 3. &#36;59,000 no matter what
-4. They are equal. Since $$q = p$$, the expected profit on the contracts is &#36;0, so hedging removes the uncertainty without changing expected revenue. Note: expected revenue from contracts would be negative if we included fees, but the business may still decide to hedge to mitigate risk.
+4. They are equal. Since $$b = p$$, the expected profit on the contracts is &#36;0, so hedging removes the uncertainty without changing expected revenue. Note: expected revenue from contracts would be negative if we included fees, but the business may still decide to hedge to mitigate risk.
 {: .parts}
 
 </div>
@@ -580,7 +580,7 @@ $$
                \textit{Revenue if no rain} &= \$50{,}000 - 40{,}000\times\$0.30 = \$38{,}000
    \end{aligned}
    $$
-4. $$E[\textit{Profit on contracts}] = (q - p)\times N = (0.25 - 0.30)\times40{,}000 = -\$2{,}000$$. The promoter is risk averse: it gives up &#36;2,000 in expected revenue to guarantee &#36;38,000 rather than risk earning only &#36;10,000.
+4. $$E[\textit{Profit on contracts}] = (b - p)\times N = (0.25 - 0.30)\times40{,}000 = -\$2{,}000$$. The promoter is risk averse: it gives up &#36;2,000 in expected revenue to guarantee &#36;38,000 rather than risk earning only &#36;10,000.
 {: .parts}
 
 </div>
@@ -634,7 +634,7 @@ $$
    \end{aligned}
    $$
 5. $$\$56{,}400 - \$55{,}200 = \$1{,}200$$. Equivalently, the hotel believes a hurricane has a 15% chance while the Yes contract prices it at 20%, so $$E[\textit{Profit on contracts}] = (0.15 - 0.20)\times24{,}000 = -\$1{,}200$$.
-6. Overpriced, since $$q = 0.15 < p = 0.20$$. Businesses that lose money if a hurricane hits, like this hotel, buy Yes contracts to hedge regardless of their beliefs. This adds demand beyond the traders who are trying to make a profit (i.e. those with $$q \neq p$$), pushing the price above the true probability. Even traders trying to make a profit may overprice this contract. People tend to believe bad events are more likely than they are (bad-times bias), and at &#36;0.20 the contract is a longshot, which traders tend to overpay for (favorite-longshot bias). This is why Yes contracts on bad outcomes tend to be slightly overpriced.
+6. Overpriced, since $$b = 0.15 < p = 0.20$$. Businesses that lose money if a hurricane hits, like this hotel, buy Yes contracts to hedge regardless of their beliefs. This adds demand beyond the traders who are trying to make a profit (i.e. those with $$b \neq p$$), pushing the price above the true probability. Even traders trying to make a profit may overprice this contract. People tend to believe bad events are more likely than they are (bad-times bias), and at &#36;0.20 the contract is a longshot, which traders tend to overpay for (favorite-longshot bias). This is why Yes contracts on bad outcomes tend to be slightly overpriced.
 {: .parts}
 
 </div>
