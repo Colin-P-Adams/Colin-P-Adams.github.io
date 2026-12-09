@@ -27,7 +27,9 @@ permalink: /money-and-banking/
 ## Part III: New Topics in Finance
 
 - [Chapter 12: Prediction Markets](/money-and-banking/prediction-markets/)
+{% comment %}
 - [Chapter 13: Cryptocurrency](/money-and-banking/cryptocurrency/)
+{% endcomment %}
 
 ## Practice Problems
 

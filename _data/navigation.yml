@@ -62,8 +62,8 @@ money-and-banking:
     children:
       - title: "12. Prediction Markets"
         url: /money-and-banking/prediction-markets/
-      - title: "13. Cryptocurrency"
-        url: /money-and-banking/cryptocurrency/
+      # - title: "13. Cryptocurrency"
+      #   url: /money-and-banking/cryptocurrency/
 
   - title: "Practice Problems"
     children:
