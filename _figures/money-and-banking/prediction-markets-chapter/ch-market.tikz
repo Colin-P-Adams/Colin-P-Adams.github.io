@@ -1,17 +1,16 @@
 \begin{tikzpicture}[scale=0.01]
 \draw[thick,->] (0,0) -- (0,500) node[above] {Price (\$) / Implied Probability};
 \draw[thick,->] (0,0) -- (500,0) node[right] {$Q$};
-\draw[dashed, thick] (0,400) -- (450,400);
-\node[left] at (0,400) {$\$1 = 100\%$};
-\node[left] at (0,0) {$\$0 = 0\%$};
-\node[font=\bfseries] at (250,490) {Contract Market};
-\draw[thick] (100,0) -- (400,300);
 \draw[thick] (100,400) -- (400,100);
-\filldraw[black] (250,150) circle (6pt);
-\draw[dashed, thick] (250,150) -- (250,0);
-\draw[dashed, thick] (250,150) -- (0,150);
-\node[left] at (0,150) {$p^*$};
-\node[below] at (250,0) {$Q^*$};
+\draw[thick] (100,0) -- (400,300);
+\draw[dashed, thick] (300,200) -- (300,0);
+\draw[dashed, thick] (300,200) -- (0,200);
+\draw[dashed, thick] (0,400) -- (450,400);
 \node[font=\bfseries, above] at (400,300) {S};
 \node[font=\bfseries, right] at (400,100) {D};
+\node[left] at (0,400) {$\$1 = 100\%$};
+\node[left] at (0,0) {$\$0 = 0\%$};
+\node[left] at (0,200) {$p^*$};
+\node[below] at (300,0) {$Q^*$};
+\node[font=\bfseries] at (250,490) {Contract Market};
 \end{tikzpicture}
