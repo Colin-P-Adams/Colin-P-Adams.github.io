@@ -8,7 +8,7 @@ $$
 
 1. How much do you pay in fees?
 2. What is the total amount you spend on this trade?
-3. A month later, the price has risen to &#36;0.65 and you sell all 150 Yes contracts. How much do you receive after fees? What is your total profit?
+3. A month later, the Yes price has risen to &#36;0.65. To lock in your gain, you buy 150 No contracts at &#36;0.35 each. How much do you spend on this trade, including fees? What is your total profit?
 {: .parts}
 
 <details class="answer-toggle" markdown="1">
@@ -17,14 +17,16 @@ $$
 
 1. $$\text{Fee} = 0.07\times150\times0.42\times(1-0.42) = \$2.5578 \approx \$2.56$$
 2. $$150\times\$0.42 + \$2.56 = \$63.00 + \$2.56 = \$65.56$$
-3. $$\text{Fee} = 0.07\times150\times0.65\times(1-0.65) = \$2.38875 \approx \$2.39$$
+3. $$\text{Fee} = 0.07\times150\times0.35\times(1-0.35) = \$2.38875 \approx \$2.39$$
 
    $$
-   150\times\$0.65 - \$2.39 = \$97.50 - \$2.39 = \$95.11
+   150\times\$0.35 + \$2.39 = \$52.50 + \$2.39 = \$54.89
    $$
 
+   You now hold 150 Yes and 150 No contracts, so you receive $$150\times\$1 = \$150$$ no matter what happens.
+
    $$
-   \text{Profit} = \$95.11 - \$65.56 = \$29.55
+   \text{Profit} = \$150 - \$65.56 - \$54.89 = \$29.55
    $$
 {: .parts}
 
@@ -36,16 +38,16 @@ $$
 
 **2.** A Yes contract on “Will CPI inflation exceed 3% this year?” currently trades at &#36;0.40. You think there is only a 25% chance inflation exceeds 3%. Assume there are no fees on these contracts.
 
-1. Should you buy or sell Yes contracts? Explain.
-2. What is your expected profit if you sell 200 of these contracts?
+1. Should you buy Yes or No contracts? Explain.
+2. What is your expected profit if you buy 200 of these contracts?
 {: .parts}
 
 <details class="answer-toggle" markdown="1">
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. Sell Yes contracts, since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
-2. $$E[\textit{Profit of selling Yes}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract
+1. Buy No contracts (at $$\$1 - \$0.40 = \$0.60$$ each), since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
+2. $$E[\text{Profit of buying No}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract
 
    $$
    \$0.15\times200 = \$30
@@ -58,9 +60,9 @@ $$
 
 <div class="problem" markdown="1">
 
-**3.** A Yes contract on “Will the S&amp;P 500 finish the year higher than it started?” is selling for &#36;0.55. After reading about the economy, you put the odds that the S&amp;P 500 finishes the year higher at about 70%. You have &#36;330 to spend on contracts. Assume there are no fees on these contracts.
+**3.** A Yes contract on “Will the S&amp;P 500 finish the year higher than it started?” trades at &#36;0.55. After reading about the economy, you put the odds that the S&amp;P 500 finishes the year higher at about 70%. You have &#36;330 to spend on contracts. Assume there are no fees on these contracts.
 
-1. Does the market think the S&amp;P 500 is more or less likely to finish the year higher than you do? Should you buy or sell Yes contracts?
+1. Does the market think the S&amp;P 500 is more or less likely to finish the year higher than you do? Should you buy Yes or No contracts?
 2. How many contracts can you buy with your &#36;330?
 3. What is your expected profit on all of the contracts you buy?
 {: .parts}
@@ -280,7 +282,7 @@ $$
    $$
    E[\textit{Profit of buying Yes}] = 0.05 - 0.10 = -\$0.05
    $$
-2. Traders would sell Yes contracts instead of buying them. Demand decreases and supply increases, so the price falls from $$p^* = \$0.10$$ toward $$p' = \$0.05$$.
+2. Traders would buy No contracts instead of Yes contracts. Demand decreases and supply increases, so the price falls from $$p^* = \$0.10$$ toward $$p' = \$0.05$$.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a12b-fig10.svg" alt="Supply and demand graph for a Yes contract priced at 10 cents. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from 10 cents to 5 cents."></figure>
 3. &#36;0.05, so that the price matches how often the contracts resolve Yes
@@ -322,7 +324,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**14.** A prediction market offers a Yes contract on “Will the incumbent win this year's U.S. Senate race?” which sells for &#36;0.60. The contract resolves based on the Associated Press's race call on election night. Because the race is expected to be very close, there is a 10% chance that a later recount reverses the result after the contract has already resolved. Assume there are no fees on these contracts.
+**14.** A prediction market offers a Yes contract on “Will the incumbent win this year's U.S. Senate race?” which trades at &#36;0.60. The contract resolves based on the Associated Press's race call on election night. Because the race is expected to be very close, there is a 10% chance that a later recount reverses the result after the contract has already resolved. Assume there are no fees on these contracts.
 
 1. What is the most you should be willing to pay for one Yes contract?
 2. If you buy 500 Yes contracts at the current price, how much do you expect to gain or lose?

@@ -56,7 +56,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Source:** Colin's master LaTeX doc `Money_and_Banking_Practice_Problems.tex` (Overleaf). Chapters 3-12 were
   generated with `python3 _tools/convert_problems.py <path to .tex>`, which also writes the figures' TikZ files.
   Running it again reproduces the current includes exactly; `postprocess()` in that script re-applies website-only
-  edits (b instead of q, upright fee formula, "As of 2027" answers). Add any new website-only edit there too.
+  edits (b instead of q, upright fee formula, buying only, "As of 2027" answers). Add any new website-only edit there too.
   Classical Economics is **not** regenerated (edited by hand).
 - The PDF version is `teaching/MoneyBanking2026.pdf` (from Colin's OneDrive
   `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
