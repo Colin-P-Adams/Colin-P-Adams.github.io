@@ -7,7 +7,7 @@ permalink: /money-and-banking/prediction-markets/
 
 Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a public good.
 
-## The Basics
+## Basics
 
 An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, and its price is set by supply and demand.
 
