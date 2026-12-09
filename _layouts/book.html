@@ -50,5 +50,45 @@ layout: single
     }
     window.addEventListener('scroll', update, { passive: true });
     update();
+
+    /* Mouse users on wide screens: hovering over a section shows its
+       subsections in a small panel to the right of the box (or the left on
+       narrower screens). The list itself never
+       moves, and the panel closes when the mouse moves off. */
+    var menu = document.querySelector('.book .toc__menu');
+    var box = menu && menu.closest('details');
+    if (!menu || !window.matchMedia('(hover: hover)').matches) return;
+    var fly = document.createElement('div');
+    fly.className = 'toc-flyout';
+    document.body.appendChild(fly);
+    var owner = null;
+    function hide() { fly.classList.remove('show'); owner = null; }
+    function show(li) {
+      var sub = li.querySelector(':scope > ul');
+      if (!sub || li.classList.contains('toc-open') || window.innerWidth < 1100) { hide(); return; }
+      owner = li;
+      fly.innerHTML = '';
+      fly.appendChild(sub.cloneNode(true));
+      var r = li.getBoundingClientRect(), b = box.getBoundingClientRect();
+      fly.style.top = r.top + 'px';
+      /* Right of the box when there is room, otherwise left of it */
+      if (window.innerWidth - b.right >= 236) {
+        fly.style.left = (b.right + 6) + 'px'; fly.style.right = 'auto';
+      } else {
+        fly.style.right = (window.innerWidth - b.left + 6) + 'px'; fly.style.left = 'auto';
+      }
+      fly.classList.add('show');
+    }
+    menu.querySelectorAll(':scope > li').forEach(function (li) {
+      li.addEventListener('mouseenter', function () { show(li); });
+      li.addEventListener('mouseleave', function (e) {
+        if (owner === li && !fly.contains(e.relatedTarget)) hide();
+      });
+    });
+    fly.addEventListener('mouseleave', function (e) {
+      if (!(owner && owner.contains(e.relatedTarget))) hide();
+    });
+    fly.addEventListener('click', hide);
+    window.addEventListener('scroll', hide, { passive: true });
   })();
 </script>

@@ -340,3 +340,50 @@ details.collapsible-box[open] > summary::before {
 .book figure.map img {
   max-width: 640px;
 }
+
+/* Hover panel that shows a section's subsections beside the "On This Page" box */
+.toc-flyout {
+  display: none;
+  position: fixed;
+  z-index: 30;
+  width: 220px;
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  &.show {
+    display: block;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+    border-bottom: 1px solid $border-color;
+  }
+
+  li:last-child {
+    border-bottom: 0;
+  }
+
+  a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    font-family: $sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: $primary-color;
+    background: $lighter-gray;
+    text-decoration: underline;
+  }
+}
