@@ -5,7 +5,7 @@ permalink: /money-and-banking/practice-problems/
 
 {% include money-and-banking/toc %}
 
-These are all of the practice problems from the book, organized by chapter. I recommend you work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam.
+These are all of the practice problems from the book, organized by chapter. I recommend you work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam. A PDF version of these practice problems is available <a href="/teaching/MoneyBanking2026.pdf" target="_blank">here</a>.
 
 ## Chapter 2: Classical Economics
 
