@@ -335,7 +335,7 @@ If prediction markets are efficient, the price is the best available forecast of
 
 Prediction markets do a good job of predicting outcomes. Research finds that prices closely match how often events occur, and prices become more accurate as the end date gets closer, since more public information creates a more accurate forecast. There is also evidence against perfect efficiency.
 
-- **Favorite-Longshot Bias**: events that are (very) unlikely to occur (longshots or underdogs) are overpriced, while events that are (very) likely to occur (favorites) are underpriced. This bias is well known in both event contracts and sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
+- **Favorite-Longshot Bias**: the tendency for unlikely outcomes (longshots or underdogs) to be overpriced and likely outcomes (favorites) to be underpriced, common in event contracts and sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
 - **Bad-times outcomes are slightly overpriced.** Yes contracts on bad events, like high unemployment or high inflation, are overpriced. People tend to believe bad things are much more likely than they are. These contracts may also serve as insurance against bad times. A risk averse person should bet on bad things happening, since the contract pays out when the bad event happens, making it not so bad.
 - **Thin Markets**: markets with few trades or participants. Their predictions tend to be less accurate, since a few people can drive the market themselves, which makes it hard for the market to be efficient.
 - **Errors are concentrated at the extremes.** Contracts priced near $0 and $1 are typically thin, and fees are more likely to make trades unprofitable there.
@@ -582,7 +582,7 @@ Event contracts are not perfect substitutes for futures contracts.
 
 **Event Contract**: A contract, traded on a designated contract market, that pays $1 if the stated event happens and $0 if it doesn't
 
-**Favorite-Longshot Bias**: The common pattern in which events that are (very) unlikely to occur (longshots or underdogs) are overpriced, while events that are (very) likely to occur (favorites) are underpriced. This bias is well known in both event contracts and sports gambling
+**Favorite-Longshot Bias**: The tendency for unlikely outcomes (longshots or underdogs) to be overpriced and likely outcomes (favorites) to be underpriced, common in event contracts and sports gambling
 
 **Free Rider**: Someone who benefits from a good, service, or group effort without paying or contributing their fair share, which often leads to public goods being underprovided
 
