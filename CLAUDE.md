@@ -39,7 +39,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
 - **Key terms** (section at the end of each chapter): alphabetical, `**Term**: definition`, Title Case, no final
-  period. Bold each key term the **first time** it appears in the chapter body. A bold list label counts as that
+  period. Bold each key term the **first time** it appears in the chapter body. The chapter's opening paragraph is a preview and does
+  not count: bold the first mention after it. A bold list label counts as that
   bolding (don't bold the same term twice in a row). Definitions in the text must match the Key Terms list.
   Open issue: a key term that is also a section heading is bold in the paragraph right after the heading (e.g.,
   Aggregate Demand). Colin wants to solve this later; leave it for now.

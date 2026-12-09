@@ -5,7 +5,7 @@ permalink: /money-and-banking/prediction-markets/
 
 {% include money-and-banking/toc %}
 
-Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a **public good**.
+Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a public good.
 
 ## Basics
 
