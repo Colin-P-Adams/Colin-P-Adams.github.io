@@ -5,7 +5,7 @@ permalink: /money-and-banking/prediction-markets/
 
 {% include money-and-banking/toc %}
 
-Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a public good.
+Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a **public good**.
 
 ## Basics
 
@@ -47,7 +47,7 @@ It helps to compare a derivative to the asset underneath it.
 | If the S&P 500 rises | You gain | The contract is more likely to pay, so its price rises |
 | Regulated by | SEC | CFTC |
 
-Event contracts are also related to futures contracts, which we will see again when we talk about hedging.
+Event contracts are also related to **futures contracts**, which we will see again when we talk about **hedging**.
 
 | | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
@@ -324,7 +324,7 @@ Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all avail
 1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
 2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
 3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$q_i$$.
-4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that insider trading may actually be beneficial, although it is illegal on CFTC regulated exchanges.
+4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that **insider trading** may actually be beneficial, although it is illegal on CFTC regulated exchanges.
 5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. Traders couldn't profit from being right, so they would have no incentive to "share" their information by trading. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
 
 ### What If Prediction Markets Weren't Efficient?
@@ -350,7 +350,7 @@ So what is the verdict? Large prediction markets are at least as accurate as pro
 
 ## Prediction Markets as a Public Good
 
-Recall that a **Public Good** is a good that is non-rivalrous and non-excludable. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
+Recall that a **Public Good** is a good that is **non-rivalrous** and **non-excludable**. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
 
 - **Non-Rivalrous**: one person's use of a good does not reduce the amount or quality available to others. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
 - **Non-Excludable**: it is impossible, or very difficult and costly, to stop people from using a good once it exists, even if they haven't paid for it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
