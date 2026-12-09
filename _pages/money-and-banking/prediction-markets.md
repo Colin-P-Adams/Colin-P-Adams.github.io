@@ -24,7 +24,7 @@ The platform (Kalshi or Polymarket) never sells contracts itself. It is a middle
 
 Prediction markets are available in almost every state, even where sports betting and online betting are not legal. The platform matches traders rather than betting against them, so there is no house like in a casino.
 
-Platforms argue their contracts are **Derivatives**, specifically swaps: contracts whose value comes from something else, here whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market, which Kalshi and Polymarket's US branch are.
+Platforms argue their contracts are **Derivatives**, specifically swaps. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market, which Kalshi and Polymarket's US branch are.
 
 Many states argue that sports contracts are gambling. After all, there is no real difference between betting on Georgia to win and buying a contract that pays if Georgia wins. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest, and many states claim sports contracts are gaming. It has been largely resolved that elections are not games, so election contracts are legal.
 
@@ -165,7 +165,7 @@ Here is one more. Consider Yes contracts on "Will a major regional bank fail thi
 
 First movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so who loses to the first movers?
 
-**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face the **Problem of Adverse Selection**: when one side of a transaction has more or better information than the other party and selects into the market, hurting the uninformed party. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
+**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face a problem of **Asymmetric Information**: when one side of a deal or transaction knows more than the other side. In particular, they face **Adverse Selection**: when one side of a transaction has more or better information than the other and selects into the market, hurting the less informed side. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
 
 Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.60 and sell Yes at $0.61, earning $0.01 for each pair of trades. The implied probability is a 60% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 75% chance rates increase. Professionals act immediately while the prices are still $0.60 and $0.61. They buy Yes at $0.61, since they now believe it is worth $0.75, and no one sells Yes for $0.60. The market makers lose to everyone who acts on the new information before they update their prices.
 
@@ -181,7 +181,7 @@ The title describes the question, but the rules are the contract. Take "Will the
 
 ### Resolution Risk
 
-**Resolution Risk** is the risk that a contract resolves differently from what actually happened. Most resolutions are straightforward: who wins a game or an election, whether a major event happens on or before a certain day, or whether an asset reaches a certain price. Others are much harder.
+**Resolution Risk** is the risk that a contract resolves differently from what actually happened, causing it to pay out incorrectly. Most resolutions are straightforward: who wins a game or an election, whether a major event happens on or before a certain day, or whether an asset reaches a certain price. Others are much harder.
 
 - **Will it be above X degrees in NYC today?** It can be different temperatures in different parts of the city.
 - **Will there be a ceasefire?** What counts as a ceasefire? What if it is broken the following day?
@@ -257,7 +257,7 @@ The weakness is that you must trust one decision maker, and Kalshi has made mist
 
 ### Polymarket's Oracle
 
-Polymarket resolves its contracts with an **Oracle**: a system that reports a real-world outcome so a contract can pay out. Think of the oracle as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
+Polymarket resolves its contracts with an **Oracle**: a system that reports a real-world outcome, which determines the winning (paying) and losing sides of an event contract. Think of the oracle as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
 
 1. **Market creation**: Polymarket writes the resolution rules and submits the question to UMA's Optimistic Oracle.
 2. **Proposal**: after the event or end date, a proposer submits the outcome to the oracle with a $750 bond.
@@ -335,7 +335,7 @@ If prediction markets are efficient, the price is the best available forecast of
 
 Prediction markets do a good job of predicting outcomes. Research finds that prices closely match how often events occur, and prices become more accurate as the end date gets closer, since more public information creates a more accurate forecast. There is also evidence against perfect efficiency.
 
-- **Favorite-Longshot Bias**: very cheap contracts are overpriced and expensive contracts are underpriced. This is very common in sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
+- **Favorite-Longshot Bias**: events that are (very) unlikely to occur (longshots or underdogs) are overpriced, while events that are (very) likely to occur (favorites) are underpriced. This bias is well known in both event contracts and sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
 - **Bad-times outcomes are slightly overpriced.** Yes contracts on bad events, like high unemployment or high inflation, are overpriced. People tend to believe bad things are much more likely than they are. These contracts may also serve as insurance against bad times. A risk averse person should bet on bad things happening, since the contract pays out when the bad event happens, making it not so bad.
 - **Thin Markets**: markets with few trades or participants. Their predictions tend to be less accurate, since a few people can drive the market themselves, which makes it hard for the market to be efficient.
 - **Errors are concentrated at the extremes.** Contracts priced near $0 and $1 are typically thin, and fees are more likely to make trades unprofitable there.
@@ -348,10 +348,10 @@ So what is the verdict? Large prediction markets are at least as accurate as pro
 
 Recall that a **Public Good** is a good that is non-rivalrous and non-excludable. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
 
-- **Non-rivalrous**: me checking the odds that the Fed raises rates doesn't use up the forecast for you.
-- **Non-excludable**: anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
+- **Non-Rivalrous**: one person's use of a good does not reduce the amount or quality available to others. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
+- **Non-Excludable**: it is impossible, or very difficult and costly, to stop people from using a good once it exists, even if they haven't paid for it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
 
-Public goods are typically under-provided, since it is hard to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
+Public goods are typically underprovided, since it is hard to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
 1. **When a government shutdown will end.** Businesses in DC can use this to plan staffing.
 2. **CPI and jobs numbers.** Surveys give one average as the forecast, and so do most existing forecasts, like the weather. Prediction markets give a range of likelihoods.
@@ -359,7 +359,7 @@ Public goods are typically under-provided, since it is hard to profit from them.
 4. **Court rulings and whether bills pass.** Businesses facing new regulation can decide whether to invest in compliance now or wait.
 5. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else free-rides on it. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$q > p$$), you buy Yes, and if you are correct, you profit.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else is a **Free Rider**: someone who benefits from a good, service, or group effort without paying or contributing their fair share. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$q > p$$), you buy Yes, and if you are correct, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
@@ -390,7 +390,7 @@ Their expected profit is huge, so they should buy as many Yes contracts as they 
 
 **The 2025 Nobel Peace Prize.** The eventual winner, María Corina Machado, sat at a 1% to 4% chance of winning for months. About 10 hours before the announcement, after the decision had been made, her price jumped to $0.73. A few accounts drove the jump with trades made around midnight in Norway, and three accounts combined made about $90,000. The Nobel Institute confirmed the information had leaked illegally. The market "knew" the winner about 10 hours before the announcement, and the new information was made public through the price.
 
-**President Trump's teleprompter operator.** **Mention Markets** are contracts on whether a speaker says a specific word or phrase, such as "Will the president say 'fake news' during his address?" Gabriel Perez had operated President Trump's teleprompter since 2016, so he saw draft speeches before they were delivered. From December 2025 to February 2026, he traded on mention markets about Trump's speeches and made about $107,500. He even sold positions mid-speech when Trump skipped lines containing the words he had bet on. Kalshi's surveillance flagged the trades and referred them to the CFTC. Perez had to return all of his profits, paid a $65,000 fine, and received a three-year trading ban. Notice that Perez made the prices more accurate than they would have been without his trading.
+**President Trump's teleprompter operator.** **Mention Markets** are contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase, such as "Will the president say 'fake news' during his address?" Gabriel Perez had operated President Trump's teleprompter since 2016, so he saw draft speeches before they were delivered. From December 2025 to February 2026, he traded on mention markets about Trump's speeches and made about $107,500. He even sold positions mid-speech when Trump skipped lines containing the words he had bet on. Kalshi's surveillance flagged the trades and referred them to the CFTC. Perez had to return all of his profits, paid a $65,000 fine, and received a three-year trading ban. Notice that Perez made the prices more accurate than they would have been without his trading.
 
 **The Maduro raid.** From December 27 to January 3, a new account placed 13 bets, totaling about $33,000 at long odds, that Maduro would be out of power by January 31, 2026. The US captured Maduro on January 3, and the account made a profit of about $410,000. Polymarket flagged the account and referred it to the Department of Justice. A special forces soldier involved in planning the operation was charged with commodities fraud, wire fraud, and theft of government information. This example shows that the price itself can leak secrets. The more efficient a market is, the harder it is to keep secrets.
 
@@ -407,7 +407,7 @@ Under the current rules, insider trading in prediction markets is essentially ba
 **The case against insider trading:**
 
 - **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) spent time and money producing the information. It allowed the employee to know it, often under an NDA, but not to trade on it. When insiders profit from something that isn't theirs, organizations share less information internally, trust fewer people, and spend more on security, which isn't good for anyone.
-- **Moral hazard.** Here, **Moral Hazard** is when a trader can secretly change the outcome of the event they bet on, hurting those who bet on the other side. A speechwriter can write certain words into a speech, causing the event to occur. This is similar to an athlete betting on their own team to lose. The contract isn't forecasting the event anymore, it is causing it.
+- **Moral hazard.** **Moral Hazard** is when one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to. An insider who can secretly change the outcome of the event they bet on hurts everyone who bet on the other side. A speechwriter can write certain words into a speech, causing the event to occur. This is similar to an athlete betting on their own team to lose. The contract isn't forecasting the event anymore, it is causing it.
 - **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or exit the market to protect themselves. Uninformed traders realize they keep losing and leave. But the losers are the ones who fund the forecast. If they leave, the market becomes thin and less accurate, and if enough of them leave, the market stops existing and we lose the forecast entirely.
 - **Prices can leak secrets.** Decisions like military operations, court rulings, and Fed decisions are made expecting them to stay secret until they are announced.
 
@@ -425,7 +425,7 @@ Who trades in prediction markets?
 
 ### Futures Contracts
 
-**Futures Contracts** are agreements to buy or sell a set quantity of something at a set price on a future date. The price is agreed upon today, but the exchange happens later. They are most common for commodities, interest rates, and currencies.
+**Futures Contracts** are agreements to buy or sell a set quantity of something at a set price on a future date. The price is agreed upon today, but the exchange happens later. They are most common in agriculture, for goods like corn and other grains, and also exist for other commodities, interest rates, and currencies.
 
 Suppose a farmer will harvest 10,000 bushels of corn in December. The price of corn in December could be $3.50 or $5.50, so the farmer sells a December futures contract at $4.50 per bushel.
 
@@ -574,15 +574,19 @@ Event contracts are not perfect substitutes for futures contracts.
 
 <div class="key-terms" markdown="1">
 
-**Adverse Selection (Problem of)**: When one side of the transaction has more/better information than the other party and selects into the market, hurting the uninformed party
+**Adverse Selection**: When one side of a transaction has more or better information than the other and selects into the market, hurting the less informed side
 
-**Derivatives**: Contracts whose value comes from something else, such as an event occurring or not
+**Asymmetric Information**: When one side of a deal or transaction knows more than the other side, typically leading to adverse selection or moral hazard
 
-**Event Contract**: A contract that pays $1 if the stated event happens and $0 if it doesn't
+**Derivatives**: Contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps
 
-**Favorite-Longshot Bias**: Very cheap contracts are overpriced and expensive contracts are underpriced
+**Event Contract**: A contract, traded on a designated contract market, that pays $1 if the stated event happens and $0 if it doesn't
 
-**Futures Contracts**: An agreement to buy or sell a set quantity of something at a set price on a future date
+**Favorite-Longshot Bias**: The common pattern in which events that are (very) unlikely to occur (longshots or underdogs) are overpriced, while events that are (very) likely to occur (favorites) are underpriced. This bias is well known in both event contracts and sports gambling
+
+**Free Rider**: Someone who benefits from a good, service, or group effort without paying or contributing their fair share, which often leads to public goods being underprovided
+
+**Futures Contracts**: An agreement to buy or sell a set quantity of something at a set price on a future date, most common in agriculture for goods like corn and other grains
 
 **Hedging**: Taking a position that reduces a risk you already face
 
@@ -592,15 +596,19 @@ Event contracts are not perfect substitutes for futures contracts.
 
 **Market Makers**: Traders who always post prices to buy (bid price) and sell (ask price)
 
-**Mention Markets**: Contracts on whether a speaker says a specific word or phrase
+**Mention Markets**: Contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase
 
-**Moral Hazard**: When a trader can secretly change the outcome of the event they bet on, hurting those who bet on the other side
+**Moral Hazard**: When one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to. This is typically a result of asymmetric information between the two sides
 
-**Oracle**: A system that reports a real-world outcome so a contract can pay out
+**Non-Excludable**: When it is impossible (or very difficult and costly) to stop people from using a good, service, or resource once it exists, even if they haven't paid for it
+
+**Non-Rivalrous**: When one person's use or consumption of a good or resource does not reduce the amount or quality available to others
+
+**Oracle**: A system that reports a real-world outcome, which determines the winning (paying) and losing sides of an event contract
 
 **Public Good**: A good that is non-rivalrous and non-excludable
 
-**Resolution Risk**: Risk that a contract resolves differently from what actually happened
+**Resolution Risk**: Risk that a contract resolves differently from what actually happened, causing it to pay out incorrectly
 
 **Resolution Rules**: The written terms, set before trading begins, that determine how a contract resolves
 
