@@ -1,0 +1,105 @@
+# Guide for Claude: colinpadams.com (Colin Adams)
+
+Colin's academic website (GitHub Pages, AcademicPages / Minimal Mistakes theme), live at https://colinpadams.com.
+The current project is the **Money and Banking online textbook** at `/money-and-banking/`, built from Colin's lecture
+notes and his practice problems. This file is excluded from the site build (`_config.yml` → `exclude`).
+
+## Colin's rules (always follow)
+
+1. **Writing style:** no em dashes anywhere. Concise, direct, confident. No filler, no redundancy between sections.
+2. **Show before changing the look.** For any visual or layout change, build locally and send preview screenshots
+   (before and after) first, then publish once Colin says yes. Number your options and thoughts.
+3. **Phones must not change** unless Colin asks. The mobile layout is approved as is.
+4. **Keep few font styles and sizes.** The "On This Page" box uses the same font, size, weight and color as the
+   chapter list on the left.
+5. **Accessibility may never change how the page looks.** Alt text, ARIA labels and hidden screen reader text are
+   fine; anything visible is not (e.g., the footer's #777 gray was left as is). Every figure needs descriptive alt
+   text.
+6. **Colin trusts Claude to commit and push website changes** once he has approved them. Push to `master` (live) and
+   `money-and-banking-book` together; verify on the live site afterward.
+
+## Textbook content rules
+
+- **Use only terms from Colin's lecture notes.** Don't introduce new jargon. Where the notes have a mistake, fix it
+  and tell Colin.
+- **The book is shorter than the lecture notes.** The notes hold everything Colin might say in class. In the book,
+  keep the 2 or 3 best examples in any list, not all of them.
+- **Use different numbers than the lecture notes** in every worked example, so students see a second example.
+  Real-world facts and rules stay as they are (e.g., Kalshi's 0.07 fee, Polymarket's $750 bond, real cases).
+- **Future-proof.** Prefer generic wording ("the next presidential election", "the Chair of the Fed"). A fact that
+  can change gets "as of 2027". Historical events keep their real dates (e.g., "confirmed in May 2026").
+- **Drop unneeded "The"** in titles and headings (e.g., "Basics", "Yield Curve", "Federal Funds Market").
+- **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
+- **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
+  Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
+- **Key terms** (section at the end of each chapter): alphabetical, `**Term**: definition`, Title Case, no final
+  period. Bold each key term the **first time** it appears in the chapter body. A bold list label counts as that
+  bolding (don't bold the same term twice in a row). Definitions in the text must match the Key Terms list.
+  Open issue: a key term that is also a section heading is bold in the paragraph right after the heading (e.g.,
+  Aggregate Demand). Colin wants to solve this later; leave it for now.
+- **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
+
+## Practice problems
+
+- Each chapter's problems live **once** in `_includes/money-and-banking/problems/<chapter>.md` and are included on
+  the chapter page (under `## Practice Problems`, no intro line) and on the All Practice Problems page.
+- Format: `<div class="problem">`, bold number, parts as a list with `{: .parts}` (shown as (a), (b)…), and one
+  "Show answer" toggle per whole question (`<details class="answer-toggle">`).
+- **Source:** Colin's master LaTeX doc `Money_and_Banking_Practice_Problems.tex` (Overleaf). Chapters 3-12 were
+  generated with `python3 _tools/convert_problems.py <path to .tex>`, which also writes the figures' TikZ files.
+  Running it again reproduces the current includes exactly; `postprocess()` in that script re-applies website-only
+  edits (b instead of q, upright fee formula, "As of 2027" answers). Add any new website-only edit there too.
+  Classical Economics is **not** regenerated (edited by hand).
+- The PDF version is `teaching/MoneyBanking2026.pdf` (from Colin's OneDrive
+  `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
+  Teaching page ("Materials") and at the top of All Practice Problems. The PDF and LaTeX still use q and the older
+  Fed chair and budget answers.
+
+## How the textbook is built
+
+| What | Where |
+|---|---|
+| Pages | `_pages/money-and-banking/*.md` (`index.md` = Table of Contents, `prologue.md`, one file per chapter, `practice-problems.md`) |
+| Chapter list (left sidebar) | `_data/navigation.yml` → `money-and-banking` |
+| Page defaults (layout `book`, no author profile, `sitemap: false`) | `_config.yml` → `defaults`, scope `_pages/money-and-banking` |
+| Layout and scripts | `_layouts/book.html` |
+| Styles | `_sass/_book.scss` (imported in `assets/css/main.scss`) |
+| "On This Page" box | `_includes/money-and-banking/toc` (each page starts with `{% include money-and-banking/toc %}`) |
+| Figures | TikZ sources in `_figures/money-and-banking/<chapter>/`, built to `images/money-and-banking/<chapter>/*.svg` |
+| Sports betting map | `_figures/money-and-banking/prediction-markets-chapter/ch-sports-betting-map.mjs` (Node: `us-atlas`, `topojson-client`, `d3-geo`) |
+
+- **Book layout:** the book opens on the Table of Contents (no separate home page for now). Left sidebar = chapter
+  list. Right sidebar = "On This Page" box (sticky; highlights the section on screen and opens only its
+  subsections). Hovering a section shows its subsections in a pop-out panel to the right of the box (left of it on
+  screens under about 1,700px). On screens 1,400px and wider the middle column shifts right 1.5em.
+- **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III New Topics (12 Prediction
+  Markets). Written so far: 2 Classical Economics and 12 Prediction Markets; the rest say "coming soon" but already
+  show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
+  navigation and Table of Contents).
+- **Figures:** `cd _figures/money-and-banking/<folder> && sh ../../build.sh ../../../images/money-and-banking/<chapter>`.
+  Figures use `scale=0.01` with coordinates in the hundreds; keep every coordinate under about 575 or TeX overflows
+  (use `scale=0.02` and halve the numbers if more room is needed). In the page:
+  `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="map"` for wider
+  figures).
+- **Teaching page** (`_pages/teaching.html`): Money and Banking shows Syllabus | Materials | Textbook.
+
+## How to work
+
+- **Preview locally:** `bundle exec jekyll build --config _config.yml,_tools/local_preview.yml -d /tmp/site`, serve
+  `/tmp/site` on port 4000, and screenshot with Playwright at 1920, 1280 and 390 px wide. The local config points
+  `url` at localhost so the preview uses local CSS.
+- **Push:** `git -c push.negotiate=true push origin HEAD:master HEAD:money-and-banking-book`. GitHub Pages rebuilds in
+  about a minute; check the live page.
+- **Gotchas:**
+  - GitHub Pages compresses HTML onto one line, so `//` comments break inline JavaScript. Use `/* */`.
+  - The theme sets `.nav__list a { color: #FFF !important }`; book styles override it with `.sidebar .nav__list a`.
+  - The sticky element in the right sidebar must be the `details` box, not the `.toc` inside it.
+  - Liquid treats `{{` and `{%` in Markdown as code; avoid them in content.
+
+## Still to do
+
+- Write the remaining chapters (one at a time, from the lecture notes, following the rules above).
+- Possibly shorten Prediction Markets further (Polymarket dispute steps, legal background, hedging math).
+- Solve the heading + bold key term duplication.
+- Early 2027: recheck the sports betting map (Wisconsin online betting not yet live; Nebraska pushing online betting).
+- Colin may send the lecture notes `.tex` so figures can match his originals exactly.
