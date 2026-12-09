@@ -38,7 +38,7 @@ Compare this to traditional sports betting, either in person at a casino or thro
 
 It helps to compare a derivative to the asset underneath it.
 
-| | Underlying Asset | Derivative |
+| <span class="visually-hidden">Feature</span> | Underlying Asset | Derivative |
 |:---|:---|:---|
 | What you buy | A share of an S&P 500 index fund | A contract that pays $1 if the S&P 500 closes above 7,800 on Friday |
 | What you own | A small piece of 500 companies | A claim to $1 if the event happens |
@@ -49,7 +49,7 @@ It helps to compare a derivative to the asset underneath it.
 
 Event contracts are also related to **futures contracts**, which we will see again when we talk about **hedging**.
 
-| | Underlying Asset | Futures Contract | Event Contract |
+| <span class="visually-hidden">Feature</span> | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
 | What you buy | A bushel of corn | An agreement to buy 5,000 bushels of corn at $4.40 per bushel on December 1 | A contract that pays $1 if corn is above $4.40 per bushel on December 1 |
 | What you own | Physical corn | An obligation to buy corn at $4.40 | A claim to $1 if the event happens |
@@ -60,7 +60,7 @@ Event contracts are also related to **futures contracts**, which we will see aga
 
 Finally, compare a contract to a regular sports bet.
 
-| | Sportsbook Bet | Kalshi Contract |
+| <span class="visually-hidden">Feature</span> | Sportsbook Bet | Kalshi Contract |
 |:---|:---|:---|
 | What you buy | A $140 bet to win $60 on the Braves | 200 Braves (Yes) contracts at $0.70 ($140) |
 | What you own | A claim against the sportsbook | A claim to $1 per contract if the Braves win |
@@ -308,7 +308,7 @@ The oracle does not make manipulation impossible.
 
 There have been a handful of contracts where manipulation was suspected, and as of 2027, Polymarket had never overturned a resolution determined by the oracle, even when it said the result was wrong. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization was only about $35 million in 2026. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
 
-| | Kalshi | Polymarket |
+| <span class="visually-hidden">Feature</span> | Kalshi | Polymarket |
 |:---|:---|:---|
 | Who reports the outcome | Kalshi | An approved proposer, with a $750 bond |
 | Who can challenge | Traders ask Kalshi to review | Anyone, with a $750 bond |
