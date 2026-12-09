@@ -90,7 +90,7 @@ $$
 E[\text{Profit of buying No}] = (1 - b) - (1 - p) = p - b > \$0
 $$
 
-To keep things simple, from here on we only talk about **buying**: buying Yes when $$b > p$$ and buying No when $$b < p$$. Selling No works just like buying Yes, and selling Yes works just like buying No, so nearly everything we say about one applies to the other.
+To keep things simple, from here on we only talk about buying: buying Yes when $$b > p$$ and buying No when $$b < p$$. Selling No works just like buying Yes, and selling Yes works just like buying No, so nearly everything we say about one applies to the other.
 
 Suppose a contract on the Fed raising interest rates is priced at $0.45, and you believe there is a 55% chance the Fed raises rates. Your expected profit on 400 contracts is
 
@@ -217,7 +217,7 @@ E[\text{Payoff of Yes}] &= 0.80(1 - 0.50) \times \$1 + (1 - 0.80)(0.50) \times \
 \end{aligned}
 $$
 
-As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. **For the price to equal the implied probability, there must be little chance of error ($$e$$ close to 0).** This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
+As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. For the price to equal the implied probability, there must be little chance of error ($$e$$ close to 0). This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
 
 ## Resolution Dispute Protocols
 

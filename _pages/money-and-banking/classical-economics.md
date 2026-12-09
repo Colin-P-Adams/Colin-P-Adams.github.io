@@ -30,7 +30,7 @@ Classical economists describe the whole economy with a model that looks a lot li
 
 ### Long-Run Aggregate Supply
 
-**Long-Run Aggregate Supply (LRAS)** is the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted. It asks a different question than SRAS: when CPI changes, what will *eventually* happen to production?
+**Long-Run Aggregate Supply (LRAS)** is the total quantity of goods and services an economy can produce when all prices and wages have fully adjusted. It asks a different question than SRAS: when CPI changes, what will eventually happen to production?
 
 Any change has a short-run effect and a long-run effect. Suppose you fail the first exam. In the short run, you feel sad, mad, and maybe consider dropping the class. In the long run, will failing that exam affect you when you are 50? Maybe, but probably not. Short-run effects happen immediately. Long-run effects are what remain once you have adjusted to the change.
 
@@ -38,7 +38,7 @@ Now suppose CPI increased by 10% overnight. In the short run, the effects are ve
 
 <figure><img src="/images/money-and-banking/classical-economics/lras.svg" alt="Long-run aggregate supply curve: a vertical line at RGDP star, with CPI on the vertical axis and RGDP on the horizontal axis."></figure>
 
-This is why LRAS is vertical: in the long run, prices affect nothing. Imagine we added a zero to all of our currency. Some weird things might happen immediately, but quickly every price would be 10 times what it was before, and nothing real would be different. **Only relative costs matter.** In South Korea, 1,000 won is worth about $1, so prices there are about 1,000 times what they are in the US. People get used to the big numbers, and nothing changes, since relative prices are the same. Our standard of living, measured by RGDP, depends on technology, labor, capital, and resources, not prices.
+This is why LRAS is vertical: in the long run, prices affect nothing. Imagine we added a zero to all of our currency. Some weird things might happen immediately, but quickly every price would be 10 times what it was before, and nothing real would be different. Only relative costs matter. In South Korea, 1,000 won is worth about $1, so prices there are about 1,000 times what they are in the US. People get used to the big numbers, and nothing changes, since relative prices are the same. Our standard of living, measured by RGDP, depends on technology, labor, capital, and resources, not prices.
 
 ## Short-Run Equilibrium
 
@@ -95,7 +95,7 @@ CPI rises, RGDP falls to NRGDP, and the unemployment rate returns to 4.5%.
 
 ## Long-Run Equilibrium
 
-Whether the economy starts in a recessionary gap or an inflationary gap, SRAS shifts until SRAS, AD, and LRAS all cross at the same point. **The LRAS curve shows us where our economy is heading.** Since the economy fixes itself, classical economists believe we are normally in long-run equilibrium.
+Whether the economy starts in a recessionary gap or an inflationary gap, SRAS shifts until SRAS, AD, and LRAS all cross at the same point. The LRAS curve shows us where our economy is heading. Since the economy fixes itself, classical economists believe we are normally in long-run equilibrium.
 
 <figure><img src="/images/money-and-banking/classical-economics/long-run-equilibrium.svg" alt="Long-run equilibrium. SRAS, AD, and the vertical LRAS curve all cross at the same point, at CPI star and Y N."></figure>
 
@@ -117,7 +117,7 @@ Being **rational** means making decisions at the margin, only doing things when 
 
 ### Say's Law
 
-**Say's Law**: "Supply creates demand." Say's Law is *not* saying that if you produce something, someone will buy it. To see what it does say, ask why you work or want to earn money. The answer is to consume! Suppose I earned $100. I can do two things with it.
+**Say's Law**: "Supply creates demand." Say's Law is not saying that if you produce something, someone will buy it. To see what it does say, ask why you work or want to earn money. The answer is to consume! Suppose I earned $100. I can do two things with it.
 
 1. **Spend the $100.** If people always spend all of their money, then supply creates demand: producing something of value leads to consumption. This is why we shifted the SRAS curve, not the AD curve, to "fix" the economy. The extra production creates its own demand.
 2. **Save the $100.** What happens then depends on where I save it.

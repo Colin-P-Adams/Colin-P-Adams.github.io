@@ -43,6 +43,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   bolding (don't bold the same term twice in a row). Definitions in the text must match the Key Terms list.
   Open issue: a key term that is also a section heading is bold in the paragraph right after the heading (e.g.,
   Aggregate Demand). Colin wants to solve this later; leave it for now.
+- **Bold only key terms.** No bold or italics for emphasis in the text. Bold labels that start a list item or a
+  short example paragraph (e.g., **Primary market**:, **The Maduro raid.**) are allowed.
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
 
 ## Practice problems
