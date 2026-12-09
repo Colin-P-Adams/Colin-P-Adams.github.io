@@ -24,7 +24,7 @@ The platform (Kalshi or Polymarket) never sells contracts itself. It is a middle
 
 As of 2027, prediction markets are available in almost every state, even where sports betting and online betting are not legal. The platform matches traders rather than betting against them, so there is no house like in a casino.
 
-Platforms argue their contracts are **Derivatives**. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market (DCM), which Kalshi and Polymarket are.
+Platforms argue their contracts are **Derivatives**. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market (DCM), which Kalshi and Polymarket are.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
 Many states argue that sports contracts are gambling. After all, there is no real difference between betting on Georgia to win and buying a contract that pays if Georgia wins. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest, and many states claim sports contracts are gaming. It has been largely resolved that elections are not games, so election contracts are legal.
 
@@ -544,6 +544,12 @@ Event contracts are not perfect substitutes for futures contracts.
 
 1. **Payoffs are all or nothing.** An event contract only pays if the event happens. What if the Fed raises rates by 0.50%? A contract on a 0.25% increase only pays as if rates rose 0.25%, so you may have to buy multiple contracts at different thresholds. Futures gain value with every cent or percentage point, so there is no need for multiple contracts.
 2. **Event contracts cost money up front.** Businesses must pay for the contract today whether or not the event occurs, which makes it more like an insurance premium than a futures contract. Futures contracts cost nothing to enter. Gains and losses are paid as the price moves, not up front.
+
+## Footnotes
+
+<ol class="footnotes-list">
+<li id="fn-1">Technically, Polymarket itself is a foreign company and not a DCM, but its US branch, Polymarket US, is a DCM. Going forward, I do not distinguish between Polymarket and Polymarket US. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+</ol>
 
 ## Key Terms
 

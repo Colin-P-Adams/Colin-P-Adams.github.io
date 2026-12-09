@@ -51,6 +51,18 @@ layout: single
     window.addEventListener('scroll', update, { passive: true });
     update();
 
+    /* Footnote links: jump so the target sits below the fixed top menu. */
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#fn-"], a[href^="#fnref-"]');
+      if (!a) return;
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (!t) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 140 });
+      if (history.pushState) history.pushState(null, '', a.getAttribute('href'));
+    }, true);
+
     /* Mouse users on wide screens: hovering over a section shows its
        subsections in a small panel to the right of the box (or the left on
        narrower screens). The list itself never

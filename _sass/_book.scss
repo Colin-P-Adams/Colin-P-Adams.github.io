@@ -401,3 +401,25 @@ details.collapsible-box[open] > summary::before {
 .book figure.keyed img {
   max-width: 532px;
 }
+
+/* Footnotes: a small raised number in the text links down to the Footnotes
+   section; the arrow after each footnote links back up. */
+.book sup.fn-ref {
+  line-height: 0;
+  font-size: 0.75em;
+
+  a {
+    text-decoration: none;
+    padding: 0 0.1em;
+  }
+}
+
+.book .footnotes-list a.fn-back {
+  text-decoration: none;
+}
+
+/* Keep jump targets clear of the fixed top menu. */
+.book [id^="fn-"],
+.book [id^="fnref-"] {
+  scroll-margin-top: 100px;
+}

@@ -46,6 +46,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Aggregate Demand). Colin wants to solve this later; leave it for now.
 - **Bold only key terms.** No bold or italics for emphasis in the text. Bold labels that start a list item or a
   short example paragraph (e.g., **Primary market**:, **The Maduro raid.**) are allowed.
+- **Footnotes:** in the text, `<sup class="fn-ref" id="fnref-N"><a href="#fn-N" aria-label="Footnote N">N</a></sup>`
+  right after the punctuation. A `## Footnotes` section sits after the chapter content and before `## Key Terms`, as
+  `<ol class="footnotes-list">` with `<li id="fn-N">text <a href="#fnref-N" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>`.
+  A script in `book.html` makes both links jump so the target sits below the top menu.
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
 
 ## Practice problems
