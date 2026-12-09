@@ -598,7 +598,7 @@ Event contracts are not perfect substitutes for futures contracts.
 
 **Mention Markets**: Contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase
 
-**Moral Hazard**: When one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to.
+**Moral Hazard**: When one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to
 
 **Non-Excludable**: When it is impossible (or very difficult and costly) to stop people from using a good, service, or resource once it exists, even if they haven't paid for it
 
@@ -619,7 +619,5 @@ Event contracts are not perfect substitutes for futures contracts.
 </div>
 
 ## Practice Problems
-
-Work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam.
 
 {% include money-and-banking/problems/prediction-markets.md %}
