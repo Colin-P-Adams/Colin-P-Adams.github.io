@@ -29,7 +29,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Use different numbers than the lecture notes** in every worked example, so students see a second example.
   Real-world facts and rules stay as they are (e.g., Kalshi's 0.07 fee, Polymarket's $750 bond, real cases).
 - **Future-proof.** Prefer generic wording ("the next presidential election", "the Chair of the Fed"). A fact that
-  can change gets "as of 2027". Historical events keep their real dates (e.g., "confirmed in May 2026").
+  can change gets "as of 2027", written in the present tense ("As of 2027, 39 states allow…"). Historical events keep their real dates (e.g., "confirmed in May 2026").
 - **Drop unneeded "The"** in titles and headings (e.g., "Basics", "Yield Curve", "Federal Funds Market").
 - **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
 - **Buying only:** Prediction Markets lists all four trades once (buy Yes, sell Yes, buy No, sell No) in Pricing
