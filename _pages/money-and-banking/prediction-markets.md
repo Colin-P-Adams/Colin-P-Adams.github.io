@@ -5,17 +5,17 @@ permalink: /money-and-banking/prediction-markets/
 
 {% include money-and-banking/toc %}
 
-Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday. Platforms like Kalshi and Polymarket have grown quickly, and they bring together nearly every idea from this course. Contracts are priced with supply and demand, they work like bonds, they raise the same efficiency questions as the stock market, and the forecasts they produce are a public good.
+Prediction markets let people trade on whether something will happen: who wins an election, whether the Fed raises rates, whether it rains on Saturday in NYC. Platforms like Kalshi and Polymarket have grown quickly. This chapter covers how contracts are priced, why their prices work as probabilities, how contracts are resolved, and how businesses can use them to manage risk.
 
 ## Basics
 
-An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, and its price is set by supply and demand.
+An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, its price is set by supply and demand, and there is some chance you don't receive payment from the contract.
 
-Consider a contract on which party wins the next presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116. If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
+Consider a contract on which party wins the next presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116 ($0.58 per contract). If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
 
 The price also tells us what the market thinks will happen. **Implied Probability** is the probability of an outcome that is embedded in the price of the contract. It is simply the price. If Democratic party (Yes) sells for $0.58, the market implies the Democratic party has a 58% chance of winning.
 
-The platform (Kalshi or Polymarket) never sells contracts itself. It is a middleman running two markets.
+The platform (Kalshi or Polymarket) never sells contracts itself. It is a middleman implicitly running two markets for each event contract.
 
 1. **Primary market**: the platform matches someone who wants to buy Yes with someone who wants to buy No. Contracts are created and sold in pairs, so for every Yes there is a No. The platform holds the money until the event resolves, then pays $1 per correct contract.
 2. **Secondary market**: the platform matches someone who wants to buy Yes with someone who wants to sell Yes. No new contracts are created. Anyone holding a contract can sell it at any moment, which lets them "cash out" whenever they want.
@@ -24,7 +24,7 @@ The platform (Kalshi or Polymarket) never sells contracts itself. It is a middle
 
 As of 2027, prediction markets are available in almost every state, even where sports betting and online betting are not legal. The platform matches traders rather than betting against them, so there is no house like in a casino.
 
-Platforms argue their contracts are **Derivatives**, specifically swaps. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market, which Kalshi and Polymarket's US branch are.
+Platforms argue their contracts are **Derivatives**. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market (DCM), which Kalshi and Polymarket are.
 
 Many states argue that sports contracts are gambling. After all, there is no real difference between betting on Georgia to win and buying a contract that pays if Georgia wins. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest, and many states claim sports contracts are gaming. It has been largely resolved that elections are not games, so election contracts are legal.
 
