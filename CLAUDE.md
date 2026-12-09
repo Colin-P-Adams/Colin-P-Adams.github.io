@@ -88,6 +88,40 @@ notes and his practice problems. This file is excluded from the site build (`_co
   identical. Both use 0.85rem.
 - **Teaching page** (`_pages/teaching.html`): Money and Banking shows Syllabus | Materials | Textbook.
 
+## How the rest of the site works
+
+- **Theme:** AcademicPages (a fork of Minimal Mistakes) on Jekyll, built and hosted by GitHub Pages from `master`.
+  Custom domain in `CNAME` (`colinpadams.com`). Site settings, the author sidebar (photo, bio, links), plugins and
+  per-folder defaults are in `_config.yml`.
+- **Header menu:** `_data/navigation.yml` → `main` (Research, Teaching, Curriculum Vitae, Contact; Posts is commented
+  out). "Home" is the site title.
+- **Main pages** are written by hand in `_pages/` (mostly HTML inside Markdown files). Edit them directly:
+
+| Page | File | Notes |
+|---|---|---|
+| Home `/` | `_pages/home.md` | Custom full-width layout with its own `<style>` block; photo `images/8-5-26 (No Button).png`; social links |
+| Research `/research/` | `_pages/research.html` | Fields, working papers, published papers, RA work, presentations by year. Abstracts use `<details class="abstract-toggle">` (styled in the page). Paper PDFs in `papers/` |
+| Teaching `/teaching/` | `_pages/teaching.html` | GCSU courses (Personal Finance, Money and Banking) and FSU courses, each with Syllabus / Materials / other links; student comments. Files in `teaching/` (`syllabi/`, `evaluations/`, course PDFs) |
+| Personal Finance Resources | `_pages/personal-finance-resources.html` | Linked from Teaching ("Resources") |
+| Curriculum Vitae `/cv/` | `_pages/cv.md` | HTML CV plus link to `CV.pdf` at the repo root (also the sidebar CV link) |
+| Contact `/contact/` | `_pages/contact.html` | Email, phone, office, student hours, mail address |
+| Money and Banking `/money-and-banking/` | `_pages/money-and-banking/` | The textbook (sections above) |
+
+- **Blog posts:** `_posts/` (7 posts, 2025), images in `images/post images/`. The Posts page (`_pages/posts.html`)
+  exists but is not in the header menu.
+- **Template leftovers:** `_publications/`, `_talks/`, `_teaching/`, `_portfolio/`, `_drafts/`, `talkmap*`,
+  `markdown_generator/`, and sample pages like `_pages/markdown.md` and `non-menu-page.md` came with the theme and
+  are not used by the real pages. Leave them unless Colin asks.
+- **Look and scripts:**
+  - Theme styles: `_sass/` (colors in `_variables.scss`, primary color `#3B6064`), compiled by `assets/css/main.scss`.
+  - Site-wide font and spacing overrides: `assets/css/custom.scss` (served as `custom.css`, loaded in
+    `_includes/head.html`).
+  - `_includes/head/custom.html` loads favicons, MathJax 3 (for `$$` math), GoatCounter and Google Analytics.
+  - Layouts: `_layouts/default.html` (page shell and the copyright footer), `single.html`, `archive.html` (most
+    main pages), `book.html` (textbook).
+- **Other folders:** `images/` (photos, favicons, textbook figures), `webpages/` (PDF copies of GCSU web pages),
+  `assets/` (CSS, JS, fonts).
+
 ## How to work
 
 - **Preview locally:** `bundle exec jekyll build --config _config.yml,_tools/local_preview.yml -d /tmp/site`, serve
