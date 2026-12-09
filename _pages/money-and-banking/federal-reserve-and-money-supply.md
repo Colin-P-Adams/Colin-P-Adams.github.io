@@ -1,5 +1,5 @@
 ---
-title: "Chapter 4: The Federal Reserve and the Money Supply"
+title: "Chapter 4: Federal Reserve and the Money Supply"
 permalink: /money-and-banking/federal-reserve-and-money-supply/
 ---
 

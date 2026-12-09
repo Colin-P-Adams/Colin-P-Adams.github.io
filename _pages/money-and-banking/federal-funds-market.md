@@ -1,5 +1,5 @@
 ---
-title: "Chapter 6: The Federal Funds Market"
+title: "Chapter 6: Federal Funds Market"
 permalink: /money-and-banking/federal-funds-market/
 ---
 

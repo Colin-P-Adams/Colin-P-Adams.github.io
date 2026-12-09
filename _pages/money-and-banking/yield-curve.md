@@ -1,5 +1,5 @@
 ---
-title: "Chapter 9: The Yield Curve"
+title: "Chapter 9: Yield Curve"
 permalink: /money-and-banking/yield-curve/
 ---
 

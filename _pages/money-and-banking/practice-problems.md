@@ -17,7 +17,7 @@ I recommend you work each problem on your own before checking the answer. Readin
 
 {% include money-and-banking/problems/keynesian-economics.md %}
 
-## Chapter 4: The Federal Reserve and the Money Supply
+## Chapter 4: Federal Reserve and the Money Supply
 
 {% include money-and-banking/problems/federal-reserve-and-money-supply.md %}
 
@@ -25,7 +25,7 @@ I recommend you work each problem on your own before checking the answer. Readin
 
 {% include money-and-banking/problems/monetary-policy.md %}
 
-## Chapter 6: The Federal Funds Market
+## Chapter 6: Federal Funds Market
 
 {% include money-and-banking/problems/federal-funds-market.md %}
 
@@ -37,7 +37,7 @@ I recommend you work each problem on your own before checking the answer. Readin
 
 {% include money-and-banking/problems/bonds.md %}
 
-## Chapter 9: The Yield Curve
+## Chapter 9: Yield Curve
 
 {% include money-and-banking/problems/yield-curve.md %}
 

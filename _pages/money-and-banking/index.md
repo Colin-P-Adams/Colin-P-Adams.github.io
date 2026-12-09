@@ -12,15 +12,15 @@ permalink: /money-and-banking/
 - [Chapter 1: Money and Markets](/money-and-banking/money-and-markets/)
 - [Chapter 2: Classical Economics](/money-and-banking/classical-economics/)
 - [Chapter 3: Keynesian Economics](/money-and-banking/keynesian-economics/)
-- [Chapter 4: The Federal Reserve and the Money Supply](/money-and-banking/federal-reserve-and-money-supply/)
+- [Chapter 4: Federal Reserve and the Money Supply](/money-and-banking/federal-reserve-and-money-supply/)
 - [Chapter 5: Monetary Policy](/money-and-banking/monetary-policy/)
-- [Chapter 6: The Federal Funds Market](/money-and-banking/federal-funds-market/)
+- [Chapter 6: Federal Funds Market](/money-and-banking/federal-funds-market/)
 
 ## Part II: Financial Markets
 
 - [Chapter 7: Time Value of Money](/money-and-banking/time-value-of-money/)
 - [Chapter 8: Bonds](/money-and-banking/bonds/)
-- [Chapter 9: The Yield Curve](/money-and-banking/yield-curve/)
+- [Chapter 9: Yield Curve](/money-and-banking/yield-curve/)
 - [Chapter 10: Stocks](/money-and-banking/stocks/)
 - [Chapter 11: Active vs Passive Investing](/money-and-banking/active-vs-passive-investing/)
 
