@@ -75,18 +75,18 @@ Fees always round up. Fees are highest on contracts priced near $0.50 and fall a
 
 ## Pricing Contracts
 
-Why would anyone buy or sell a contract? Because they believe the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$b$$ be your belief that the event happens.
+Why would anyone buy or sell a contract? Because they want to make money! A profit opportunity exists as long as one's belief of the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$b$$ be your belief that the event happens.
 
-- If $$p < b$$, you think the event is more likely than the market does. Buy Yes contracts or sell No contracts.
-
-$$
-E[\text{Profit of buying Yes}] = b \times \$1 - p = b - p > \$0
-$$
-
-- If $$p > b$$, you think the event is less likely than the market does. Buy No contracts or sell Yes contracts. A No contract costs $$1 - p$$ and pays $1 with probability $$1 - b$$, so
+- If $$p < b$$, you think the event is more likely than the market does. This makes buying Yes contracts or selling No contracts profitable.
 
 $$
-E[\text{Profit of buying No}] = (1 - b) - (1 - p) = p - b > \$0
+E[\text{Profit of buying Yes or selling No}] = b \times \$1 - p = b - p > \$0
+$$
+
+- If $$p > b$$, you think the event is less likely than the market does. This makes buying No contracts or selling Yes contracts profitable. A No contract costs $$1 - p$$ and pays $1 with probability $$1 - b$$, so
+
+$$
+E[\text{Profit of buying No or selling Yes}] = (1 - b) - (1 - p) = p - b > \$0
 $$
 
 To keep things simple, from here on we only talk about buying: buying Yes when $$b > p$$ and buying No when $$b < p$$. Selling No works just like buying Yes, and selling Yes works just like buying No, so nearly everything we say about one applies to the other.
