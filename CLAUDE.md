@@ -87,7 +87,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Figures:** `cd _figures/money-and-banking/<folder> && sh ../../build.sh ../../../images/money-and-banking/<chapter>`.
   Figures use `scale=0.01` with coordinates in the hundreds; keep every coordinate under about 575 or TeX overflows
   (use `scale=0.02` and halve the numbers if more room is needed). In the page:
-  `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="map"` for wider
+  `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="keyed"` for a graph with a key beside it, sized so its text matches the 440px market graphs;
+  `class="map"` for wider
   figures).
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
   text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look

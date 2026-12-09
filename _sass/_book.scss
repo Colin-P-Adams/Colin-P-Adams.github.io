@@ -396,3 +396,8 @@ details.collapsible-box[open] > summary::before {
   -webkit-transform: translate3d(0, 0, 0);
   transform: translate3d(0, 0, 0);
 }
+
+/* Graphs with a key beside them: same text size as the 440px market graphs. */
+.book figure.keyed img {
+  max-width: 532px;
+}
