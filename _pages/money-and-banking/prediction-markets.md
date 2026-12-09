@@ -84,11 +84,13 @@ $$
 E[\text{Profit of buying Yes}] = b \times \$1 - p = b - p > \$0
 $$
 
-- If $$p > b$$, you think the event is less likely than the market does. Buy No contracts or sell Yes contracts.
+- If $$p > b$$, you think the event is less likely than the market does. Buy No contracts or sell Yes contracts. A No contract costs $$1 - p$$ and pays $1 with probability $$1 - b$$, so
 
 $$
-E[\text{Profit of selling Yes}] = p - b > \$0
+E[\text{Profit of buying No}] = (1 - b) - (1 - p) = p - b > \$0
 $$
+
+To keep things simple, from here on we only talk about **buying**: buying Yes when $$b > p$$ and buying No when $$b < p$$. Selling No works just like buying Yes, and selling Yes works just like buying No, so nearly everything we say about one applies to the other.
 
 Suppose a contract on the Fed raising interest rates is priced at $0.45, and you believe there is a 55% chance the Fed raises rates. Your expected profit on 400 contracts is
 
@@ -108,25 +110,25 @@ E[\text{Profit, net of fees}] &= \$40 - \$6.93 = \$33.07
 \end{aligned}
 $$
 
-Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.30, and you think there is only an 18% chance of a recession. Since $$b = 0.18 < p = 0.30$$, you think a recession is less likely than the market does, so you sell Yes contracts. Ignoring fees, selling 500 of them gives
+Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.30, and you think there is only an 18% chance of a recession. Since $$b = 0.18 < p = 0.30$$, you think a recession is less likely than the market does, so you buy No contracts at $$1 - 0.30 = \$0.70$$ each. Ignoring fees, buying 500 of them gives
 
 $$
 \begin{aligned}
-E[\text{Profit of selling Yes}] &= p - b = 0.30 - 0.18 = \$0.12 \text{ per contract} \\
-E[\text{Profit of selling 500}] &= \$0.12 \times 500 = \$60
+E[\text{Profit of buying No}] &= p - b = 0.30 - 0.18 = \$0.12 \text{ per contract} \\
+E[\text{Profit of buying 500}] &= \$0.12 \times 500 = \$60
 \end{aligned}
 $$
 
-Remember, when you buy Yes, someone else is either buying No or selling Yes. Just like in the stock market, someone always takes the other side of your trade. We are also assuming traders are risk neutral. Risk averse traders need a larger gap between $$p$$ and $$b$$ before they are willing to trade.
+Remember, when you buy Yes, someone else is buying No. Just like in the stock market, someone always takes the other side of your trade. We are also assuming traders are risk neutral. Risk averse traders need a larger gap between $$p$$ and $$b$$ before they are willing to trade.
 
 ### The Market for a Contract
 
 We can now draw the market for any Yes contract.
 
-- **Demand** is the traders who think $$b > p$$. The lower the price, the better the deal they think they are getting, and the more they want.
-- **Supply** is the traders who think $$b < p$$. The higher the price, the better the deal they think they are getting, and the more they want to sell.
+- **Demand** is the traders who think $$b > p$$, so they buy Yes. The lower the price, the better the deal they think they are getting, and the more they want.
+- **Supply** is the traders who think $$b < p$$, so they buy No. The higher the price of Yes, the cheaper No is, the better the deal they think they are getting, and the more they want.
 
-The price can never go above $1 or below $0. The most a contract can pay is $1, so no one will ever pay more than that, and the least it can pay is $0, so no one will ever sell it for less.
+The price can never go above $1 or below $0. The most a contract can pay is $1, so no one will ever pay more than that, and the least it can pay is $0, so its price can't fall below that.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-market.svg" alt="Contract market. Supply and demand cross at the price p star and quantity Q star. The vertical axis is the price, which is also the implied probability, and runs from $0, or 0%, to $1, or 100%."></figure>
 
@@ -136,8 +138,8 @@ Equilibrium is where the money betting the price is too low equals the money bet
 
 Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation. Consider the market for "Will the Fed raise interest rates at its next meeting?"
 
-- More traders now think the contract is underpriced ($$b > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes or sell No, so demand increases.
-- Fewer traders think the contract is overpriced ($$b < p$$). Fewer people want to sell Yes or buy No, so supply decreases.
+- More traders now think the contract is underpriced ($$b > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes, so demand increases.
+- Fewer traders think the contract is overpriced ($$b < p$$). Fewer people want to buy No, so supply decreases.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-up.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from p star to p prime while the quantity stays at Q star."></figure>
 
@@ -146,7 +148,7 @@ The price increases, matching the change in people's belief that the event will 
 Now consider the same contract, but new data shows the unemployment rate increased last month. The Fed is now likely to engage in expansionary monetary policy: increasing the money supply and lowering the federal funds rate, which lowers all interest rates.
 
 - Fewer traders think the contract is underpriced, so fewer people want to buy Yes. Demand decreases.
-- More traders think the contract is overpriced, so more people want to sell Yes. Supply increases.
+- More traders think the contract is overpriced, so more people want to buy No. Supply increases.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-down.svg" alt="Contract market where demand shifts left to D prime and supply shifts right to S prime. The price falls from p star to p prime while the quantity stays at Q star."></figure>
 

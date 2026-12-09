@@ -32,6 +32,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   can change gets "as of 2027". Historical events keep their real dates (e.g., "confirmed in May 2026").
 - **Drop unneeded "The"** in titles and headings (e.g., "Basics", "Yield Curve", "Federal Funds Market").
 - **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
+- **Buying only:** Prediction Markets lists all four trades once (buy Yes, sell Yes, buy No, sell No) in Pricing
+  Contracts, says that from then on it only talks about buying (selling No works like buying Yes and vice versa), and
+  after that uses only buying Yes and buying No (supply = traders buying No). Market makers, the secondary market
+  and futures still mention selling because that is what they are.
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
 - **Key terms** (section at the end of each chapter): alphabetical, `**Term**: definition`, Title Case, no final
