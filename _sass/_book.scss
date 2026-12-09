@@ -423,3 +423,26 @@ details.collapsible-box[open] > summary::before {
 .book [id^="fnref-"] {
   scroll-margin-top: 100px;
 }
+
+/* Section numbers (12.1, 12.2, ...) on chapter pages, in the headings and in the
+   "On This Page" box. Set by `chapter:` in the page's front matter. Footnotes,
+   Key Terms and Practice Problems stay unnumbered. Subsections are not numbered. */
+.book[data-chapter] {
+  counter-reset: sec toc;
+
+  h2:not(#footnotes):not(#key-terms):not(#practice-problems) {
+    counter-increment: sec;
+
+    &::before {
+      content: var(--ch) "." counter(sec) "\00a0\00a0";
+    }
+  }
+
+  .toc__menu > li > a:not([href="#footnotes"]):not([href="#key-terms"]):not([href="#practice-problems"]) {
+    counter-increment: toc;
+
+    &::before {
+      content: var(--ch) "." counter(toc) "\00a0\00a0";
+    }
+  }
+}

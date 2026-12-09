@@ -6,7 +6,7 @@ layout: single
   Left sidebar: chapter list (set in _config.yml defaults). Right sidebar: the
   "On This Page" box, which each page adds with {% raw %}{% include toc %}{% endraw %}.
 {% endcomment %}
-<div class="book">
+<div class="book"{% if page.chapter %} data-chapter style='--ch: "{{ page.chapter }}"'{% endif %}>
 {{ content }}
 </div>
 <script>

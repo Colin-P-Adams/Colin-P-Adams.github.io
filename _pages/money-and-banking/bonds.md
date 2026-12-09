@@ -1,4 +1,5 @@
 ---
+chapter: 8
 title: "Chapter 8: Bonds"
 permalink: /money-and-banking/bonds/
 ---

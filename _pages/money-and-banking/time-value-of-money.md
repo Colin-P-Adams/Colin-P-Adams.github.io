@@ -1,4 +1,5 @@
 ---
+chapter: 7
 title: "Chapter 7: Time Value of Money"
 permalink: /money-and-banking/time-value-of-money/
 ---

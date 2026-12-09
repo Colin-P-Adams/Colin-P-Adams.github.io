@@ -1,4 +1,5 @@
 ---
+chapter: 12
 title: "Chapter 12: Prediction Markets"
 permalink: /money-and-banking/prediction-markets/
 ---

@@ -1,4 +1,5 @@
 ---
+chapter: 11
 title: "Chapter 11: Active vs Passive Investing"
 permalink: /money-and-banking/active-vs-passive-investing/
 ---
