@@ -37,7 +37,7 @@ Compare this to traditional sports betting, either in person at a casino or thro
 
 ### Event Contracts vs Other Assets
 
-Event contracts are closely related to **futures contracts**, which we will see again when we talk about **hedging**.
+The tables below compare event contracts to **futures contracts**, which we will see again when we talk about hedging, and to regular sports bets.
 
 | <span class="visually-hidden">Feature</span> | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
@@ -47,8 +47,6 @@ Event contracts are closely related to **futures contracts**, which we will see 
 | Value comes from | Supply and demand for corn | The price of corn | The price of corn |
 | If corn's price rises | You gain | You gain on every bushel | The contract is more likely to pay, so its price rises |
 | Regulated by | Not a financial product | CFTC | CFTC |
-
-Finally, compare a contract to a regular sports bet.
 
 | <span class="visually-hidden">Feature</span> | Sportsbook Bet | Kalshi Contract |
 |:---|:---|:---|
@@ -61,7 +59,7 @@ Finally, compare a contract to a regular sports bet.
 
 ### How Platforms Make Money
 
-Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it settles. Kalshi's fee is below, and Polymarket's is structured similarly.
+Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs. The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it resolves. Kalshi's fee is below, and Polymarket's is structured similarly although most complicated.
 
 $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
