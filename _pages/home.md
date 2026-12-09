@@ -123,7 +123,7 @@ redirect_from:
         My research interests are in labor economics, the economics of education, crime economics, and financial literacy. My current work examines how early-life educational policies shape long-run labor market and criminal justice outcomes.
       </p>
       <p>
-        I primarily teach Personal Finance and Money and Banking at GCSU and am consolidating my Money and Banking lecture notes into a single, easy-to-use resource.
+        I primarily teach Personal Finance and Money and Banking at GCSU and am developing open course materials for Money and Banking.
       </p>
 
   <div class="button-container" style="margin-top: 18px;">
