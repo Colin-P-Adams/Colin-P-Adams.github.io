@@ -1,7 +1,10 @@
 <div class="problem" markdown="1">
 
 **1.** You buy 150 Yes contracts on “Will the unemployment rate rise above 4.5% this year?” at &#36;0.42 each. Kalshi charges the fee below on every trade, rounded up to the nearest cent.
- $$\textit{Fee} = 0.07\times\textit{Number of Contracts}\times\textit{Price}\times(1-\textit{Price})$$
+
+$$
+\textit{Fee} = 0.07\times\textit{Number of Contracts}\times\textit{Price}\times(1-\textit{Price})
+$$
 
 1. How much do you pay in fees?
 2. What is the total amount you spend on this trade?
@@ -15,8 +18,14 @@
 1. $$\textit{Fee} = 0.07\times150\times0.42\times(1-0.42) = \$2.5578 \approx \$2.56$$
 2. $$150\times\$0.42 + \$2.56 = \$63.00 + \$2.56 = \$65.56$$
 3. $$\textit{Fee} = 0.07\times150\times0.65\times(1-0.65) = \$2.38875 \approx \$2.39$$
- $$150\times\$0.65 - \$2.39 = \$97.50 - \$2.39 = \$95.11$$
- $$\textit{Profit} = \$95.11 - \$65.56 = \$29.55$$
+
+   $$
+   150\times\$0.65 - \$2.39 = \$97.50 - \$2.39 = \$95.11
+   $$
+
+   $$
+   \textit{Profit} = \$95.11 - \$65.56 = \$29.55
+   $$
 {: .parts}
 
 </div>
@@ -37,7 +46,10 @@
 
 1. Sell Yes contracts, since $$q = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
 2. $$E[\textit{Profit of selling Yes}] = p - q = 0.40 - 0.25 = \$0.15$$ per contract
- $$\$0.15\times200 = \$30$$
+
+   $$
+   \$0.15\times200 = \$30
+   $$
 {: .parts}
 
 </div>
@@ -264,7 +276,10 @@
 <div class="answer" markdown="1">
 
 1. Overpriced. They cost &#36;0.10 but only pay out &#36;0.05 on average.
- $$E[\textit{Profit of buying Yes}] = 0.05 - 0.10 = -\$0.05$$
+
+   $$
+   E[\textit{Profit of buying Yes}] = 0.05 - 0.10 = -\$0.05
+   $$
 2. Traders would sell Yes contracts instead of buying them. Demand decreases and supply increases, so the price falls from $$p^* = \$0.10$$ toward $$p' = \$0.05$$.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a12b-fig10.svg" alt="Supply and demand graph for a Yes contract priced at 10 cents. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from 10 cents to 5 cents."></figure>
@@ -290,9 +305,15 @@
 
 1. You pay the ask price of &#36;0.49 to buy and receive the bid price of &#36;0.47 to sell
 2. The market makers earn the &#36;0.02 spread on each pair of trades
- $$(\$0.49 - \$0.47)\times1{,}000 = \$20$$
+
+   $$
+   (\$0.49 - \$0.47)\times1{,}000 = \$20
+   $$
 3. The market makers sell each Yes contract for &#36;0.49, but it is now worth &#36;0.60
- $$E[\textit{Profit of selling Yes}] = p - q = 0.49 - 0.60 = -\$0.11 \textit{ per contract}$$
+
+   $$
+   E[\textit{Profit of selling Yes}] = p - q = 0.49 - 0.60 = -\$0.11 \textit{ per contract}
+   $$
 {: .parts}
 
 </div>
@@ -352,7 +373,9 @@
    \end{aligned}
    $$
 
-   $$E[\textit{Profit}] = \$0.77 - \$0.75 = \$0.02 \textit{ per contract}$$
+   $$
+   E[\textit{Profit}] = \$0.77 - \$0.75 = \$0.02 \textit{ per contract}
+   $$
 2. $$E[\textit{Profit}] = q - p = 0.80 - 0.75 = \$0.05$$ per contract
 {: .parts}
 
@@ -378,8 +401,12 @@
 2. You forfeit your &#36;750 bond
 3. $$E[\textit{Profit}] = 0.75\times\$375 - 0.25\times\$750 = \$281.25 - \$187.50 = \$93.75$$
 4. Disputing is profitable when the expected gain exceeds the expected loss. Let $$x$$ be the probability you are right:
- $$x\times\$375 = (1-x)\times\$750 \Rightarrow x = \tfrac{2}{3}$$
- You must be more than about 67% sure. Winning pays only half of what losing costs, so people only dispute when they are confident, which discourages frivolous disputes.
+
+   $$
+   x\times\$375 = (1-x)\times\$750 \Rightarrow x = \tfrac{2}{3}
+   $$
+
+   You must be more than about 67% sure. Winning pays only half of what losing costs, so people only dispute when they are confident, which discourages frivolous disputes.
 {: .parts}
 
 </div>
@@ -411,8 +438,12 @@
    \end{aligned}
    $$
 4. On the bond alone, $$0.50\times\$375 - 0.50\times\$750 = -\$187.50$$, so a trader with no position would not dispute. With the contracts:
- $$E[\textit{Total profit}] = 0.50(\$1{,}000 + \$375) + 0.50(-\$750) - \$300 = \$12.50 > -\$300$$
- Yes, you should still dispute. Traders with large positions gain far more from a favorable resolution than the bond, so they will dispute (or vote) even when they are unsure the outcome was wrong. This is why large positions make manipulation possible.
+
+   $$
+   E[\textit{Total profit}] = 0.50(\$1{,}000 + \$375) + 0.50(-\$750) - \$300 = \$12.50 > -\$300
+   $$
+
+   Yes, you should still dispute. Traders with large positions gain far more from a favorable resolution than the bond, so they will dispute (or vote) even when they are unsure the outcome was wrong. This is why large positions make manipulation possible.
 {: .parts}
 
 </div>
@@ -506,8 +537,14 @@
    $$
 
    Choose $$N$$ so the total cost is the same either way
- $$\$15{,}000 - \$0.60N = \$0.40N$$
- $$\Rightarrow N = 15{,}000 \textit{ contracts}$$
+
+   $$
+   \$15{,}000 - \$0.60N = \$0.40N
+   $$
+
+   $$
+   \Rightarrow N = 15{,}000 \textit{ contracts}
+   $$
 3. $$
    \begin{aligned}
    \textit{Total cost if strike} &= \$15{,}000 + \$6{,}000 - \$15{,}000 = \$6{,}000 \\
@@ -567,7 +604,10 @@
 <div class="answer" markdown="1">
 
 1. Revenue is &#36;60,000 with no hurricane and $$\$60{,}000 - \$24{,}000 = \$36{,}000$$ with one
- $$E[\textit{Revenue}] = 0.85\times\$60{,}000 + 0.15\times\$36{,}000 = \$51{,}000 + \$5{,}400 = \$56{,}400$$
+
+   $$
+   E[\textit{Revenue}] = 0.85\times\$60{,}000 + 0.15\times\$36{,}000 = \$51{,}000 + \$5{,}400 = \$56{,}400
+   $$
 2. The hotel is hurt if a hurricane hits, so it buys Yes contracts at &#36;0.20 each. Suppose the hotel buys $$N$$ Yes contracts:
 
    $$
@@ -578,8 +618,14 @@
    $$
 
    Choose $$N$$ so revenue is the same either way
- $$\$36{,}000 + \$0.80N = \$60{,}000 - \$0.20N$$
- $$\Rightarrow N = 24{,}000 \textit{ contracts}$$
+
+   $$
+   \$36{,}000 + \$0.80N = \$60{,}000 - \$0.20N
+   $$
+
+   $$
+   \Rightarrow N = 24{,}000 \textit{ contracts}
+   $$
 3. $$24{,}000\times\$0.20 = \$4{,}800$$
 4. $$
    \begin{aligned}
