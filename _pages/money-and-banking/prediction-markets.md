@@ -30,9 +30,9 @@ Many states argue that sports contracts are gambling. After all, there is no rea
 
 The courts have disagreed. As of 2026, the federal appeals court covering New Jersey had ruled that the contracts are derivatives, implying they are legal federally, while the federal appeals court covering Nevada had ruled that they are sports gambling, implying it is up to the states to regulate them. A split like this is the kind of question the Supreme Court may ultimately settle.
 
-Compare this to traditional sports betting, either in person at a casino or through a sportsbook app. As of 2026, 39 states and Washington, DC allowed some form of it, while the 11 states shown in gray did not.
+Compare this to traditional sports betting, either in person at a casino or through a sportsbook app. As of 2026, 39 states and Washington, DC allowed some form of it. Of those, 28 states and DC allowed both in-person and online betting, 8 states allowed in-person betting only, and 3 allowed online betting only. The other 11 states did not allow it at all.
 
-<figure class="map"><img src="/images/money-and-banking/prediction-markets/ch-sports-betting-map.svg" alt="Map of legal sports betting by state in 2026. Sports betting, in person, online, or both, was legal in 39 states and Washington, DC. It was not legal in 11 states: Alabama, Alaska, California, Georgia, Hawaii, Idaho, Minnesota, Oklahoma, South Carolina, Texas, and Utah."></figure>
+<figure class="map"><img src="/images/money-and-banking/prediction-markets/ch-sports-betting-map.svg" alt="Map of legal sports betting by state in 2026. Both in-person and online betting were legal in 28 states and Washington, DC. In-person betting only was legal in 8 states: Mississippi, Montana, Nebraska, New Mexico, North Dakota, South Dakota, Washington, and Wisconsin. Online betting only was legal in 3 states: Tennessee, Vermont, and Wyoming. Sports betting was not legal in 11 states: Alabama, Alaska, California, Georgia, Hawaii, Idaho, Minnesota, Oklahoma, South Carolina, Texas, and Utah."></figure>
 
 ### Event Contracts vs Other Assets
 
