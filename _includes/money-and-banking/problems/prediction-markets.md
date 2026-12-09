@@ -3,7 +3,7 @@
 **1.** You buy 150 Yes contracts on “Will the unemployment rate rise above 4.5% this year?” at &#36;0.42 each. Kalshi charges the fee below on every trade, rounded up to the nearest cent.
 
 $$
-\textit{Fee} = 0.07\times\textit{Number of Contracts}\times\textit{Price}\times(1-\textit{Price})
+\text{Fee} = 0.07\times\text{Number of Contracts}\times\text{Price}\times(1-\text{Price})
 $$
 
 1. How much do you pay in fees?
@@ -15,16 +15,16 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. $$\textit{Fee} = 0.07\times150\times0.42\times(1-0.42) = \$2.5578 \approx \$2.56$$
+1. $$\text{Fee} = 0.07\times150\times0.42\times(1-0.42) = \$2.5578 \approx \$2.56$$
 2. $$150\times\$0.42 + \$2.56 = \$63.00 + \$2.56 = \$65.56$$
-3. $$\textit{Fee} = 0.07\times150\times0.65\times(1-0.65) = \$2.38875 \approx \$2.39$$
+3. $$\text{Fee} = 0.07\times150\times0.65\times(1-0.65) = \$2.38875 \approx \$2.39$$
 
    $$
    150\times\$0.65 - \$2.39 = \$97.50 - \$2.39 = \$95.11
    $$
 
    $$
-   \textit{Profit} = \$95.11 - \$65.56 = \$29.55
+   \text{Profit} = \$95.11 - \$65.56 = \$29.55
    $$
 {: .parts}
 
@@ -71,7 +71,7 @@ $$
 
 1. The market implies a 55% chance, so it thinks the S&amp;P 500 is less likely to finish higher than you do. Since $$q = 0.70 > p = 0.55$$, buy Yes contracts.
 2. $$\$330 / \$0.55 = 600$$ contracts
-3. $$E[\textit{Profit}] = (q - p)\times600 = (0.70-0.55)\times600 = \$90$$
+3. $$E[\text{Profit}] = (q - p)\times600 = (0.70-0.55)\times600 = \$90$$
 {: .parts}
 
 </div>
@@ -255,7 +255,7 @@ $$
 1. The profits were what analysts expected, so the report contains no new information. The &#36;0.55 price already reflected those expected profits. Beliefs ($$q$$) do not change, so neither curve shifts and the price stays at &#36;0.55.
 
    <figure><img src="/images/money-and-banking/prediction-markets/a11a-fig9.svg" alt="Supply and demand graph for the Yes contract on AMD's stock. Neither curve shifts, so the price stays at p star equals 55 cents."></figure>
-2. No. A good quarter was already expected and priced in, so $$q = p$$ and $$E[\textit{Profit}] = q - p = \$0$$. Like the stock market, you cannot beat an efficient market by trading on public information.
+2. No. A good quarter was already expected and priced in, so $$q = p$$ and $$E[\text{Profit}] = q - p = \$0$$. Like the stock market, you cannot beat an efficient market by trading on public information.
 {: .parts}
 
 </div>
@@ -374,9 +374,9 @@ $$
    $$
 
    $$
-   E[\textit{Profit}] = \$0.77 - \$0.75 = \$0.02 \textit{ per contract}
+   E[\text{Profit}] = \$0.77 - \$0.75 = \$0.02 \textit{ per contract}
    $$
-2. $$E[\textit{Profit}] = q - p = 0.80 - 0.75 = \$0.05$$ per contract
+2. $$E[\text{Profit}] = q - p = 0.80 - 0.75 = \$0.05$$ per contract
 {: .parts}
 
 </div>
@@ -399,7 +399,7 @@ $$
 
 1. You get your &#36;750 bond back plus half of the proposer's bond: $$\$750 + \$375 = \$1{,}125$$, a profit of &#36;375
 2. You forfeit your &#36;750 bond
-3. $$E[\textit{Profit}] = 0.75\times\$375 - 0.25\times\$750 = \$281.25 - \$187.50 = \$93.75$$
+3. $$E[\text{Profit}] = 0.75\times\$375 - 0.25\times\$750 = \$281.25 - \$187.50 = \$93.75$$
 4. Disputing is profitable when the expected gain exceeds the expected loss. Let $$x$$ be the probability you are right:
 
    $$
@@ -427,7 +427,7 @@ $$
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. The contract resolves No, so the contracts pay &#36;0: $$\textit{Profit} = \$0 - 1{,}000\times\$0.30 = -\$300$$
+1. The contract resolves No, so the contracts pay &#36;0: $$\text{Profit} = \$0 - 1{,}000\times\$0.30 = -\$300$$
 2. $$E[\textit{Profit on bond}] = 0.90\times\$375 - 0.10\times\$750 = \$337.50 - \$75 = \$262.50$$
 3. If you win, the contracts pay $$1{,}000\times\$1 = \$1{,}000$$:
 
@@ -465,7 +465,7 @@ $$
 <div class="answer" markdown="1">
 
 1. $$E[\textit{Profit on bond}] = 0.60\times\$375 - 0.40\times\$750 = \$225 - \$300 = -\$75$$. Someone with no contracts would not dispute, since you must be more than about 67% sure for the bond alone to be profitable.
-2. The contract resolves No, so the contracts pay &#36;0: $$\textit{Profit} = \$0 - 2{,}000\times\$0.45 = -\$900$$
+2. The contract resolves No, so the contracts pay &#36;0: $$\text{Profit} = \$0 - 2{,}000\times\$0.45 = -\$900$$
 3. If you win, the contracts pay $$2{,}000\times\$1 = \$2{,}000$$:
 
    $$

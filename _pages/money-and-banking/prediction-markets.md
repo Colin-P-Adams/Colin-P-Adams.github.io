@@ -11,9 +11,9 @@ Prediction markets let people trade on whether something will happen: who wins a
 
 An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, and its price is set by supply and demand.
 
-Consider a contract on which party wins the 2028 presidential election. Suppose you buy 100 Democratic party (Yes) contracts for $64. If a Democrat wins, you get $100, a profit of $36. Otherwise, you get $0 and lose your $64.
+Consider a contract on which party wins the 2028 presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116. If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
 
-The price also tells us what the market thinks will happen. **Implied Probability** is the probability of an outcome that is embedded in the price of the contract. It is simply the price. If Democratic party (Yes) sells for $0.64, the market implies the Democratic party has a 64% chance of winning.
+The price also tells us what the market thinks will happen. **Implied Probability** is the probability of an outcome that is embedded in the price of the contract. It is simply the price. If Democratic party (Yes) sells for $0.58, the market implies the Democratic party has a 58% chance of winning.
 
 The platform (Kalshi or Polymarket) never sells contracts itself. It is a middleman running two markets.
 
@@ -36,7 +36,7 @@ It helps to compare a derivative to the asset underneath it.
 
 | | Underlying Asset | Derivative |
 |:---|:---|:---|
-| What you buy | A share of an S&P 500 index fund | A contract that pays $1 if the S&P 500 closes above 8,000 on Friday |
+| What you buy | A share of an S&P 500 index fund | A contract that pays $1 if the S&P 500 closes above 7,800 on Friday |
 | What you own | A small piece of 500 companies | A claim to $1 if the event happens |
 | Underlying asset | Itself | The S&P 500 |
 | Value comes from | The 500 companies' future profits | The level of the S&P 500 |
@@ -47,8 +47,8 @@ Event contracts are also related to futures contracts, which we will see again w
 
 | | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
-| What you buy | A bushel of corn | An agreement to buy 5,000 bushels of corn at $4.50 per bushel on December 1 | A contract that pays $1 if corn is above $4.50 per bushel on December 1 |
-| What you own | Physical corn | An obligation to buy corn at $4.50 | A claim to $1 if the event happens |
+| What you buy | A bushel of corn | An agreement to buy 5,000 bushels of corn at $4.40 per bushel on December 1 | A contract that pays $1 if corn is above $4.40 per bushel on December 1 |
+| What you own | Physical corn | An obligation to buy corn at $4.40 | A claim to $1 if the event happens |
 | Underlying asset | Itself | Corn | Corn |
 | Value comes from | Supply and demand for corn | The price of corn | The price of corn |
 | If corn's price rises | You gain | You gain on every bushel | The contract is more likely to pay, so its price rises |
@@ -58,7 +58,7 @@ Finally, compare a contract to a regular sports bet.
 
 | | Sportsbook Bet | Kalshi Contract |
 |:---|:---|:---|
-| What you buy | A $150 bet to win $100 on Georgia | 250 Georgia (Yes) contracts at $0.60 ($150) |
+| What you buy | A $140 bet to win $60 on Georgia | 200 Georgia (Yes) contracts at $0.70 ($140) |
 | What you own | A claim against the sportsbook | A claim to $1 per contract if Georgia wins |
 | Underlying asset | None | None |
 | Value comes from | The game | The game |
@@ -73,10 +73,10 @@ $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
 $$
 
-On the $64 purchase of 100 Democratic party (Yes) contracts, the fee is
+On the $116 purchase of 200 Democratic party (Yes) contracts, the fee is
 
 $$
-\text{Kalshi's Fee} = 0.07 \times 100 \times 0.64 \times (1 - 0.64) = \$1.6128 \approx \$1.62
+\text{Kalshi's Fee} = 0.07 \times 200 \times 0.58 \times (1 - 0.58) = \$3.4104 \approx \$3.42
 $$
 
 Kalshi always rounds up. Fees are highest on contracts priced near $0.50 and fall as the price nears $0 or $1. Since platforms earn their money on every trade, they don't care who wins. What they want is trading volume.
@@ -97,12 +97,12 @@ $$
 E[\text{Profit of selling Yes}] = p - q > \$0
 $$
 
-Suppose a contract on the Fed raising interest rates is priced at $0.60, and you believe there is a 70% chance the Fed raises rates. Your expected profit on 250 contracts is
+Suppose a contract on the Fed raising interest rates is priced at $0.45, and you believe there is a 55% chance the Fed raises rates. Your expected profit on 400 contracts is
 
 $$
 \begin{aligned}
-E[\text{Profit per contract}] &= 0.70 \times \$1 - 0.60 = \$0.10 \\
-E[\text{Profit on 250 contracts}] &= \$0.10 \times 250 = \$25
+E[\text{Profit per contract}] &= 0.55 \times \$1 - 0.45 = \$0.10 \\
+E[\text{Profit on 400 contracts}] &= \$0.10 \times 400 = \$40
 \end{aligned}
 $$
 
@@ -110,17 +110,17 @@ The gap between $$p$$ and $$q$$ must be big enough that you still profit after t
 
 $$
 \begin{aligned}
-\text{Kalshi's Fee} &= 0.07 \times 250 \times 0.60 \times (1 - 0.60) = \$4.20 \\
-E[\text{Profit, net of fees}] &= \$25 - \$4.20 = \$20.80
+\text{Kalshi's Fee} &= 0.07 \times 400 \times 0.45 \times (1 - 0.45) = \$6.93 \\
+E[\text{Profit, net of fees}] &= \$40 - \$6.93 = \$33.07
 \end{aligned}
 $$
 
-Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.35, and you think there is only a 20% chance of a recession. Since $$q = 0.20 < p = 0.35$$, you think a recession is less likely than the market does, so you sell Yes contracts. Ignoring fees, selling 300 of them gives
+Now suppose a Yes contract on "Will the economy enter a recession this year?" trades at $0.30, and you think there is only an 18% chance of a recession. Since $$q = 0.18 < p = 0.30$$, you think a recession is less likely than the market does, so you sell Yes contracts. Ignoring fees, selling 500 of them gives
 
 $$
 \begin{aligned}
-E[\text{Profit of selling Yes}] &= p - q = 0.35 - 0.20 = \$0.15 \text{ per contract} \\
-E[\text{Profit of selling 300}] &= \$0.15 \times 300 = \$45
+E[\text{Profit of selling Yes}] &= p - q = 0.30 - 0.18 = \$0.12 \text{ per contract} \\
+E[\text{Profit of selling 500}] &= \$0.12 \times 500 = \$60
 \end{aligned}
 $$
 
@@ -167,7 +167,7 @@ First movers make the largest profit. The biggest expected profit exists right a
 
 **Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face a problem of **Asymmetric Information**: when one side of a deal or transaction knows more than the other side. In particular, they face **Adverse Selection**: when one side of a transaction has more or better information than the other and selects into the market, hurting the less informed side. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
 
-Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.60 and sell Yes at $0.61, earning $0.01 for each pair of trades. The implied probability is a 60% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 75% chance rates increase. Professionals act immediately while the prices are still $0.60 and $0.61. They buy Yes at $0.61, since they now believe it is worth $0.75, and no one sells Yes for $0.60. The market makers lose to everyone who acts on the new information before they update their prices.
+Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is about a 52% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. Professionals act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.
 
 ## Resolution of Contracts
 
@@ -200,28 +200,28 @@ Pr(\text{Event doesn't occur, resolved Yes}) &= (1 - q)e \\
 \end{aligned}
 $$
 
-Suppose you believe there is a 70% chance the Fed raises the federal funds rate ($$q = 0.70$$). If there is no chance of an incorrect resolution ($$e = 0$$), the expected payoff equals your belief.
+Suppose you believe there is an 80% chance the Fed raises the federal funds rate ($$q = 0.80$$). If there is no chance of an incorrect resolution ($$e = 0$$), the expected payoff equals your belief.
 
 $$
-E[\text{Payoff of Yes}] = 0.70(1 - 0) \times \$1 + (1 - 0.70)(0) \times \$1 = \$0.70
+E[\text{Payoff of Yes}] = 0.80(1 - 0) \times \$1 + (1 - 0.80)(0) \times \$1 = \$0.80
 $$
 
-With a 10% chance of an incorrect resolution,
+With a 20% chance of an incorrect resolution,
 
 $$
 \begin{aligned}
-E[\text{Payoff of Yes}] &= 0.70(1 - 0.10) \times \$1 + (1 - 0.70)(0.10) \times \$1 \\
-&= \$0.63 + \$0.03 \\
-&= \$0.66 < \$0.70
+E[\text{Payoff of Yes}] &= 0.80(1 - 0.20) \times \$1 + (1 - 0.80)(0.20) \times \$1 \\
+&= \$0.64 + \$0.04 \\
+&= \$0.68 < \$0.80
 \end{aligned}
 $$
 
-With a 35% chance,
+With a 40% chance,
 
 $$
 \begin{aligned}
-E[\text{Payoff of Yes}] &= 0.70(1 - 0.35) \times \$1 + (1 - 0.70)(0.35) \times \$1 \\
-&= \$0.455 + \$0.105 \\
+E[\text{Payoff of Yes}] &= 0.80(1 - 0.40) \times \$1 + (1 - 0.80)(0.40) \times \$1 \\
+&= \$0.48 + \$0.08 \\
 &= \$0.56
 \end{aligned}
 $$
@@ -230,8 +230,8 @@ And with a 50% chance,
 
 $$
 \begin{aligned}
-E[\text{Payoff of Yes}] &= 0.70(1 - 0.50) \times \$1 + (1 - 0.70)(0.50) \times \$1 \\
-&= \$1 \times 0.50 \times (0.70 + 0.30) \\
+E[\text{Payoff of Yes}] &= 0.80(1 - 0.50) \times \$1 + (1 - 0.80)(0.50) \times \$1 \\
+&= \$1 \times 0.50 \times (0.80 + 0.20) \\
 &= \$0.50
 \end{aligned}
 $$
@@ -267,13 +267,13 @@ Polymarket resolves its contracts with an **Oracle**: a system that reports a re
 6. **Debate and voting period (3 to 4 days)**: both sides post evidence publicly. Voters must stake (lock up) their tokens, so they have something to lose and vote for what they believe is correct. They cannot sell or move their tokens until the vote is over. Staking more tokens means risking more and gives you a larger say in the vote. Votes are hidden until everyone has voted, so voters can't coordinate, which makes telling the truth the best strategy. The majority decides the final resolution.
 7. **Settlement**: among proposers and disputers, the losing side forfeits its bond, and the winning side gets its bond back plus half of the loser's bond ($375). Among voters, those in the minority and those who didn't vote lose 0.1% of their stake, which is paid to the majority voters. Finally, the winning contract pays $1 and the losing contract pays $0.
 
-Suppose a proposer resolves a contract as Yes, and you are 80% sure the proposal is wrong. The proposal is in its second round, so if you dispute by posting a $750 bond, the question goes to a vote. Assume the voters decide correctly. If you are right, you get your bond back plus $375, and if you are wrong, you lose your $750 bond.
+Suppose a proposer resolves a contract as Yes, and you are 85% sure the proposal is wrong. The proposal is in its second round, so if you dispute by posting a $750 bond, the question goes to a vote. Assume the voters decide correctly. If you are right, you get your bond back plus $375, and if you are wrong, you lose your $750 bond.
 
 $$
 \begin{aligned}
-E[\text{Profit of disputing}] &= 0.80 \times \$375 - 0.20 \times \$750 \\
-&= \$300 - \$150 \\
-&= \$150
+E[\text{Profit of disputing}] &= 0.85 \times \$375 - 0.15 \times \$750 \\
+&= \$318.75 - \$112.50 \\
+&= \$206.25
 \end{aligned}
 $$
 
@@ -325,9 +325,9 @@ Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all avail
 
 ### What If Prediction Markets Weren't Efficient?
 
-Efficiency implies that $0.30 contracts resolve Yes about 30% of the time, and the same is true for contracts at every price. Suppose instead that $0.30 contracts resolve Yes 40% of the time. People would buy and hold $0.30 contracts, so demand increases and supply decreases. The price of these contracts rises until it reaches $0.40.
+Efficiency implies that $0.20 contracts resolve Yes about 20% of the time, and the same is true for contracts at every price. Suppose instead that $0.20 contracts resolve Yes 25% of the time. People would buy and hold $0.20 contracts, so demand increases and supply decreases. The price of these contracts rises until it reaches $0.25.
 
-<figure><img src="/images/money-and-banking/prediction-markets/ch-inefficient.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from $0.30 to $0.40 while the quantity stays at Q star."></figure>
+<figure><img src="/images/money-and-banking/prediction-markets/ch-inefficient.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from $0.20 to $0.25 while the quantity stays at Q star."></figure>
 
 If prediction markets are efficient, the price is the best available forecast of the event. To beat it, you need information that the market, made up of millions of people, doesn't have. That means information not known to the public, which could mean insider trading.
 
@@ -378,10 +378,10 @@ None of these people have to pay or trade to benefit. Prediction markets reduce 
 
 **Insider Trading** is trading on important information that is not public, typically obtained through a job or position of trust. Once an insider trades, the price moves and reflects their information too.
 
-Suppose an insider believes an event is almost certain ($$q \approx 1$$) and the price is $0.10.
+Suppose an insider believes an event is almost certain ($$q \approx 1$$) and the price is $0.15.
 
 $$
-E[\text{Profit of buying Yes}] = q - p \approx \$1 - \$0.10 = \$0.90
+E[\text{Profit of buying Yes}] = q - p \approx \$1 - \$0.15 = \$0.85
 $$
 
 Their expected profit is huge, so they should buy as many Yes contracts as they can. The price rises dramatically to reflect what they know. The insider makes the forecast more accurate, which improves the public good. So should we allow insider trading in prediction markets? First, consider some examples.
@@ -427,53 +427,53 @@ Who trades in prediction markets?
 
 **Futures Contracts** are agreements to buy or sell a set quantity of something at a set price on a future date. The price is agreed upon today, but the exchange happens later. They are most common in agriculture, for goods like corn and other grains, and also exist for other commodities, interest rates, and currencies.
 
-Suppose a farmer will harvest 10,000 bushels of corn in December. The price of corn in December could be $3.50 or $5.50, so the farmer sells a December futures contract at $4.50 per bushel.
+Suppose a farmer will harvest 20,000 bushels of corn in December. The price of corn in December could be $3.80 or $5.20, so the farmer sells a December futures contract at $4.40 per bushel.
 
-If corn falls to $3.50,
-
-$$
-\begin{aligned}
-\text{Revenue from corn} &= 10{,}000 \times \$3.50 = \$35{,}000 \\
-\text{Revenue on futures contract} &= (\$4.50 - \$3.50) \times 10{,}000 = \$10{,}000 \\
-\text{Total revenue} &= \$45{,}000
-\end{aligned}
-$$
-
-If corn rises to $5.50,
+If corn falls to $3.80,
 
 $$
 \begin{aligned}
-\text{Revenue from corn} &= 10{,}000 \times \$5.50 = \$55{,}000 \\
-\text{Revenue on futures contract} &= (\$4.50 - \$5.50) \times 10{,}000 = -\$10{,}000 \\
-\text{Total revenue} &= \$45{,}000
+\text{Revenue from corn} &= 20{,}000 \times \$3.80 = \$76{,}000 \\
+\text{Revenue on futures contract} &= (\$4.40 - \$3.80) \times 20{,}000 = \$12{,}000 \\
+\text{Total revenue} &= \$88{,}000
 \end{aligned}
 $$
 
-The futures contract guarantees the farmer $45,000 no matter what happens. But why hedge if the expected profit is negative? Suppose there is a 55% chance corn rises to $5.50 and a 45% chance it falls to $3.50.
+If corn rises to $5.20,
 
 $$
 \begin{aligned}
-E[\text{Price}] &= 0.55 \times \$5.50 + 0.45 \times \$3.50 = \$4.60 \\
-E[\text{Revenue on futures}] &= (\$4.50 - \$4.60) \times 10{,}000 = -\$1{,}000 \\
-E[\text{Revenue without hedging}] &= \$4.60 \times 10{,}000 = \$46{,}000 \\
-E[\text{Revenue with hedging}] &= \$4.50 \times 10{,}000 = \$45{,}000
+\text{Revenue from corn} &= 20{,}000 \times \$5.20 = \$104{,}000 \\
+\text{Revenue on futures contract} &= (\$4.40 - \$5.20) \times 20{,}000 = -\$16{,}000 \\
+\text{Total revenue} &= \$88{,}000
 \end{aligned}
 $$
 
-The farmer gives up $1,000 of expected revenue to remove $20,000 worth of risk. Why would anyone do this? Because people are risk averse. Suppose the farmer has $40,000 in loan payments. With revenue of $35,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
+The futures contract guarantees the farmer $88,000 no matter what happens. But why hedge if the expected profit is negative? Suppose there is a 60% chance corn rises to $5.20 and a 40% chance it falls to $3.80.
+
+$$
+\begin{aligned}
+E[\text{Price}] &= 0.60 \times \$5.20 + 0.40 \times \$3.80 = \$4.64 \\
+E[\text{Revenue on futures}] &= (\$4.40 - \$4.64) \times 20{,}000 = -\$4{,}800 \\
+E[\text{Revenue without hedging}] &= \$4.64 \times 20{,}000 = \$92{,}800 \\
+E[\text{Revenue with hedging}] &= \$4.40 \times 20{,}000 = \$88{,}000
+\end{aligned}
+$$
+
+The farmer gives up $4,800 of expected revenue to remove $28,000 worth of risk. Why would anyone do this? Because people are risk averse. Suppose the farmer has $80,000 in loan payments. With revenue of $76,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
 
 Futures markets have two problems. First, futures only exist for certain things. What if you want to hedge against a government shutdown or a tariff? Second, futures contracts are large, often with millions of dollars of exposure, which puts them out of reach for small businesses and individuals. Event contracts solve both problems.
 
 ### Hedging with Event Contracts
 
-Suppose the farmer uses an event contract instead: "Corn is below $4.50 per bushel on December 1." The Yes contract trades at $0.45 ($$p = 0.45$$). The farmer is hurt if corn is low, so they buy $$N$$ Yes contracts.
+Suppose the farmer uses an event contract instead: "Corn is below $4.40 per bushel on December 1." The Yes contract trades at $0.40 ($$p = 0.40$$). The farmer is hurt if corn is low, so they buy $$N$$ Yes contracts.
 
-If corn falls to $3.50, the Yes contracts pay $1 each. If corn rises to $5.50, they pay $0.
+If corn falls to $3.80, the Yes contracts pay $1 each. If corn rises to $5.20, they pay $0.
 
 $$
 \begin{aligned}
-\text{Revenue if corn falls} &= \$35{,}000 + N(\$1 - \$0.45) = \$35{,}000 + \$0.55N \\
-\text{Revenue if corn rises} &= \$55{,}000 - N \times \$0.45
+\text{Revenue if corn falls} &= \$76{,}000 + N(\$1 - \$0.40) = \$76{,}000 + \$0.60N \\
+\text{Revenue if corn rises} &= \$104{,}000 - N \times \$0.40
 \end{aligned}
 $$
 
@@ -481,32 +481,32 @@ Choose $$N$$ so revenue is the same either way.
 
 $$
 \begin{aligned}
-\$35{,}000 + \$0.55N &= \$55{,}000 - \$0.45N \\
-\Rightarrow N &= 20{,}000 \text{ contracts} \\
-\text{Total revenue} &= \$35{,}000 + \$0.55(20{,}000) = \$46{,}000
+\$76{,}000 + \$0.60N &= \$104{,}000 - \$0.40N \\
+\Rightarrow N &= 28{,}000 \text{ contracts} \\
+\text{Total revenue} &= \$76{,}000 + \$0.60(28{,}000) = \$92{,}800
 \end{aligned}
 $$
 
-Without hedging, the farmer expects $46,000, but revenue could be as low as $35,000. With hedging, revenue is $46,000 with certainty.
+Without hedging, the farmer expects $92,800, but revenue could be as low as $76,000. With hedging, revenue is $92,800 with certainty.
 
-**Hedging a rate hike.** Suppose a business has a $500,000 variable-rate loan tied one-to-one to the federal funds rate, so a 0.25% increase in the federal funds rate raises its loan rate by 0.25%. If the Fed raises rates by 0.25 percentage points,
-
-$$
-\text{Extra interest} = 0.0025 \times \$500{,}000 = \$1{,}250
-$$
-
-A Yes contract on the Fed raising rates by 0.25 percentage points costs $0.60 ($$p = 0.60$$), so
+**Hedging a rate hike.** Suppose a business has an $800,000 variable-rate loan tied one-to-one to the federal funds rate, so a 0.25% increase in the federal funds rate raises its loan rate by 0.25%. If the Fed raises rates by 0.25 percentage points,
 
 $$
-E[\text{Cost}] = 0.60 \times (-\$1{,}250) + 0.40 \times \$0 = -\$750
+\text{Extra interest} = 0.0025 \times \$800{,}000 = \$2{,}000
 $$
 
-The firm will owe either $0 more or $1,250 more. Suppose it buys $$N$$ Yes contracts.
+A Yes contract on the Fed raising rates by 0.25 percentage points costs $0.70 ($$p = 0.70$$), so
+
+$$
+E[\text{Cost}] = 0.70 \times (-\$2{,}000) + 0.30 \times \$0 = -\$1{,}400
+$$
+
+The firm will owe either $0 more or $2,000 more. Suppose it buys $$N$$ Yes contracts.
 
 $$
 \begin{aligned}
-\text{Profit if the Fed hikes} &= -\$1{,}250 + N(\$1 - \$0.60) = -\$1{,}250 + \$0.40N \\
-\text{Profit if the Fed doesn't hike} &= -N \times \$0.60
+\text{Profit if the Fed hikes} &= -\$2{,}000 + N(\$1 - \$0.70) = -\$2{,}000 + \$0.30N \\
+\text{Profit if the Fed doesn't hike} &= -N \times \$0.70
 \end{aligned}
 $$
 
@@ -514,28 +514,28 @@ The firm should choose $$N$$ so there is no uncertainty about its profits.
 
 $$
 \begin{aligned}
--\$1{,}250 + \$0.40N &= -N \times \$0.60 \\
-\Rightarrow N &= 1{,}250 \text{ contracts}
+-\$2{,}000 + \$0.30N &= -N \times \$0.70 \\
+\Rightarrow N &= 2{,}000 \text{ contracts}
 \end{aligned}
 $$
 
-With 1,250 contracts, the company loses $750 no matter what, but it never loses $1,250. Two takeaways:
+With 2,000 contracts, the company loses $1,400 no matter what, but it never loses $2,000. Two takeaways:
 
 1. Buy one contract for every dollar you would lose if the event occurs.
-2. The guaranteed loss is $$p \times \text{Loss if the event occurs} = 0.60 \times \$1{,}250 = \$750$$. This is the same as the expected cost without hedging, but now it is certain.
+2. The guaranteed loss is $$p \times \text{Loss if the event occurs} = 0.70 \times \$2{,}000 = \$1{,}400$$. This is the same as the expected cost without hedging, but now it is certain.
 
-**Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $30,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.25 ($$p = 0.25$$), but the firm believes a shutdown is less likely than the market does ($$q = 0.20$$).
+**Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$q = 0.25$$).
 
 $$
-E[\text{Revenue unhedged}] = 0.20 \times \$0 + 0.80 \times \$30{,}000 = \$24{,}000
+E[\text{Revenue unhedged}] = 0.25 \times \$0 + 0.75 \times \$40{,}000 = \$30{,}000
 $$
 
-The firm will earn either $0 or $30,000. Suppose it buys $$N$$ Yes contracts.
+The firm will earn either $0 or $40,000. Suppose it buys $$N$$ Yes contracts.
 
 $$
 \begin{aligned}
-\text{Revenue if shutdown} &= \$0 + N(\$1 - \$0.25) = \$0.75N \\
-\text{Revenue if no shutdown} &= \$30{,}000 - N \times \$0.25
+\text{Revenue if shutdown} &= \$0 + N(\$1 - \$0.30) = \$0.70N \\
+\text{Revenue if no shutdown} &= \$40{,}000 - N \times \$0.30
 \end{aligned}
 $$
 
@@ -543,19 +543,19 @@ Choose $$N$$ so there is no uncertainty.
 
 $$
 \begin{aligned}
-\$0.75N &= \$30{,}000 - \$0.25N \\
-\Rightarrow N &= 30{,}000 \text{ contracts} \\
-\text{Revenue} &= \$0.75(30{,}000) = \$22{,}500
+\$0.70N &= \$40{,}000 - \$0.30N \\
+\Rightarrow N &= 40{,}000 \text{ contracts} \\
+\text{Revenue} &= \$0.70(40{,}000) = \$28{,}000
 \end{aligned}
 $$
 
 The firm expects to lose money on the contracts.
 
 $$
-E[\text{Profit on contracts}] = (q - p) \times N = (0.20 - 0.25) \times 30{,}000 = -\$1{,}500
+E[\text{Profit on contracts}] = (q - p) \times N = (0.25 - 0.30) \times 40{,}000 = -\$2{,}000
 $$
 
-Unhedged, the firm expects $24,000 in revenue, but it could earn $0 or $30,000. Hedged, it earns $22,500 for certain. The firm gives up $1,500 in expected revenue so that it never earns $0. Again, this is the same logic as insurance: a small certain cost to avoid a large loss.
+Unhedged, the firm expects $30,000 in revenue, but it could earn $0 or $40,000. Hedged, it earns $28,000 for certain. The firm gives up $2,000 in expected revenue so that it never earns $0. Again, this is the same logic as insurance: a small certain cost to avoid a large loss.
 
 ### Hedging and the Bad-Times Bias
 

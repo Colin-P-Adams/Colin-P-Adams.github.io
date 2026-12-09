@@ -17,6 +17,6 @@
 \node[font=\bfseries, above] at (340,300) {S$'$};
 \node[font=\bfseries, right] at (400,100) {D};
 \node[font=\bfseries, right] at (460,100) {D$'$};
-\node[left] at (0,210) {$\$0.40$};
-\node[left] at (0,150) {$\$0.30$};
+\node[left] at (0,210) {$\$0.25$};
+\node[left] at (0,150) {$\$0.20$};
 \end{tikzpicture}
