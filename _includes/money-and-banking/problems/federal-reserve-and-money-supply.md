@@ -15,7 +15,7 @@
 1. The Fed was created to stop bank runs in 1913.
 2. The Federal Reserve is a private organization with ties to the federal government. A new member of the Board of Governors is appointed every two years by the president and confirmed by the Senate.
 3. The Federal Reserve is led by the Board of Governors which has 7 members. Each governor is appointed by the president and serves a staggered 14 year term. The Federal Reserve also has the Federal Open Market Committee which sets monetary policy.
-4. As of 2026, Kevin Warsh, who was nominated by President Trump and confirmed by the Senate in May 2026.
+4. As of 2027, Kevin Warsh, who was nominated by President Trump and confirmed by the Senate in May 2026.
 {: .parts}
 
 </div>
