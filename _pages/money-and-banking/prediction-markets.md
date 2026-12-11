@@ -89,8 +89,6 @@ $$
 E[\text{Profit of buying No or selling Yes}] = (1 - b) - (1 - p) = p - b > \$0
 $$
 
-To keep things simple, from here on we only talk about buying: buying Yes when $$b > p$$ and buying No when $$b < p$$. Selling No works just like buying Yes, and selling Yes works just like buying No, so nearly everything we say about one applies to the other.
-
 Suppose a contract on the Fed raising interest rates is priced at $0.45, and you believe there is a 55% chance the Fed raises rates. Your expected profit on 400 contracts is
 
 $$
@@ -156,11 +154,11 @@ The price decreases to match the new beliefs, and again the change in quantity i
 
 ### First Movers and Market Makers
 
-Similar to the stock market, first movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so someone must lose out to the market makers.
+As in the stock market, first movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so who loses to the first movers? Usually the market makers.
 
-**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which is most commonly $0.01, and they don't care about the outcome. Market makers face **Asymmetric Information**, since other traders may know more than they do. The danger is **Adverse Selection**, because the traders who choose to take their prices are often the ones who know something they don't. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs. This results in market makers buying or selling at old prices to the first movers who are working off information from the future. 
+**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which is most commonly $0.01, and they don't care about the outcome. Market makers face **Asymmetric Information**, since other traders may know more than they do. The danger is **Adverse Selection**, because the traders who choose to take their prices are often the ones who know something they don't. When news changes people's beliefs, first movers immediately trade at the market makers' old prices, using information the market makers haven't priced in yet.<sup class="fn-ref" id="fnref-3"><a href="#fn-3" aria-label="Footnote 3">3</a></sup>
 
-Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is roughly 52.5% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. First movers act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes to the market maker for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.
+Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is about 52.5%. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. First movers act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes to the market makers for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.<sup class="fn-ref" id="fnref-4"><a href="#fn-4" aria-label="Footnote 4">4</a></sup>
 
 ## Resolution of Contracts
 
@@ -170,7 +168,7 @@ Consider a market on "Will interest rates increase?" around the time of a CPI re
 - **End date**: when the contract can resolve.
 - **Edge cases**: what happens in unusual but predictable situations.
 
-The title describes the question, but the rules are the contract. Take "Will the Fed raise interest rates at its December meeting?" The source is the FOMC statement on the Federal Reserve's website, and the contract resolves Yes if the FOMC raises its federal funds rate target. But what if the Fed raises rates at an emergency meeting in November instead? These are the kinds of predictable unusual situations that the rules try to outline before trading begins. Often these edge cases are known to be a concern because they have occured in previous similar event contracts.
+The title describes the question, but the rules are the contract. Take "Will the Fed raise interest rates at its December meeting?" The source is the FOMC statement on the Federal Reserve's website, and the contract resolves Yes if the FOMC raises its federal funds rate target. But what if the Fed raises rates at an emergency meeting in November instead? The rules settle predictable edge cases like this before trading begins, often because they have come up in similar contracts before.
 
 ### Resolution Risk
 
@@ -545,6 +543,8 @@ Event contracts are not perfect substitutes for futures contracts.
 <ol class="footnotes-list">
 <li id="fn-1">Technically, Polymarket itself is a foreign company and not a DCM, but its US branch, Polymarket US, is a DCM. Going forward, I do not distinguish between Polymarket and Polymarket US. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-2">This is most similar to how casinos take a rake of the pot in poker. There the casino also doesn't care who wins since their profits are certain. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-3">Market makers know this risk well. Platforms help them absorb it by paying them, through rebates or rewards, for keeping buy and sell orders open, so market making can still be profitable despite adverse selection. <a href="#fnref-3" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-4">As with other assets and derivatives, market makers widen the bid-ask spread when prices are volatile or markets are thin to limit this risk. <a href="#fnref-4" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
