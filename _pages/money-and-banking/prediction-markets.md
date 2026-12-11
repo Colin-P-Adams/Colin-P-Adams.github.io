@@ -547,7 +547,7 @@ Event contracts are not perfect substitutes for futures contracts.
 <li id="fn-2">This is most similar to how casinos take a rake of the pot in poker. There the casino also doesn't care who wins since their profits are certain. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-3">Market makers know this risk well. Platforms help them absorb it by paying them, through rebates or rewards, for keeping buy and sell orders open, so market making can still be profitable despite adverse selection. <a href="#fnref-3" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-4">As with other assets and derivatives, market makers widen the bid-ask spread when prices are volatile or markets are thin to limit this risk. <a href="#fnref-4" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
-<li id="fn-5">Past \(e = 0.50\), a Yes contract starts to act like a No contract with a \(1 - e\) chance of resolution error. At \(e = 1\), a Yes contract pays only when the event doesn't occur, so it is effectively a No contract with no chance of error. <a href="#fnref-5" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-5">Above \(e = 0.50\), a Yes contract starts to act like a No contract with a \(1 - e\) chance of resolution error. At \(e = 1\), a Yes contract pays only when the event doesn't occur, so it is effectively a No contract with no chance of error. <a href="#fnref-5" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
