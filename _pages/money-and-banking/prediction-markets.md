@@ -156,11 +156,11 @@ The price decreases to match the new beliefs, and again the change in quantity i
 
 ### First Movers and Market Makers
 
-First movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so who loses to the first movers?
+Similar to the stock market, first movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so someone must lose out to the market makers.
 
-**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face **Asymmetric Information**, since other traders may know more than they do. The danger is **Adverse Selection**, because the traders who choose to take their prices are often the ones who know something they don't. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
+**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which is most commonly $0.01, and they don't care about the outcome. Market makers face **Asymmetric Information**, since other traders may know more than they do. The danger is **Adverse Selection**, because the traders who choose to take their prices are often the ones who know something they don't. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs. This results in market makers buying or selling at old prices to the first movers who are working off information from the future. 
 
-Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is about a 52% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. Professionals act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.
+Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is roughly 52.5% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. First movers act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes to the market maker for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.
 
 ## Resolution of Contracts
 
@@ -168,15 +168,15 @@ Consider a market on "Will interest rates increase?" around the time of a CPI re
 
 - **Resolution source**: where the outcome comes from.
 - **End date**: when the contract can resolve.
-- **Edge cases**: what happens in unusual situations.
+- **Edge cases**: what happens in unusual but predictable situations.
 
-The title describes the question, but the rules are the contract. Take "Will the Fed raise interest rates at its December meeting?" The source is the FOMC statement on the Federal Reserve's website, and the contract resolves Yes if the FOMC raises its federal funds rate target. But what if the Fed raises rates at an emergency meeting in November instead? The rules must say how this case resolves before trading begins.
+The title describes the question, but the rules are the contract. Take "Will the Fed raise interest rates at its December meeting?" The source is the FOMC statement on the Federal Reserve's website, and the contract resolves Yes if the FOMC raises its federal funds rate target. But what if the Fed raises rates at an emergency meeting in November instead? These are the kinds of predictable unusual situations that the rules try to outline before trading begins. Often these edge cases are known to be a concern because they have occured in previous similar event contracts.
 
 ### Resolution Risk
 
 **Resolution Risk** is the risk that a contract resolves differently from what actually happened, causing it to pay out incorrectly. Most resolutions are straightforward: who wins a game or an election, whether a major event happens on or before a certain day, or whether an asset reaches a certain price. Others are much harder.
 
-- **Will there be a ceasefire?** What counts as a ceasefire? What if it is broken the following day?
+- **Will there be a ceasefire?** What exactly counts as a ceasefire? What if it is broken the following day?
 - **Will the Chair of the Fed say "recession" at their next press conference?** Does "recessionary" count?
 - **Will the unemployment rate be above 4.5% on this date?** The BLS issues initial unemployment numbers, then revises them as more data becomes available.
 
