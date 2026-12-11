@@ -125,7 +125,7 @@ Remember, when you buy Yes, someone else is buying No. Just like in the stock ma
 We can now draw the market for any Yes contract.
 
 - **Demand** is the traders who think $$b > p$$, so they buy Yes. The lower the price, the better the deal they think they are getting, so the quantity they demand increases.
-- **Supply** is the traders who think $$b < p$$, so they buy No. The higher the price of Yes, the cheaper No is, the better the deal they think they are getting, so the quantity they supply increases (i.e. they are willing to sell more).
+- **Supply** is the traders who think $$b < p$$, so they buy No. The higher the price of Yes, the cheaper No is, the better the deal they think they are getting, so the quantity they supply increases (i.e., they are willing to sell more).
 
 The most a contract can pay is $1, so no one will ever pay more than that for a contract, and the least it can pay is $0, so no one will ever sell for less than that. This makes $1 a price ceiling and $0 a price floor for event contracts. Since any transaction requires fees to be paid, no one can profit at $1. Additionally, no contract is ever certain to pay or certain not to pay until after it has already resolved, so the price can get very close to $1 or $0 but never actually reach them. They act like asymptotes for the supply and demand curves.
 
@@ -135,16 +135,16 @@ Equilibrium is where the quantity of money betting the price is too low equals t
 
 ## Why Price Equals Implied Probability
 
-Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation. Consider the market for "Will the Fed raise interest rates at its next meeting?" This will increase traders belief that interest rates will increase, $$b$$.
+Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation. Consider the market for "Will the Fed raise interest rates at its next meeting?" This will increase traders' belief that interest rates will rise, $$b$$.
 
 - More traders now think the contract is underpriced ($$b > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes, so demand increases.
 - Fewer traders think the contract is overpriced ($$b < p$$). Fewer people want to buy No, so supply decreases.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-up.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from p star to p prime while the quantity stays at Q star."></figure>
 
-Thus people who were considering selling may now consider buying more contracts. Causing those on the supply side of the market to switch to the demand side. Overall this increases the price of the contract, matching the change in people's belief that the event will occur. The new price $$p'$$ is where the same amount of money bets the contract is undervalued as overvalued, similar to $$p$$ with the old beliefs $$b$$. The change in quantity is ambiguous due to the law of concurrent shifts.
+Thus, people who were considering selling may now consider buying more contracts, causing those on the supply side of the market to switch to the demand side. Overall, this increases the price of the contract, matching the change in people's belief that the event will occur. The new price $$p'$$ is where the same amount of money bets the contract is undervalued as overvalued, similar to $$p$$ with the old beliefs $$b$$. The change in quantity is ambiguous due to the law of concurrent shifts.
 
-Now consider the same contract, but new data shows the unemployment rate increased last month. The Fed is now likely to engage in expansionary monetary policy: increasing the money supply and lowering the federal funds rate, which lowers all interest rates. Thus people will believe it is less likely that interest rates increase at the next meeting, meaning $$b$$ decreases. 
+Now consider the same contract, but new data shows the unemployment rate increased last month. The Fed is now likely to engage in expansionary monetary policy: increasing the money supply and lowering the federal funds rate, which lowers all interest rates. Thus, people will believe it is less likely that interest rates increase at the next meeting, meaning $$b$$ decreases.
 
 - Fewer traders think the contract is underpriced, so fewer people want to buy Yes. Demand decreases.
 - More traders think the contract is overpriced, so more people want to buy No. Supply increases.
