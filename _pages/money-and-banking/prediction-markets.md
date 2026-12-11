@@ -37,7 +37,7 @@ Compare this to traditional sports betting, either in person at a casino or thro
 
 ### Event Contracts vs Other Assets
 
-The tables below compare event contracts to **futures contracts**, which we will see again when we talk about hedging, and to regular sports bets.
+The tables below compare event contracts to futures contracts, which we will see again when we talk about hedging, and to regular sports bets.
 
 | <span class="visually-hidden">Feature</span> | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
@@ -158,7 +158,7 @@ The price decreases to match the new beliefs, and again the change in quantity i
 
 First movers make the largest profit. The biggest expected profit exists right after news comes out, before the price adjusts, so those who act on new information before anyone else earn the most. But prediction markets are a zero-sum game (before fees), so who loses to the first movers?
 
-**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face a problem of **Asymmetric Information**: when one side of a deal or transaction knows more than the other side. In particular, they face **Adverse Selection**: when one side of a transaction has more or better information than the other and selects into the market, hurting the less informed side. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
+**Market Makers** are traders who always post prices to buy (the bid price) and sell (the ask price). They earn the spread between the two prices, which can be as small as $0.01, and they don't care about the outcome. Market makers face **Asymmetric Information**, since other traders may know more than they do. The danger is **Adverse Selection**, because the traders who choose to take their prices are often the ones who know something they don't. Market makers set their prices at some point in time. When new information changes people's beliefs, traders immediately buy or sell at the market makers' old prices with their updated beliefs.
 
 Consider a market on "Will interest rates increase?" around the time of a CPI report. Market makers are willing to buy Yes at $0.52 and sell Yes at $0.53, earning $0.01 for each pair of trades. The implied probability is about a 52% chance that rates increase. Then the report says inflation is higher than expected, and people now think there is a 70% chance rates increase. Professionals act immediately while the prices are still $0.52 and $0.53. They buy Yes at $0.53, since they now believe it is worth $0.70, and no one sells Yes for $0.52. The market makers lose to everyone who acts on the new information before they update their prices.
 
@@ -235,7 +235,7 @@ The weakness is that you must trust one decision maker, and Kalshi has made mist
 
 ### Polymarket's Oracle
 
-Polymarket resolves its contracts with an **Oracle**: a system that reports a real-world outcome, which determines the winning (paying) and losing sides of an event contract. Think of the oracle as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
+Polymarket resolves its contracts with an **Oracle**. Think of the oracle as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
 
 1. **Market creation**: Polymarket writes the resolution rules and submits the question to UMA's Optimistic Oracle.
 2. **Proposal**: after the event or end date, a proposer submits the outcome to the oracle with a $750 bond.
@@ -296,7 +296,7 @@ Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all avail
 1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
 2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
 3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$b_i$$.
-4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that **insider trading** may actually be beneficial, although it is illegal on CFTC regulated exchanges.
+4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that insider trading may actually be beneficial, although it is illegal on CFTC regulated exchanges.
 5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. Traders couldn't profit from being right, so they would have no incentive to "share" their information by trading. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
 
 ### What If Prediction Markets Weren't Efficient?
@@ -311,9 +311,9 @@ If prediction markets are efficient, the price is the best available forecast of
 
 Prediction markets do a good job of predicting outcomes. Research finds that prices closely match how often events occur, and prices become more accurate as the end date gets closer, since more public information creates a more accurate forecast. There is also evidence against perfect efficiency.
 
-- **Favorite-Longshot Bias**: the tendency for unlikely outcomes (longshots or underdogs) to be overpriced and likely outcomes (favorites) to be underpriced, common in event contracts and sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
+- **Favorite-Longshot Bias.** Underdogs (longshots) tend to be overpriced and favorites underpriced, in event contracts and in sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
 - **Bad-times outcomes are slightly overpriced.** Yes contracts on bad events, like high unemployment or high inflation, are overpriced. People tend to believe bad things are much more likely than they are. These contracts may also serve as insurance against bad times. A risk averse person should bet on bad things happening, since the contract pays out when the bad event happens, making it not so bad.
-- **Thin Markets**: markets with few trades or participants. Their predictions tend to be less accurate, since a few people can drive the market themselves, which makes it hard for the market to be efficient.
+- **Thin Markets** are less accurate. With few traders, a handful of people can drive the price themselves, which makes it hard for the market to be efficient.
 - **Errors are concentrated at the extremes.** Contracts priced near $0 and $1 are typically thin, and fees are more likely to make trades unprofitable there.
 
 <figure class="keyed"><img src="/images/money-and-banking/prediction-markets/ch-favorite-longshot.svg" alt="Contract resolution by price. The horizontal axis is the contract price and the vertical axis is the share of contracts that resolve Yes. A dashed gray 45 degree line, marked with a 45 degree angle, shows the efficient price. A key to the right of the graph labels the two lines. The solid line for the actual share sits on the dashed line for most prices, from about $0.20 to $0.80. Below about $0.20 it falls under the dashed line, so cheap contracts are overpriced and happen less often. Above about $0.80 it rises over the dashed line, so expensive contracts are underpriced and happen more often."></figure>
@@ -324,10 +324,10 @@ So what is the verdict? Large prediction markets are at least as accurate as pro
 
 ## Prediction Markets as a Public Good
 
-Recall that a **Public Good** is a good that is **non-rivalrous** and **non-excludable**. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
+Recall that a **Public Good** is both non-rivalrous and non-excludable. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
 
-- **Non-Rivalrous**: one person's use of a good does not reduce the amount or quality available to others. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
-- **Non-Excludable**: it is impossible, or very difficult and costly, to stop people from using a good once it exists, even if they haven't paid for it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
+- **Non-Rivalrous.** One person using a forecast leaves just as much for everyone else. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
+- **Non-Excludable.** No one can be stopped from using it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
 
 Public goods are typically underprovided, since it is hard to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
@@ -335,7 +335,7 @@ Public goods are typically underprovided, since it is hard to profit from them. 
 2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
 3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else is a **Free Rider**: someone who benefits from a good, service, or group effort without paying or contributing their fair share. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else gets to be a **Free Rider**, using your forecast without paying for it. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
@@ -382,7 +382,7 @@ Insider trading in prediction markets is essentially banned in the US.
 **The case against insider trading:**
 
 - **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) produced the information and let the employee know it, often under an NDA, but not trade on it. If insiders can profit from it, organizations share less internally and spend more on security.
-- **Moral hazard.** Moral hazard is when one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to. A speechwriter who bets on a word can simply write it into the speech, like an athlete betting on their own team to lose. The contract no longer forecasts the event, it causes it.
+- **Moral hazard.** Once insiders hold a contract, they can change the outcome. A speechwriter who bets on a word can simply write it into the speech, like an athlete betting on their own team to lose. The contract no longer forecasts the event, it causes it.
 - **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or leave, and uninformed traders who keep losing leave too. Since the losers fund the forecast, the market becomes thin and less accurate, and it can disappear entirely.
 - **Prices can leak secrets.** Decisions like military operations, court rulings, and Fed decisions are made expecting them to stay secret until they are announced.
 

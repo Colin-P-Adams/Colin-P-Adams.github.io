@@ -6,14 +6,14 @@ permalink: /money-and-banking/classical-economics/
 
 {% include money-and-banking/toc %}
 
-There are two mainstream views of macroeconomics. This chapter covers the first, **Classical Economics**: an economic theory that free markets, driven by individuals acting in their own self-interest, allocate resources efficiently on their own. You may have heard this idea called the "invisible hand" or laissez-faire, which means hands off. If classical economists are right, the economy fixes its own problems, and the government does not need to step in.
+There are two mainstream views of macroeconomics. This chapter covers the first, **Classical Economics**, which says that free markets, driven by individuals acting in their own self-interest, allocate resources efficiently on their own. You may have heard this idea called the "invisible hand" or laissez-faire, which means hands off. If classical economists are right, the economy fixes its own problems, and the government does not need to step in.
 
 ## Aggregate Demand and Supply Model
 
 Classical economists describe the whole economy with a model that looks a lot like the goods market from Chapter 1. The difference is in what the axes measure.
 
-- **Consumer Price Index (CPI)**: a measure of prices in the economy over time. CPI takes the place of price.
-- **Real Gross Domestic Product (RGDP)**: the total market value of all goods and services produced, adjusted for inflation. RGDP takes the place of quantity. "Real" means adjusted for inflation, so RGDP only grows when we actually produce more, not when prices rise. For scale, US GDP was $31.4 trillion in 2025.
+- **Consumer Price Index (CPI)** takes the place of price. It tracks how prices across the economy change over time.
+- **Real Gross Domestic Product (RGDP)** takes the place of quantity. It measures everything the economy produces. "Real" means adjusted for inflation, so RGDP only grows when we actually produce more, not when prices rise. For scale, US GDP was $31.4 trillion in 2025.
 
 <figure><img src="/images/money-and-banking/classical-economics/ad-sras.svg" alt="Aggregate demand and short-run aggregate supply. The downward-sloping AD curve and the upward-sloping SRAS curve cross at CPI star and Y star."></figure>
 
@@ -45,13 +45,13 @@ This is why LRAS is vertical: in the long run, prices affect nothing. Imagine we
 
 We assume the economy as a whole operates at, or very close to, equilibrium, where SRAS and AD cross. Most goods sell when they are produced, and most consumers can find something to buy when they want to. We are always in a short-run equilibrium, even when the economy is doing poorly.
 
-The more important question is whether that equilibrium is a good one. Macroeconomics matters most when the economy is bad, and we measure how good or bad it is with the **Unemployment Rate (UER)**: the percent of the labor force who don't have a job, i.e. the percent of those who want to work but can't. This gives the economy three possibilities.
+The more important question is whether that equilibrium is a good one. Macroeconomics matters most when the economy is bad, and we measure how good or bad it is with the **Unemployment Rate (UER)**, the share of people who want to work but can't find a job. This gives the economy three possibilities.
 
 1. **Recessionary Gap**: the unemployment rate is above 4.5%. This is a "bad" economy.
 2. **Inflationary Gap**: the unemployment rate is below 4.5%.
 3. **Long-Run Equilibrium**: the unemployment rate is about 4.5%. This is where we want to be. Too much unemployment is a bad thing, and so is too little, so this is nicknamed a "Goldilocks" economy.
 
-The output level that matches long-run equilibrium is **Natural RGDP (NRGDP)**: the maximum sustainable RGDP, i.e. the RGDP when the unemployment rate is 4.5%. LRAS sits at NRGDP, so LRAS represents the economy at its maximum sustainable potential. We cannot know exactly where LRAS is at any given moment. It is more about where we think the economy is going. What will the unemployment rate be in 10 years? The best guess is about 4.5%, and if it moves far from 4.5%, classical economists say it will work its way back.
+The output level that matches long-run equilibrium is **Natural RGDP (NRGDP)**, the most the economy can keep producing year after year, which happens when the unemployment rate is about 4.5%. LRAS sits at NRGDP, so LRAS represents the economy at its maximum sustainable potential. We cannot know exactly where LRAS is at any given moment. It is more about where we think the economy is going. What will the unemployment rate be in 10 years? The best guess is about 4.5%, and if it moves far from 4.5%, classical economists say it will work its way back.
 
 ## Recessionary Gaps
 
@@ -134,13 +134,13 @@ The economy might not "fix" itself if the assumptions of classical economics are
 ### Wages May Not Be Flexible
 
 - A minimum wage that binds keeps wages from falling during a recessionary gap.
-- Some firms pay **efficiency wages**: when a business pays more than the minimum amount the employee will accept. When the wage is set above equilibrium, more people want to work ($$Q^S$$) than firms want to hire ($$Q^D$$), and the wage does not fall to fix it.
+- Some firms pay **efficiency wages**, more than the least their workers would accept. When the wage is set above equilibrium, more people want to work ($$Q^S$$) than firms want to hire ($$Q^D$$), and the wage does not fall to fix it.
 
 <figure><img src="/images/money-and-banking/classical-economics/labor-market-efficiency-wage.svg" alt="Labor market with the wage set above equilibrium. At that wage, the quantity of labor demanded Q D is less than the quantity supplied Q S."></figure>
 
 ### Prices May Not Be Flexible
 
-Firms face **menu costs**: the cost to change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly.
+Firms face **menu costs** whenever they change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly.
 
 ### People May Not Be Rational
 
