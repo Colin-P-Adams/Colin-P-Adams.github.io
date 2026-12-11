@@ -178,7 +178,7 @@ The title describes the question, but the rules are the contract. Take "Will the
 - **Will the Chair of the Fed say "recession" at their next press conference?** Does "recessionary" count?
 - **Will the unemployment rate be above 4.5% on this date?** The BLS issues initial unemployment numbers, then revises them as more data becomes available.
 
-Let $$e$$ be the probability that a contract resolves incorrectly. From your point of view (belief $$b$$), a Yes contract pays $1 if the event happens and resolves correctly, or if the event doesn't happen but resolves incorrectly.
+Let $$e$$ be the probability that a contract resolves incorrectly. From one's point of view (with belief $$b$$), a Yes contract pays $1 if the event happens and resolves correctly, or if the event doesn't happen but resolves incorrectly.
 
 $$
 \begin{aligned}
@@ -218,7 +218,7 @@ $$
 
 As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. For the implied probability to reflect the probability of the event, there must be little chance of error ($$e$$ close to 0). This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
 
-Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
+Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized with disputed resolutions ultimately being decided by a vote. 
 
 ### Kalshi's Centralized Resolution
 
@@ -227,25 +227,25 @@ Each Kalshi contract names its **Source Agencies**, the official sources used to
 There are several checks on Kalshi:
 
 - All rules and sources are filed with the CFTC before trading begins, and Kalshi answers to the CFTC if it breaks its own rules.
-- Kalshi never takes a side. It has already earned its money through trading, so its profits don't depend on the resolution.
+- Kalshi never takes a side. It has already earned its money through fees on trading, so its profits don't depend on the resolution.
 - If Kalshi keeps getting resolutions wrong, people will stop trading on its platform, so it has every incentive to get them right.
-- Employees of source agencies are banned from trading contracts settled by their agency.
+- Employees of source agencies are banned from trading contracts settled by their agency although how removed someone must be from the employee to trade legally isn't clear. 
 
 The weakness is that you must trust one decision maker, and Kalshi has made mistakes. It once listed the San Francisco Unified School District as the source for a 49ers total points market, and only corrected it after a journalist wrote about it.
 
 ### Polymarket's Oracle
 
-Polymarket resolves its contracts with an **Oracle**. Think of the oracle as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
+Polymarket resolves its contracts with an **Oracle** which should be thought of as code that enforces the rules of the resolution process. People supply the answers, and the oracle itself never decides anything. Polymarket uses the Universal Market Access (UMA) Optimistic Oracle, built by Risk Labs, an organization separate from Polymarket. The process has seven steps.
 
 1. **Market creation**: Polymarket writes the resolution rules and submits the question to UMA's Optimistic Oracle.
 2. **Proposal**: after the event or end date, a proposer submits the outcome to the oracle with a $750 bond.
-3. **Challenge period (2 hours)**: anyone can dispute by posting a matching $750 bond. If no one does, the oracle takes the proposal as the resolution, and the proposer gets their bond back plus a reward. Almost all markets go undisputed.
+3. **Challenge period (2 hours)**: anyone can dispute by posting a matching $750 bond. If no one does, the oracle takes the proposal as the resolution, and the proposer gets their bond back plus a reward. Almost all markets (>99%) go undisputed resulting in the proposer receiving a few dollars for resolving the market correctly.
 4. **First dispute**: the oracle throws out the proposal and opens a new proposal round, so the process starts again. The proposer gets their $750 bond back.
 5. **Second dispute**: if the new proposal is also disputed, the oracle sends the question to a vote of UMA token holders. UMA is a cryptocurrency that gives you the ability to vote on disputed resolutions.
-6. **Debate and voting period (3 to 4 days)**: both sides post evidence publicly. Voters must stake (lock up) their tokens, so they have something to lose and vote for what they believe is correct. They cannot sell or move their tokens until the vote is over. Staking more tokens means risking more and gives you a larger say in the vote. Votes are hidden until everyone has voted, so voters can't coordinate, which makes telling the truth the best strategy. The majority decides the final resolution.
+6. **Debate and voting period (3 to 4 days)**: both sides post evidence publicly. Voters must stake (lock up) their tokens, so they have something to lose and vote for what they believe is correct. They cannot sell or move their tokens until the vote is over. Staking more tokens means risking more and gives you a larger say in the vote. Votes are hidden until everyone has voted, so voters can't coordinate. The majority decides the final resolution.
 7. **Settlement**: among proposers and disputers, the losing side forfeits its bond, and the winning side gets its bond back plus half of the loser's bond ($375). Among voters, those in the minority and those who didn't vote lose 0.1% of their stake, which is paid to the majority voters. Finally, the winning contract pays $1 and the losing contract pays $0.
 
-Suppose a proposer resolves a contract as Yes, and you are 85% sure the proposal is wrong. The proposal is in its second round, so if you dispute by posting a $750 bond, the question goes to a vote. Assume the voters decide correctly. If you are right, you get your bond back plus $375, and if you are wrong, you lose your $750 bond.
+Suppose a proposer resolves a contract as Yes, and you are 85% sure the proposal is wrong. The proposal is in its second round, so if you dispute by posting a $750 bond, the question goes to a vote. Assume the voters decide correctly. If you are right, you get your bond back plus $375, and if you are wrong, you lose your $750 bond. Should you dispute? Yes!
 
 $$
 \begin{aligned}
@@ -265,20 +265,20 @@ x \times \$375 &= (1 - x) \times \$750 \\
 \end{aligned}
 $$
 
-You must be more than about 67% sure. Winning pays half of what losing costs, so only confident traders dispute.
+You must be more than about 66.67% sure. Winning pays half of what losing costs, so only those fairly confident the proposer was incorrect should dispute. Notice the level of certainty about the proposal being incorrect isn't dependant on the price of the contract, number of contracts, etc. as long as the potential disputer is not in the market itself.
 
 This is how the oracle discourages manipulation at every step:
 
 - **Proposers** risk $750 every time they propose and lose it if their proposal is wrong. False proposals are easy to catch, since anyone can check the source within minutes. Correct proposers get their money back plus a reward.
 - **Disputers** earn $375 for disputing a false proposal and lose $750 for disputing a correct one.
-- **Voters** gain tokens for voting with the majority and lose tokens for voting with the minority. Since votes are hidden until everyone has voted, no one can copy anyone else, and each voter has to guess how others will vote.
+- **Voters** gain tokens for voting with the majority and lose tokens for voting with the minority. Since votes are hidden until everyone has voted, copying or collusion is made more difficult, and each voter has to guess how others will vote.
 
 The oracle does not make manipulation impossible.
 
 1. **"Ukraine agrees to Trump mineral deal before April?"** Yes jumped from $0.09 to about $1 out of nowhere and resolved Yes, even though no deal was signed. One UMA whale contributed 5 million tokens through 3 accounts, accounting for 25% of all votes, which led to an incorrect, premature resolution. Polymarket called it unprecedented but refused refunds.
 2. **UFO files declassification.** On 12/6/25, the price went from $0.05 to $0.90 after someone proposed that some procedural government documents counted as declassification. The $16 million market resolved Yes, even though no documents were released.
 
-There have been a handful of contracts where manipulation was suspected, and as of 2027, Polymarket has never overturned a resolution determined by the oracle, even when it said the result was wrong. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization was only about $35 million in 2026. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
+There have been a handful of contracts where manipulation was suspected, and as of 2027, Polymarket has never overturned a resolution determined by the oracle, even when they publicly stated the resolution as incorrect. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization is only about $35 million as of 2027. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
 
 | <span class="visually-hidden">Feature</span> | Kalshi | Polymarket |
 |:---|:---|:---|
