@@ -178,27 +178,29 @@ The title describes the question, but the rules are the contract. Take "Will the
 - **Will the Chair of the Fed say "recession" at their next press conference?** Does "recessionary" count?
 - **Will the unemployment rate be above 4.5% on this date?** The BLS issues initial unemployment numbers, then revises them as more data becomes available.
 
-Let $$e$$ be the probability that a contract resolves incorrectly. A Yes contract pays $1 if the event happens and resolves correctly, or if the event doesn't happen but resolves incorrectly.
+Let $$e$$ be the probability that a contract resolves incorrectly. From your point of view (belief $$b$$), a Yes contract pays $1 if the event happens and resolves correctly, or if the event doesn't happen but resolves incorrectly.
 
 $$
 \begin{aligned}
 Pr(\text{Event occurs, resolved Yes}) &= b(1 - e) \\
 Pr(\text{Event doesn't occur, resolved Yes}) &= (1 - b)e \\
-\Rightarrow E[\text{Payoff of Yes}] &= b(1 - e) \times \$1 + (1 - b)e \times \$1
+\Rightarrow E[\text{Your payoff of Yes}] &= b(1 - e) \times \$1 + (1 - b)e \times \$1
 \end{aligned}
 $$
+
+Since the price is where traders' expected payoffs balance, the implied probability now reflects beliefs about both the event and the resolution, not the event alone.
 
 Suppose you believe there is an 80% chance the Fed raises the federal funds rate ($$b = 0.80$$). If there is no chance of an incorrect resolution ($$e = 0$$), the expected payoff equals your belief.
 
 $$
-E[\text{Payoff of Yes}] = 0.80(1 - 0) \times \$1 + (1 - 0.80)(0) \times \$1 = \$0.80
+E[\text{Your payoff of Yes}] = 0.80(1 - 0) \times \$1 + (1 - 0.80)(0) \times \$1 = \$0.80
 $$
 
 With a 20% chance of an incorrect resolution,
 
 $$
 \begin{aligned}
-E[\text{Payoff of Yes}] &= 0.80(1 - 0.20) \times \$1 + (1 - 0.80)(0.20) \times \$1 \\
+E[\text{Your payoff of Yes}] &= 0.80(1 - 0.20) \times \$1 + (1 - 0.80)(0.20) \times \$1 \\
 &= \$0.64 + \$0.04 \\
 &= \$0.68 < \$0.80
 \end{aligned}
@@ -208,13 +210,13 @@ And with a 50% chance,
 
 $$
 \begin{aligned}
-E[\text{Payoff of Yes}] &= 0.80(1 - 0.50) \times \$1 + (1 - 0.80)(0.50) \times \$1 \\
+E[\text{Your payoff of Yes}] &= 0.80(1 - 0.50) \times \$1 + (1 - 0.80)(0.50) \times \$1 \\
 &= \$1 \times 0.50 \times (0.80 + 0.20) \\
 &= \$0.50
 \end{aligned}
 $$
 
-As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. For the price to equal the implied probability, there must be little chance of error ($$e$$ close to 0). This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
+As the chance of an error increases, the expected payoff moves away from your belief and toward $0.50. When $$e = 0.50$$, the contract is a coin flip, and your beliefs have no effect on your expected payoff. The price then tells us nothing about the probability of the event. For the implied probability to reflect the probability of the event, there must be little chance of error ($$e$$ close to 0). This is why it is so important for prediction markets to set rules that resolve contracts correctly and credibly.
 
 Kalshi and Polymarket each have their own system for disputed resolutions. Kalshi's is centralized: Kalshi settles the market, traders can dispute it, and Kalshi's Outcome Review Committee handles disputed outcomes. Polymarket's is decentralized: the proposed outcome is assumed correct unless someone challenges it, challengers must put up money within 2 hours, and disputes are settled by a vote in which voters with the majority gain money and voters with the minority lose it.
 
