@@ -35,6 +35,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Trades:** Prediction Markets lists all four trades (buy Yes, sell Yes, buy No, sell No) in Pricing Contracts.
   Colin dropped the "from here on we only talk about buying" rule (Dec 11, 2026); the chapter no longer says it.
   The practice problems still use the buy-only wording (`BUY_ONLY` in the converter) unless Colin changes that.
+- **Math inside raw HTML** (footnotes, `<li>`): kramdown doesn't touch it, so `$$...$$` becomes display math. Use `\(...\)` there.
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
 - **Key terms** (section at the end of each chapter): alphabetical, `**Term**: definition`, Title Case, no final
