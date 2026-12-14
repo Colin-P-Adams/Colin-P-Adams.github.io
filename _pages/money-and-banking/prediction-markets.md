@@ -538,7 +538,7 @@ Recall that Yes contracts on bad outcomes are slightly overpriced. Hedging helps
 
 Event contracts are not perfect substitutes for futures contracts.
 
-1. **Payoffs are all or nothing.** An event contract only pays if the event happens. What if the Fed raises rates by 0.50%? A contract on a 0.25% increase only pays as if rates rose 0.25%, so you may have to buy multiple contracts at different thresholds. Futures gain value with every cent or percentage point, so there is no need for multiple contracts.
+1. **Payoffs are all or nothing.** An event contract only pays if the event happens. What if the Fed raises rates by 0.25%? A contract on a 0.50% increase only pays as if rates rose 0.25% or more, so you may have to buy multiple contracts at different thresholds. Futures gain value with every cent or percentage point, so there is no need for multiple contracts.
 2. **Event contracts cost money up front.** Businesses must pay for the contract today whether or not the event occurs, which makes it more like an insurance premium than a futures contract. Futures contracts cost nothing to enter. Gains and losses are paid as the price moves, not up front.
 
 ## Footnotes
