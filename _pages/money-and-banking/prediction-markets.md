@@ -366,7 +366,7 @@ Their expected profit is huge, so they should buy as many Yes contracts as they 
 
 **President Trump's teleprompter operator.** **Mention Markets** are contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase, such as "Will the president say 'fake news' during his address?" Gabriel Perez, who operated President Trump's teleprompter, saw draft speeches before they were delivered. From December 2025 to February 2026, he made about $107,500 trading on mention markets about those speeches. Kalshi flagged the trades and referred them to the CFTC, and Perez returned his profits, paid a $65,000 fine, and received a three-year trading ban. Even so, his trades made the prices more accurate.
 
-**The Maduro raid.** In the week before January 3, 2026, a new account bet about $33,000 at long odds that Maduro would be out of power by January 31. The US captured Maduro on January 3, and the account made about $410,000. A special forces soldier involved in planning the operation was charged with commodities fraud, wire fraud, and theft of government information. The price itself can leak secrets, and the more efficient a market is, the harder secrets are to keep.
+**The Maduro raid.** In the week before January 3, 2026, a new account bet about $33,000 at long odds that Maduro would be out of power by January 31. The US captured Maduro on January 3, and the account made about $410,000. A special forces soldier involved in planning the operation was charged with commodities fraud, wire fraud, and theft of government information. The price itself can leak secrets, and the lower the contract's price, the harder secrets are to keep.
 
 ### Should Insider Trading Be Legal?
 
@@ -380,12 +380,14 @@ Insider trading in prediction markets is essentially banned in the US.
 
 **The case against insider trading:**
 
-- **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) produced the information and let the employee know it, often under an NDA, but not trade on it. If insiders can profit from it, organizations share less internally and spend more on security.
+- **The information isn't theirs.** The employer (the Nobel Committee, the White House, the military) produced the information and let the employee know it, often under an NDA, but not trade on it. If insiders can profit from it, organizations share less internally and spend excessively on security.
 - **Moral hazard.** Once insiders hold a contract, they can change the outcome. A speechwriter who bets on a word can simply write it into the speech, like an athlete betting on their own team to lose. The contract no longer forecasts the event, it causes it.
-- **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or leave, and uninformed traders who keep losing leave too. Since the losers fund the forecast, the market becomes thin and less accurate, and it can disappear entirely.
 - **Prices can leak secrets.** Decisions like military operations, court rulings, and Fed decisions are made expecting them to stay secret until they are announced.
+- **Adverse selection drives traders out.** Market makers who lose to insiders widen their spreads or leave, and uninformed traders who keep losing leave too. Since the losers fund the forecast, the market becomes thin and less accurate, and it can disappear entirely.
 
-There is a tradeoff between any single forecast being accurate, thanks to insiders, and every other market being accurate. Prediction markets require two things to be true: contracts must resolve correctly ($$e \approx 0$$), and the game can't be rigged by insiders. These create trust, which lets us all benefit from accurate forecasts. Trust has been important in many of the markets we have studied. The goldsmiths' IOUs required trust that people could get their gold back. Fiat money works because people trust the government backing it. Classical economics works when people trust financial markets.
+There is a tradeoff between any single forecast being accurate, thanks to insiders, and every other market being accurate. As traders begin to feel they have no chance to beat insider traders, they reduce trading. Reduced trading decreases the profit opportunities for those with new information. Together these lead to all markets being less accurate or nonexistent.
+
+Trust has been important in many of the markets we have studied. The goldsmiths' IOUs required trust that people could get their gold back. Fiat money works because people trust the government backing it. Classical economics works when people trust financial markets.
 
 ## Using Prediction Markets to Hedge
 
