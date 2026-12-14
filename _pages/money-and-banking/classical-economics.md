@@ -61,16 +61,16 @@ In a recessionary gap, the economy produces less than it could ($$Y^* < NRGDP$$)
 
 According to classical economists, the economy fixes a recessionary gap on its own:
 
-1. Given high unemployment, wages go down.
-2. When wages go down, so businesses hire more workers.
-3. As businesses hire more workers, RGDP (output, or production) increases.
-4. Since production increased, SRAS shifts to the right.
+1. **Wages fall.** With high unemployment, many people are competing for few jobs, so workers accept lower wages to get hired.
+2. **Businesses hire more workers.** Lower wages make each worker cheaper, so it is now worth hiring workers who weren't worth hiring before.
+3. **RGDP increases.** More workers means more output (production).
+4. **SRAS shifts to the right.** With lower labor costs, businesses are willing to produce more at every price level.
 
 <figure><img src="/images/money-and-banking/classical-economics/recessionary-gap-fix.svg" alt="Fixing a recessionary gap. SRAS shifts right to SRAS prime, which crosses AD on the LRAS curve. CPI falls from CPI star to CPI prime and output rises from Y star to Y prime, which equals Y N."></figure>
 
 SRAS keeps shifting until it crosses AD on LRAS. CPI falls, RGDP rises to NRGDP ($$Y' = Y^N$$), and the unemployment rate returns to 4.5%.
 
-This is a chain reaction that will always occur. Suppose we let 10,000 grasshoppers into the wild. Frogs eat well, so there become more frogs to hunt the additional grasshoppers. Snakes eat the additional frogs and there become more snakes. Hawks eat the additional snakes and there become more hawks. The final result isn't that we have 10,000 more grasshoppers. We have more of every animal in the chain. In the same way, a drop in wages ripples through hiring and production until the whole economy has adjusted.
+This is a chain reaction that will always occur. Suppose we let 10,000 grasshoppers into the wild. Frogs eat well, so there are more frogs. Snakes eat the extra frogs, so there are more snakes. Hawks eat the extra snakes, so there are more hawks. The final result isn't that we have 10,000 more grasshoppers. We have more of every animal in the chain. In the same way, a drop in wages ripples through hiring and production until the whole economy has adjusted.
 
 ## Inflationary Gaps
 
@@ -85,14 +85,14 @@ In an inflationary gap, the economy produces more than it can sustain ($$Y^* > N
 
 The economy fixes an inflationary gap with the same chain reaction in reverse:
 
-1. Wages increase, since there is low unemployment and few available workers.
-2. As wages increase, businesses hire fewer workers.
-3. Businesses produce less since they have fewer workers.
-4. Since production decreased, SRAS shifts to the left.
+1. **Wages rise.** With low unemployment, there are few workers available, so businesses compete for them by offering higher wages.
+2. **Businesses hire fewer workers.** Higher wages make each worker more expensive, so some workers are no longer worth hiring.
+3. **RGDP decreases.** Fewer workers means less output.
+4. **SRAS shifts to the left.** With higher labor costs, businesses are willing to produce less at every price level.
 
 <figure><img src="/images/money-and-banking/classical-economics/inflationary-gap-fix.svg" alt="Fixing an inflationary gap. SRAS shifts left to SRAS prime, which crosses AD on the LRAS curve. CPI rises from CPI star to CPI prime and output falls from Y star to Y prime, which equals Y N."></figure>
 
-CPI rises, RGDP falls to NRGDP, and the unemployment rate returns to 4.5%.
+SRAS keeps shifting until it crosses AD on LRAS. CPI rises, RGDP falls to NRGDP ($$Y' = Y^N$$), and the unemployment rate returns to 4.5%.
 
 ## Long-Run Equilibrium
 
@@ -140,7 +140,7 @@ The economy might not "fix" itself if the assumptions of classical economics are
 
 ### Prices May Not Be Flexible
 
-Firms face **menu costs** whenever they change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly. Luckily, menu costs have been decreasing steadily with new technologies and the move to online shopping. 
+Firms face **menu costs** whenever they change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly. Luckily, menu costs have fallen steadily thanks to new technology and the move to online shopping.
 
 ### People May Not Be Rational
 
