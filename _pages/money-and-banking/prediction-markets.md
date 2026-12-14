@@ -495,18 +495,18 @@ The course earns $42,500 no matter the weather. Two takeaways:
 1. Buy one contract for every dollar you would lose if the event occurs. The course loses $30,000 in a rainy April, so it buys 30,000 contracts.
 2. The contracts cost $$p \times \text{Loss if the event occurs} = 0.25 \times \$30{,}000 = \$7{,}500$$. When your belief matches the market ($$b = p$$), this equals your expected loss without hedging, so hedging removes the risk without lowering expected revenue.
 
-**Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$b = 0.25$$).
+**Hedging a government shutdown.** Consider a small business that works as a federal contractor. It normally earns $70,000 over the next few months, but only $30,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$b = 0.25$$).
 
 $$
-E[\text{Revenue unhedged}] = 0.25 \times \$0 + 0.75 \times \$40{,}000 = \$30{,}000
+E[\text{Revenue unhedged}] = 0.25 \times \$30{,}000 + 0.75 \times \$70{,}000 = \$60{,}000
 $$
 
-The firm will earn either $0 or $40,000. Suppose it buys $$N$$ Yes contracts.
+The firm will earn either $30,000 or $70,000. Suppose it buys $$N$$ Yes contracts.
 
 $$
 \begin{aligned}
-\text{Revenue if shutdown} &= \$0 + N(\$1 - \$0.30) = \$0.70N \\
-\text{Revenue if no shutdown} &= \$40{,}000 - N \times \$0.30
+\text{Revenue if shutdown} &= \$30{,}000 + N(\$1 - \$0.30) = \$30{,}000 + \$0.70N \\
+\text{Revenue if no shutdown} &= \$70{,}000 - N \times \$0.30
 \end{aligned}
 $$
 
@@ -514,9 +514,9 @@ Choose $$N$$ so there is no uncertainty.
 
 $$
 \begin{aligned}
-\$0.70N &= \$40{,}000 - \$0.30N \\
+\$30{,}000 + \$0.70N &= \$70{,}000 - \$0.30N \\
 \Rightarrow N &= 40{,}000 \text{ contracts} \\
-\text{Revenue} &= \$0.70(40{,}000) = \$28{,}000
+\text{Revenue} &= \$30{,}000 + \$0.70(40{,}000) = \$58{,}000
 \end{aligned}
 $$
 
@@ -526,7 +526,7 @@ $$
 E[\text{Profit on contracts}] = (b - p) \times N = (0.25 - 0.30) \times 40{,}000 = -\$2{,}000
 $$
 
-Unhedged, the firm expects $30,000 in revenue, but it could earn $0 or $40,000. Hedged, it earns $28,000 for certain. The firm gives up $2,000 in expected revenue so that it never earns $0. Again, this is the same logic as insurance: a small certain cost to avoid a large loss.
+Unhedged, the firm expects $60,000 in revenue, but it could earn $30,000 or $70,000. Hedged, it earns $58,000 for certain. The firm gives up $2,000 in expected revenue so that it never earns only $30,000. Again, this is the same logic as insurance: a small certain cost to avoid a large loss.
 
 ### Hedging and the Bad-Times Bias
 
