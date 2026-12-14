@@ -324,7 +324,7 @@ So what is the verdict? Research suggests large prediction markets are at least 
 
 ## Prediction Markets as a Public Good
 
-Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
+Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The forecasts produced by prediction markets are public goods too.
 
 Public goods are typically underprovided, since it is difficult to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
@@ -332,11 +332,13 @@ Public goods are typically underprovided, since it is difficult to profit from t
 2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
 3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and others benefit or **Free Ride** off of your knowledge, without paying for it. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. Others benefit without paying for it, making them **Free Riders** on your work. Since you can't profit from a published forecast, few people make one.
+
+Prediction markets solve this problem. You don't publish your research, you trade on it. If you think the Fed is more likely to raise rates than the implied probability ($$b > p$$), you buy Yes, and if you are right, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
-Your trades move the price toward your belief, and everyone else gets to free-ride on your research. The forecast is a byproduct of people trying to make money. No one has to be told to produce it, just like the invisible hand from Classical Economics. So who pays for the forecast? The traders who were wrong. These markets are zero-sum, so every dollar earned by a correct trader is a dollar lost by an incorrect one.
+Your trades move the price toward your belief. Each trader only tries to profit from their own beliefs and information, but together their trades produce an efficient forecast: the price. No one has to be told to produce it, just like the invisible hand from {% include money-and-banking/chapter page="classical-economics" %}. The forecast has large positive externalities, since it benefits people who never trade, and those benefits are the public good. So who pays for it? The traders who were wrong. These markets are zero-sum, so every dollar earned by a correct trader is a dollar lost by an incorrect one.
 
 Who benefits from accurate forecasts? Everyone.
 
@@ -344,7 +346,7 @@ Who benefits from accurate forecasts? Everyone.
 - **Politics and policy** forecasts tell businesses and individuals about likely tax, trade, and regulatory policy. Will tariffs go up or down? Will the government shut down?
 - **Weather** forecasts are helpful for all the same reasons regular weather forecasts are.
 
-None of these people have to pay or trade to benefit. Prediction markets reduce uncertainty, which is valuable since people are risk averse, and they let people, businesses, and governments make better decisions. The forecast is free to everyone and paid for by incorrect traders.
+None of these people have to pay or trade to benefit. Prediction markets reduce uncertainty, which is valuable since people are risk averse, and they let people, businesses, and governments make better decisions.
 
 ## Insider Trading
 

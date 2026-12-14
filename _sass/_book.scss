@@ -446,3 +446,10 @@ details.collapsible-box[open] > summary::before {
     }
   }
 }
+
+/* Links to other chapters use the site's main color, not the default link blue. */
+.book a.chapter-ref {
+  color: $primary-color;
+  &:visited { color: $primary-color; }
+  &:hover { color: mix(#000, $primary-color, 25%); }
+}
