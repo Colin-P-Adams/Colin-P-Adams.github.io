@@ -41,11 +41,11 @@ The tables below compare event contracts to futures contracts, which we will see
 
 | <span class="visually-hidden">Feature</span> | Underlying Asset | Futures Contract | Event Contract |
 |:---|:---|:---|:---|
-| What you buy | A bushel of corn | An agreement to buy 5,000 bushels of corn at $4.40 per bushel on December 1 | A contract that pays $1 if corn is above $4.40 per bushel on December 1 |
-| What you own | Physical corn | An obligation to buy corn at $4.40 | A claim to $1 if the event happens |
-| Underlying asset | Itself | Corn | Corn |
-| Value comes from | Supply and demand for corn | The price of corn | The price of corn |
-| If corn's price rises | You gain | You gain on every bushel | The contract is more likely to pay, so its price rises |
+| What you buy | A bushel of wheat | An agreement to buy 5,000 bushels of wheat at $5.50 per bushel on July 1 | A contract that pays $1 if wheat is above $5.50 per bushel on July 1 |
+| What you own | Physical wheat | An obligation to buy wheat at $5.50 | A claim to $1 if the event happens |
+| Underlying asset | Itself | Wheat | Wheat |
+| Value comes from | Supply and demand for wheat | The price of wheat | The price of wheat |
+| If wheat's price rises | You gain | You gain on every bushel | The contract is more likely to pay, so its price rises |
 | Regulated by | Not a financial product | CFTC | CFTC |
 
 | <span class="visually-hidden">Feature</span> | Sportsbook Bet | Kalshi Contract |
@@ -401,55 +401,55 @@ Who trades in prediction markets?
 
 ### Futures Contracts
 
-**Futures Contracts** are agreements to buy or sell a set quantity of something at a set price on a future date. The price is agreed upon today, but the exchange happens later. They are most common in agriculture, for goods like corn and other grains, and also exist for other commodities, interest rates, and currencies.
+**Futures Contracts** are agreements to buy or sell a set quantity of something at a set price on a future date. The price is agreed upon today, but the exchange happens later. They are most common in agriculture, for goods like wheat and other grains, and also exist for other commodities, interest rates, and currencies.
 
-Suppose a farmer will harvest 20,000 bushels of corn in December. The price of corn in December could be $3.80 or $5.20, so the farmer sells a December futures contract at $4.40 per bushel.
+Suppose a farmer will harvest 20,000 bushels of wheat in July. The price of wheat in July could be $4.80 or $6.40, so the farmer sells a July futures contract at $5.50 per bushel.
 
-If corn falls to $3.80,
-
-$$
-\begin{aligned}
-\text{Revenue from corn} &= 20{,}000 \times \$3.80 = \$76{,}000 \\
-\text{Revenue on futures contract} &= (\$4.40 - \$3.80) \times 20{,}000 = \$12{,}000 \\
-\text{Total revenue} &= \$88{,}000
-\end{aligned}
-$$
-
-If corn rises to $5.20,
+If wheat falls to $4.80,
 
 $$
 \begin{aligned}
-\text{Revenue from corn} &= 20{,}000 \times \$5.20 = \$104{,}000 \\
-\text{Revenue on futures contract} &= (\$4.40 - \$5.20) \times 20{,}000 = -\$16{,}000 \\
-\text{Total revenue} &= \$88{,}000
+\text{Revenue from wheat} &= 20{,}000 \times \$4.80 = \$96{,}000 \\
+\text{Revenue on futures contract} &= (\$5.50 - \$4.80) \times 20{,}000 = \$14{,}000 \\
+\text{Total revenue} &= \$110{,}000
 \end{aligned}
 $$
 
-The futures contract guarantees the farmer $88,000 no matter what happens. But why hedge if the expected profit is negative? Suppose there is a 60% chance corn rises to $5.20 and a 40% chance it falls to $3.80.
+If wheat rises to $6.40,
 
 $$
 \begin{aligned}
-E[\text{Price}] &= 0.60 \times \$5.20 + 0.40 \times \$3.80 = \$4.64 \\
-E[\text{Revenue on futures}] &= (\$4.40 - \$4.64) \times 20{,}000 = -\$4{,}800 \\
-E[\text{Revenue without hedging}] &= \$4.64 \times 20{,}000 = \$92{,}800 \\
-E[\text{Revenue with hedging}] &= \$4.40 \times 20{,}000 = \$88{,}000
+\text{Revenue from wheat} &= 20{,}000 \times \$6.40 = \$128{,}000 \\
+\text{Revenue on futures contract} &= (\$5.50 - \$6.40) \times 20{,}000 = -\$18{,}000 \\
+\text{Total revenue} &= \$110{,}000
 \end{aligned}
 $$
 
-The farmer gives up $4,800 of expected revenue to remove $28,000 worth of risk. Why would anyone do this? Because people are risk averse. Suppose the farmer has $80,000 in loan payments. With revenue of $76,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
+The futures contract guarantees the farmer $110,000 no matter what happens. But why hedge if the expected profit is negative? Suppose there is a 60% chance wheat rises to $6.40 and a 40% chance it falls to $4.80.
+
+$$
+\begin{aligned}
+E[\text{Price}] &= 0.60 \times \$6.40 + 0.40 \times \$4.80 = \$5.76 \\
+E[\text{Revenue on futures}] &= (\$5.50 - \$5.76) \times 20{,}000 = -\$5{,}200 \\
+E[\text{Revenue without hedging}] &= \$5.76 \times 20{,}000 = \$115{,}200 \\
+E[\text{Revenue with hedging}] &= \$5.50 \times 20{,}000 = \$110{,}000
+\end{aligned}
+$$
+
+The farmer gives up $5,200 of expected revenue to remove $32,000 worth of risk. Why would anyone do this? Because people are risk averse. Suppose the farmer has $100,000 in loan payments. With revenue of $96,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
 
 Futures markets have two problems. First, futures only exist for certain things. What if you want to hedge against a government shutdown or a tariff? Second, futures contracts are large, often with millions of dollars of exposure, which puts them out of reach for small businesses and individuals. Event contracts solve both problems.
 
 ### Hedging with Event Contracts
 
-Suppose the farmer uses an event contract instead: "Corn is below $4.40 per bushel on December 1." The Yes contract trades at $0.40 ($$p = 0.40$$). The farmer is hurt if corn is low, so they buy $$N$$ Yes contracts.
+Suppose the farmer uses an event contract instead: "Wheat is below $5.50 per bushel on July 1." The Yes contract trades at $0.40 ($$p = 0.40$$). The farmer is hurt if wheat is low, so they buy $$N$$ Yes contracts.
 
-If corn falls to $3.80, the Yes contracts pay $1 each. If corn rises to $5.20, they pay $0.
+If wheat falls to $4.80, the Yes contracts pay $1 each. If wheat rises to $6.40, they pay $0.
 
 $$
 \begin{aligned}
-\text{Revenue if corn falls} &= \$76{,}000 + N(\$1 - \$0.40) = \$76{,}000 + \$0.60N \\
-\text{Revenue if corn rises} &= \$104{,}000 - N \times \$0.40
+\text{Revenue if wheat falls} &= \$96{,}000 + N(\$1 - \$0.40) = \$96{,}000 + \$0.60N \\
+\text{Revenue if wheat rises} &= \$128{,}000 - N \times \$0.40
 \end{aligned}
 $$
 
@@ -457,13 +457,13 @@ Choose $$N$$ so revenue is the same either way.
 
 $$
 \begin{aligned}
-\$76{,}000 + \$0.60N &= \$104{,}000 - \$0.40N \\
-\Rightarrow N &= 28{,}000 \text{ contracts} \\
-\text{Total revenue} &= \$76{,}000 + \$0.60(28{,}000) = \$92{,}800
+\$96{,}000 + \$0.60N &= \$128{,}000 - \$0.40N \\
+\Rightarrow N &= 32{,}000 \text{ contracts} \\
+\text{Total revenue} &= \$96{,}000 + \$0.60(32{,}000) = \$115{,}200
 \end{aligned}
 $$
 
-Without hedging, the farmer expects $92,800, but revenue could be as low as $76,000. With hedging, revenue is $92,800 with certainty.
+Without hedging, the farmer expects $115,200, but revenue could be as low as $96,000. With hedging, revenue is $115,200 with certainty.
 
 **Hedging the weather.** An ice cream truck in New York City normally earns $50,000 in July, but a very rainy July keeps customers inside and cuts its revenue to $20,000. No futures contract exists for this, but an event contract does: "Will New York City get more than 6 inches of rain in July?" The Yes contract trades at $0.25 ($$p = 0.25$$), and the owner agrees with the market ($$b = 0.25$$).
 
@@ -568,7 +568,7 @@ Event contracts are not perfect substitutes for futures contracts.
 
 **Free Rider**: Someone who benefits from a good, service, or group effort without paying or contributing their fair share, which often leads to public goods being underprovided
 
-**Futures Contracts**: An agreement to buy or sell a set quantity of something at a set price on a future date, most common in agriculture for goods like corn and other grains
+**Futures Contracts**: An agreement to buy or sell a set quantity of something at a set price on a future date, most common in agriculture for goods like wheat and other grains
 
 **Hedging**: Taking a position that reduces a risk you already face
 
