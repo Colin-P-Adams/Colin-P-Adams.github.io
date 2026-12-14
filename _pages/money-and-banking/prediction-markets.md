@@ -293,11 +293,11 @@ There have been a handful of contracts where manipulation was suspected, and as 
 
 Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all available information. Prediction markets are built to satisfy the conditions that make markets efficient. Here is why their prices reflect all available information.
 
-1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
+1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. For example, I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
 2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
 3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$b_i$$.
 4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that insider trading may actually be beneficial, although it is illegal on CFTC regulated exchanges.
-5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. Traders couldn't profit from being right, so they would have no incentive to "share" their information by trading. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
+5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
 
 ### What If Prediction Markets Weren't Efficient?
 
@@ -312,15 +312,15 @@ If prediction markets are efficient, the price is the best available forecast of
 Prediction markets do a good job of predicting outcomes. Research finds that prices closely match how often events occur, and prices become more accurate as the end date gets closer, since more public information creates a more accurate forecast. There is also evidence against perfect efficiency.
 
 - **Favorite-Longshot Bias.** Underdogs (longshots) tend to be overpriced and favorites underpriced, in event contracts and in sports gambling. People like to bet on the underdog, which drives its price up, and the opposite happens with the favorite.
-- **Bad-times outcomes are slightly overpriced.** Yes contracts on bad events, like high unemployment or high inflation, are overpriced. People tend to believe bad things are much more likely than they are. These contracts may also serve as insurance against bad times. A risk averse person should bet on bad things happening, since the contract pays out when the bad event happens, making it not so bad.
+- **Bad-times outcomes are slightly overpriced.** Yes contracts on bad events, like high unemployment or high inflation, are overpriced. People tend to believe bad things are much more likely than they are. These contracts may also serve as insurance against bad times. A risk averse person should bet on bad things happening, since the contract pays out when the bad event happens, making it less painful.
 - **Thin Markets** are less accurate. With few traders, a handful of people can drive the price themselves, which makes it hard for the market to be efficient.
 - **Errors are concentrated at the extremes.** Contracts priced near $0 and $1 are typically thin, and fees are more likely to make trades unprofitable there.
 
 <figure class="keyed"><img src="/images/money-and-banking/prediction-markets/ch-favorite-longshot.svg" alt="Contract resolution by price. The horizontal axis is the contract price and the vertical axis is the share of contracts that resolve Yes. A dashed gray 45 degree line, marked with a 45 degree angle, shows the efficient price. A key to the right of the graph labels the two lines. The solid line for the actual share sits on the dashed line for most prices, from about $0.20 to $0.80. Below about $0.20 it falls under the dashed line, so cheap contracts are overpriced and happen less often. Above about $0.80 it rises over the dashed line, so expensive contracts are underpriced and happen more often."></figure>
 
-Most contracts resolve Yes about as often as their price implies, so the market is efficient for the vast majority of contracts. The errors show up only at the tails: cheap longshots resolve Yes less often than their price suggests, and expensive favorites resolve Yes more often.
+Most contracts resolve Yes about as often as their price implies, so the market is efficient for the vast majority of contracts. However each of these phenomenons leads to errors concentrated at the extremes. Traders are less likely to want to trade on contracts near $1 (favorites) and more willing to trade on contracts near $0 (longshots), bad events are generally less likely to occur than good events with very bad events being even less so, and markets near the extremes are disproportionately thin. All of these lead to contracts near $1 being underpriced, on average, and contracts near $0 being overpriced, on average. Meaning contracts near $0 are less likely to occur than their price suggests and those near $1 are more likely than their prices suggest, on average.
 
-So what is the verdict? Large prediction markets are at least as accurate as professional forecasters. Prediction markets update every second, so new information is priced in immediately, while professional forecasts only update every few weeks. Small, predictable errors remain, especially in cheap contracts, thin markets, and bad-times outcomes.
+So what is the verdict? Research suggests large prediction markets are at least as accurate as professional forecasters. Prediction markets update every second, so new information is priced in immediately, while professional forecasts only update every few weeks. Small, predictable errors remain, especially in cheap contracts, thin markets, and bad-times outcomes.
 
 ## Prediction Markets as a Public Good
 
