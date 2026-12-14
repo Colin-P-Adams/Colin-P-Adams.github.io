@@ -62,7 +62,7 @@ In a recessionary gap, the economy produces less than it could ($$Y^* < NRGDP$$)
 According to classical economists, the economy fixes a recessionary gap on its own:
 
 1. Given high unemployment, wages go down.
-2. When wages go down, businesses hire more workers.
+2. When wages go down, so businesses hire more workers.
 3. As businesses hire more workers, RGDP (output, or production) increases.
 4. Since production increased, SRAS shifts to the right.
 
@@ -140,7 +140,7 @@ The economy might not "fix" itself if the assumptions of classical economics are
 
 ### Prices May Not Be Flexible
 
-Firms face **menu costs** whenever they change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly.
+Firms face **menu costs** whenever they change prices. Menu costs are low for gas stations, online sellers, and the stock market, and high for restaurants and vending machines. High menu costs mean prices adjust slowly. Luckily, menu costs have been decreasing steadily with new technologies and the move to online shopping. 
 
 ### People May Not Be Rational
 
