@@ -436,7 +436,7 @@ E[\text{Revenue with hedging}] &= \$5.50 \times 20{,}000 = \$110{,}000
 \end{aligned}
 $$
 
-The farmer gives up $5,200 of expected revenue to remove $32,000 worth of risk. Why would anyone do this? Because people are risk averse. Suppose the farmer has $100,000 in loan payments. With revenue of $96,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
+The farmer gives up $5,200 of expected revenue to remove $32,000 worth of risk. Why would anyone do this? Because people and businesses are risk averse. Suppose the farmer has $100,000 in loan payments. With revenue of $96,000, they couldn't make the payments. Hedging guarantees they can pay and stay in business. This is the same logic as insurance. Insurance has a negative expected profit for the buyer (otherwise the insurance company couldn't make a profit), but people buy it anyway to prevent a catastrophe.
 
 Futures markets have two problems. First, futures only exist for certain things. What if you want to hedge against a government shutdown or a tariff? Second, futures contracts are large, often with millions of dollars of exposure, which puts them out of reach for small businesses and individuals. Event contracts solve both problems.
 
@@ -453,13 +453,13 @@ $$
 \end{aligned}
 $$
 
-Choose $$N$$ so revenue is the same either way.
+Choose $$N$$ so revenue is the same either way resulting in no exposure to risk uncertainty. 
 
 $$
 \begin{aligned}
 \$96{,}000 + \$0.60N &= \$128{,}000 - \$0.40N \\
 \Rightarrow N &= 32{,}000 \text{ contracts} \\
-\text{Total revenue} &= \$96{,}000 + \$0.60(32{,}000) = \$115{,}200
+\text{Total revenue} &= \$96{,}000 + \$0.60(32{,}000) = \$128{,}000 - \$0.40(32,000) = \$115{,}200
 \end{aligned}
 $$
 
