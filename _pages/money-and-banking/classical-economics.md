@@ -144,7 +144,7 @@ Firms face **menu costs** whenever they change prices. Menu costs are low for ga
 
 ### People May Not Be Rational
 
-Keynes said people had "animal spirits," and their behavior is unpredictable.
+Keynes didn't believe people go through life making rational decisions by thinking at the margin. Instead, he said people are driven by "animal spirits": they make many decisions on instinct, without thinking much about them, so their behavior is unpredictable.
 
 ### Say's Law May Not Hold
 
