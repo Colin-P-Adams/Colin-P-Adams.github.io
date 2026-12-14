@@ -76,8 +76,8 @@ This is a chain reaction that will always occur. Suppose we let 10,000 grasshopp
 
 Low unemployment sounds like a good thing, but classical economists see an inflationary gap as a problem too.
 
-- **We want some unemployment.** New technologies cause unemployment, and we want new technologies. People are losing jobs because of AI, yet we will be better off as a society because of AI. The same has been true of every major technological improvement, from cars to phones to self-driving cars.
-- **People make poor financial decisions during inflationary gaps.** When jobs are easy to find and incomes are rising, people assume the good times will last. A new business may succeed during an inflationary gap, then fail once the gap closes, leaving its owners worse off than if they had never started it. The years just before the Great Recession are an example. Unemployment was low, and many people bought homes they could only afford while incomes stayed high or borrowed against their rising home values. When the economy slowed, many couldn't make their payments and lost their homes.
+- **We want some unemployment.** New technologies cost people their jobs, but those workers move into new jobs where they are more valuable to society. People are losing jobs to AI, yet society will be better off because of AI, just as it was after cars, phones, and every other major technology.
+- **People make poor financial decisions during inflationary gaps.** When jobs are easy to find, people assume the good times will last. Businesses start that only survive while the gap lasts, and households take on debt they can only afford while incomes are high. Before the Great Recession, unemployment was low and many people bought homes they couldn't really afford. When the economy slowed, many couldn't make their payments and lost their homes.
 
 In an inflationary gap, the economy produces more than it can sustain ($$Y^* > NRGDP$$), so SRAS and AD cross to the right of LRAS.
 
