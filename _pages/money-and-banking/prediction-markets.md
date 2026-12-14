@@ -328,11 +328,11 @@ Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% in
 
 Public goods are typically underprovided, since it is difficult to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
-1. **When a government shutdown will end.** Businesses in DC can use this to plan staffing.
-2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
-3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
+1. When a government shutdown will end
+2. Whether tariffs will be imposed or removed
+3. Who gets nominated or confirmed to key posts, like the Chair of the Fed
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. Others benefit without paying for it, making them **Free Riders** on your work. Since forecasts are public goods and difficult to profit off of, they are underprovided. 
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. Others benefit without paying for it, making them **Free Riders** on your work. Since you can't profit from publishing it, few people do this work, so forecasts are underprovided.
 
 Prediction markets solve this problem. You don't publish your research, you trade on it. If you think the Fed is more likely to raise rates than the implied probability ($$b > p$$), you buy Yes, and if you are right, you profit.
 
@@ -342,9 +342,9 @@ Your trades move the price toward your belief. Each trader only tries to profit 
 
 Who benefits from accurate forecasts? Everyone.
 
-- **Federal Reserve forecasts** tell us where the federal funds rate, inflation, and the economy are likely heading. Businesses can use these to plan ahead, similar to the yield curve, which raises the same question: can people planning for a recession cause the recession itself? Forecasts of the federal funds rate are also helpful when considering large purchases.
-- **Politics and policy** forecasts tell businesses and individuals about likely tax, trade, and regulatory policy. Will tariffs go up or down? Will the government shut down?
-- **Weather** forecasts are helpful for all the same reasons regular weather forecasts are.
+- **Government shutdowns.** Businesses in DC can plan staffing, and federal workers and contractors can plan their spending around when paychecks resume.
+- **Tariffs.** Importers can decide whether to stock up on inventory before prices rise, and consumers can decide whether to make large purchases now or wait.
+- **Key appointments.** A forecast of the next Fed Chair tells investors and businesses where interest rates are likely heading before anything is announced, so they can plan their borrowing and investing.
 
 None of these people have to pay or trade to benefit. Prediction markets reduce uncertainty, which is valuable since people are risk averse, and they let people, businesses, and governments make better decisions.
 
