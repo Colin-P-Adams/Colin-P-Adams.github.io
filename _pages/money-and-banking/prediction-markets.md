@@ -453,25 +453,25 @@ $$
 \end{aligned}
 $$
 
-Choose $$N$$ so revenue is the same either way resulting in no exposure to risk uncertainty. 
+Choose $$N$$ so revenue is the same either way, removing all uncertainty.
 
 $$
 \begin{aligned}
 \$96{,}000 + \$0.60N &= \$128{,}000 - \$0.40N \\
 \Rightarrow N &= 32{,}000 \text{ contracts} \\
-\text{Total revenue} &= \$96{,}000 + \$0.60(32{,}000) = \$128{,}000 - \$0.40(32,000) = \$115{,}200
+\text{Total revenue} &= \$96{,}000 + \$0.60(32{,}000) = \$128{,}000 - \$0.40(32{,}000) = \$115{,}200
 \end{aligned}
 $$
 
-Without hedging, the farmer expects $115,200, but revenue could be as low as $96,000. With hedging, revenue is $115,200 with certainty.
+Without hedging, the farmer expects $115,200, but revenue could be as low as $96,000. With hedging, revenue is $115,200 with certainty.<sup class="fn-ref" id="fnref-7"><a href="#fn-7" aria-label="Footnote 7">7</a></sup>
 
-**Hedging the weather.** An ice cream truck in New York City normally earns $50,000 in July, but a very rainy July keeps customers inside and cuts its revenue to $20,000. No futures contract exists for this, but an event contract does: "Will New York City get more than 6 inches of rain in July?" The Yes contract trades at $0.25 ($$p = 0.25$$), and the owner agrees with the market ($$b = 0.25$$).
+**Hedging the weather.** A golf course in Atlanta normally earns $50,000 in April, but a very rainy April keeps golfers home and cuts its revenue to $20,000. No futures contract exists for this, but an event contract does: "Will Atlanta get more than 5 inches of rain in April?" The Yes contract trades at $0.25 ($$p = 0.25$$), and the owner agrees with the market ($$b = 0.25$$).
 
 $$
 E[\text{Revenue unhedged}] = 0.25 \times \$20{,}000 + 0.75 \times \$50{,}000 = \$42{,}500
 $$
 
-The truck is hurt if July is rainy, so the owner buys $$N$$ Yes contracts.
+The course is hurt if April is rainy, so the owner buys $$N$$ Yes contracts.
 
 $$
 \begin{aligned}
@@ -490,9 +490,9 @@ $$
 \end{aligned}
 $$
 
-The truck earns $42,500 no matter the weather. Two takeaways:
+The course earns $42,500 no matter the weather. Two takeaways:
 
-1. Buy one contract for every dollar you would lose if the event occurs. The truck loses $30,000 in a rainy July, so it buys 30,000 contracts.
+1. Buy one contract for every dollar you would lose if the event occurs. The course loses $30,000 in a rainy April, so it buys 30,000 contracts.
 2. The contracts cost $$p \times \text{Loss if the event occurs} = 0.25 \times \$30{,}000 = \$7{,}500$$. When your belief matches the market ($$b = p$$), this equals your expected loss without hedging, so hedging removes the risk without lowering expected revenue.
 
 **Hedging a government shutdown.** Consider a small business that works as a federal contractor and loses $40,000 if the government shuts down. Unlike federal employees, contractors generally don't receive back pay after a shutdown. No futures contract exists for a government shutdown, but an event contract does: "The government shuts down before December 1." The Yes contract is priced at $0.30 ($$p = 0.30$$), but the firm believes a shutdown is less likely than the market does ($$b = 0.25$$).
@@ -550,6 +550,7 @@ Event contracts are not perfect substitutes for futures contracts.
 <li id="fn-4">As with other assets and derivatives, market makers widen the bid-ask spread when prices are volatile or markets are thin to limit this risk. <a href="#fnref-4" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-5">Above \(e = 0.50\), a Yes contract starts to act like a No contract with a \(1 - e\) chance of resolution error. At \(e = 1\), a Yes contract pays only when the event doesn't occur, so it is effectively a No contract with no chance of error. <a href="#fnref-5" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-6">This inefficiency is information the price isn't reflecting. If it happens often or predictably, that is evidence against the EMH. <a href="#fnref-6" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-7">Hedging costs nothing in expected revenue here because there are no fees and the 60% and 40% chances match the market price (\(p = 0.40\)). In practice, fees always exist, so hedging always costs something. <a href="#fnref-7" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
