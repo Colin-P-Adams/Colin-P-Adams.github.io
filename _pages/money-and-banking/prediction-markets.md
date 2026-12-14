@@ -27,9 +27,9 @@ As of 2027, prediction markets are available in almost every state, even where s
 
 Platforms argue their contracts are **Derivatives**. Derivatives are contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps. Here, the value comes from whether an event occurs. Derivatives fall under federal law rather than state law. They are regulated by the Commodity Futures Trading Commission (CFTC) and must be traded on a Designated Contract Market (DCM), which Kalshi and Polymarket are.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
-Many states argue that sports contracts are gambling. Arguing, there is no real difference between betting on the Atlanta Falcons to win and buying a contract that pays if the Atlanta Falcons win. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest, and many states claim sports contracts are gaming but that has yet to be tested much judicially. However, election contracts have been largely determined to not be gaming implying event contracts about politics are derivatives regulated by the CFTC, not the states.
+Many states argue that sports contracts are gambling, since there is no real difference between betting on the Atlanta Falcons to win and buying a contract that pays if the Falcons win. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest. Many states claim sports contracts are gaming, but this has rarely been tested in court. Election contracts, however, have largely been found not to be gaming, so event contracts about politics are derivatives regulated by the CFTC, not the states.
 
-Courts have disagreed on the legality of event contracts. On April 6, 2026, the federal appeals court covering New Jersey ruled that the contracts are derivatives, implying they are legal federally, while the federal appeals court covering Nevada ruled that they are sports gambling on August 28, 2026, implying it is up to the states to regulate them. In September 2026, New Jersey asked the Supreme Court to settle the question.
+Courts have disagreed on the legality of event contracts. On April 6, 2026, the federal appeals court covering New Jersey ruled that the contracts are derivatives, implying they are legal federally, while on August 28, 2026, the federal appeals court covering Nevada ruled that they are sports gambling, implying it is up to the states to regulate them. In September 2026, New Jersey asked the Supreme Court to settle the question.
 
 Compare this to traditional sports betting, either in person at a casino or through a sportsbook app. As of 2027, 39 states and Washington, DC allow some form of it. Of those, 28 states and DC allow both in-person and online betting, 8 states allow in-person betting only, and 3 allow online betting only. The other 11 states do not allow it at all.
 
@@ -59,7 +59,7 @@ The tables below compare event contracts to futures contracts, which we will see
 
 ### How Platforms Make Money
 
-Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup> The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it resolves. Kalshi's fee is below, and Polymarket's is structured similarly although most complicated.
+Platforms hold the money until a contract resolves, and they never take a portion of the winnings. Instead, they charge a fee when a trade occurs.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup> The fee is charged when a contract is bought and when it is sold, including on the secondary market, but not when it resolves. Kalshi's fee is below, and Polymarket's is structured similarly although more complicated.
 
 $$
 \text{Kalshi's Fee} = 0.07 \times \text{Number of Contracts} \times \text{Price} \times (1 - \text{Price})
@@ -75,7 +75,7 @@ Fees always round up. Fees are highest on contracts priced near $0.50 and fall a
 
 ## Pricing Contracts
 
-Why would anyone buy or sell a contract? Because they want to make money! A profit opportunity exists as long as one's belief of the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$b$$ be your belief that the event happens.
+Why would anyone buy or sell a contract? Because they want to make money! A profit opportunity exists as long as your belief about the actual probability differs from the implied probability. Let $$p$$ be the price (the implied probability) and $$b$$ be your belief that the event happens.
 
 - If $$p < b$$, you think the event is more likely than the market does. This makes buying Yes contracts or selling No contracts profitable.
 
@@ -133,14 +133,14 @@ Equilibrium is where the quantity of money betting the price is too low equals t
 
 ## Why Price Equals Implied Probability
 
-Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation. Consider the market for "Will the Fed raise interest rates at its next meeting?" This will increase traders' belief that interest rates will rise, $$b$$.
+Consider the market for "Will the Fed raise interest rates at its next meeting?" Suppose inflation is suddenly believed to be high. The Fed may want to raise interest rates to decrease the money supply and slow inflation, so traders' belief that rates will rise, $$b$$, increases.
 
 - More traders now think the contract is underpriced ($$b > p$$, so $$E[\text{Profit}] > 0$$). More people want to buy Yes, so demand increases.
 - Fewer traders think the contract is overpriced ($$b < p$$). Fewer people want to buy No, so supply decreases.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-up.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from p star to p prime while the quantity stays at Q star."></figure>
 
-Thus, people who were considering selling may now consider buying more contracts, causing those on the supply side of the market to switch to the demand side. Overall, this increases the price of the contract, matching the change in people's belief that the event will occur. The new price $$p'$$ is where the same amount of money bets the contract is undervalued as overvalued, similar to $$p$$ with the old beliefs $$b$$. The change in quantity is ambiguous due to the law of concurrent shifts.
+Thus, people who were considering selling may now consider buying more contracts, causing those on the supply side of the market to switch to the demand side. Overall, this increases the price of the contract, matching the change in people's belief that the event will occur. The new price $$p'$$ is where the same amount of money bets the contract is undervalued as overvalued, just as $$p$$ was under the old beliefs. The change in quantity is ambiguous due to the law of concurrent shifts.
 
 Now consider the same contract, but new data shows the unemployment rate increased last month. The Fed is now likely to engage in expansionary monetary policy: increasing the money supply and lowering the federal funds rate, which lowers all interest rates. Thus, people will believe it is less likely that interest rates increase at the next meeting, meaning $$b$$ decreases.
 
@@ -150,7 +150,6 @@ Now consider the same contract, but new data shows the unemployment rate increas
 <figure><img src="/images/money-and-banking/prediction-markets/ch-price-down.svg" alt="Contract market where demand shifts left to D prime and supply shifts right to S prime. The price falls from p star to p prime while the quantity stays at Q star."></figure>
 
 The price decreases to match the new beliefs, and again the change in quantity is ambiguous.
-
 
 ### First Movers and Market Makers
 
@@ -276,7 +275,7 @@ This is how the oracle discourages manipulation at every step:
 The oracle does not make manipulation impossible.
 
 1. **"Ukraine agrees to Trump mineral deal before April?"** Yes jumped from $0.09 to about $1 out of nowhere and resolved Yes, even though no deal was signed. One UMA whale contributed 5 million tokens through 3 accounts, accounting for 25% of all votes, which led to an incorrect, premature resolution. Polymarket called it unprecedented but refused refunds.
-2. **UFO files declassification.** On 12/6/25, the price went from $0.05 to $0.90 after someone proposed that some procedural government documents counted as declassification. The $16 million market resolved Yes, even though no documents were released.
+2. **UFO files declassification.** On December 6, 2025, the price went from $0.05 to $0.90 after someone proposed that some procedural government documents counted as declassification. The $16 million market resolved Yes, even though no documents were released.
 
 There have been a handful of contracts where manipulation was suspected, and as of 2027, Polymarket has never overturned a resolution determined by the oracle, even when it publicly called a resolution incorrect. In theory, you could still manipulate a market by taking a large position and buying many UMA tokens. UMA's market capitalization is only about $35 million as of 2027. However, market manipulation is illegal and subject to CFTC fines and penalties. Like Kalshi, Polymarket has a vested interest in making sure people trust its resolutions, since one scandal could drive people off its platform.
 
@@ -294,9 +293,9 @@ There have been a handful of contracts where manipulation was suspected, and as 
 Recall the Efficient Market Hypothesis from {% include money-and-banking/chapter page="active-vs-passive-investing" %}: prices reflect all available information. Prediction markets are built to satisfy the conditions that make markets efficient. Here is why their prices reflect all available information.
 
 1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. For example, I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
-2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
-3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the weighted average of all traders' beliefs $$b_i$$.
-4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that insider trading may actually be beneficial, although it is illegal on CFTC regulated exchanges.
+2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within seconds, just like in the stock market.
+3. **Money-weighted beliefs.** The price is where the money betting it's too high equals the money betting it's too low. The price $$p^*$$ is the money-weighted average of all traders' beliefs $$b_i$$.
+4. **Anyone can trade.** A trader anywhere in the world with new or exclusive information can move the price toward the truth. This implies that insider trading may actually be beneficial, although it is illegal on CFTC-regulated exchanges.
 5. **Credible resolutions.** This is the most important one. Without it, the first four wouldn't hold. With little chance of an incorrect resolution, the price reflects beliefs about the event, not beliefs about the refereeing process.
 
 ### What If Prediction Markets Weren't Efficient?
@@ -538,7 +537,7 @@ Recall that Yes contracts on bad outcomes are slightly overpriced. Hedging helps
 
 Event contracts are not perfect substitutes for futures contracts.
 
-1. **Payoffs are all or nothing.** An event contract only pays if the event happens. What if the Fed raises rates by 0.25%? A contract on a 0.50% increase only pays as if rates rose 0.25% or more, so you may have to buy multiple contracts at different thresholds. Futures gain value with every cent or percentage point, so there is no need for multiple contracts.
+1. **Payoffs are all or nothing.** An event contract only pays if the event happens. What if the Fed raises rates by 0.50%? A contract on "rates rise 0.25% or more" pays the same $1 as it would for a 0.25% increase, so you may have to buy multiple contracts at different thresholds. Futures gain value with every cent or percentage point, so there is no need for multiple contracts.
 2. **Event contracts cost money up front.** Businesses must pay for the contract today whether or not the event occurs, which makes it more like an insurance premium than a futures contract. Futures contracts cost nothing to enter. Gains and losses are paid as the price moves, not up front.
 
 ## Footnotes
