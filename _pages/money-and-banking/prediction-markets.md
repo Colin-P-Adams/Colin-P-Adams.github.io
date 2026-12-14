@@ -326,16 +326,13 @@ So what is the verdict? Research suggests large prediction markets are at least 
 
 Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
 
-- **Non-Rivalrous.** One person using a forecast leaves just as much for everyone else. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
-- **Non-Excludable.** No one can be stopped from using it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
-
-Public goods are typically underprovided, since it is hard to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
+Public goods are typically underprovided, since it is difficult to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 
 1. **When a government shutdown will end.** Businesses in DC can use this to plan staffing.
 2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
 3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and everyone else gets to be a **Free Rider**, using your forecast without paying for it. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. You did all the work, and others benefit or **Free Ride** off of your knowledge, without paying for it. This is why public goods are often underprovided. What's the point of doing the work, then? Prediction markets fix this free-rider problem. You don't sell your research, you trade on it. If you think the Fed is more likely to raise rates than the current implied probability ($$b > p$$), you buy Yes, and if you are correct, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
