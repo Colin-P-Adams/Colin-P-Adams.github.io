@@ -35,6 +35,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Trades:** Prediction Markets lists all four trades (buy Yes, sell Yes, buy No, sell No) in Pricing Contracts.
   Colin dropped the "from here on we only talk about buying" rule (Dec 11, 2026); the chapter no longer says it.
   The practice problems still use the buy-only wording (`BUY_ONLY` in the converter) unless Colin changes that.
+- **Chapter references:** never type "Chapter N" in body text. Use
+  `{% include money-and-banking/chapter page="<slug>" %}` (add `title=true` for "Chapter N: Title"). It links to the chapter
+  and reads the number from that page's `chapter:` front matter, so renumbering updates every reference. A missing page
+  prints "Chapter ??". Page titles, the Table of Contents, the sidebar and the practice problems page still hard-code numbers.
 - **Math inside raw HTML** (footnotes, `<li>`): kramdown doesn't touch it, so `$$...$$` becomes display math. Use `\(...\)` there.
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.

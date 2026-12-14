@@ -10,7 +10,7 @@ Prediction markets let people trade on whether something will happen: who wins a
 
 ## Basics
 
-An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from Chapter 8. There are no coupon payments, it makes one payment of $0 or $1 at maturity, its price is set by supply and demand, and there is some chance you don't receive payment from the contract.
+An **Event Contract** is a contract that pays $1 if the stated event happens and $0 if it doesn't. It is similar to a zero coupon bond from {% include money-and-banking/chapter page="bonds" %}. There are no coupon payments, it makes one payment of $0 or $1 at maturity, its price is set by supply and demand, and there is some chance you don't receive payment from the contract.
 
 Consider a contract on which party wins the next presidential election. Suppose you buy 200 Democratic party (Yes) contracts for $116 ($0.58 per contract). If a Democrat wins, you get $200, a profit of $84. Otherwise, you get $0 and lose your $116.
 
@@ -291,7 +291,7 @@ There have been a handful of contracts where manipulation was suspected, and as 
 
 ## Are Prediction Markets Efficient?
 
-Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all available information. Prediction markets are built to satisfy the conditions that make markets efficient. Here is why their prices reflect all available information.
+Recall the Efficient Market Hypothesis from {% include money-and-banking/chapter page="active-vs-passive-investing" %}: prices reflect all available information. Prediction markets are built to satisfy the conditions that make markets efficient. Here is why their prices reflect all available information.
 
 1. **Skin in the game.** Traders lose money when they are wrong, so beliefs are backed by money rather than cheap talk. People aren't trading on hopes or wishes. For example, I am much less likely to bet on the Falcons to win than I am to say the Falcons are going to win.
 2. **A first-mover advantage.** News creates a profit opportunity, so professionals trade on it immediately, and the price adjusts within split seconds, just like in the stock market.
@@ -301,7 +301,7 @@ Recall the Efficient Market Hypothesis from Chapter 11: prices reflect all avail
 
 ### What If Prediction Markets Weren't Efficient?
 
-Efficiency implies that $0.20 contracts resolve Yes about 20% of the time, and the same is true for contracts at every price. Suppose instead that $0.20 contracts resolve Yes 25% of the time. People would buy and hold $0.20 contracts, so demand increases and supply decreases. The price of these contracts rises until it reaches $0.25.
+Efficiency implies that $0.20 contracts resolve Yes about 20% of the time, and the same is true for contracts at every price. Suppose instead that $0.20 contracts resolve Yes 25% of the time. People would buy and hold $0.20 contracts, so demand increases and supply decreases. The price of these contracts rises until it reaches $0.25.<sup class="fn-ref" id="fnref-6"><a href="#fn-6" aria-label="Footnote 6">6</a></sup>
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-inefficient.svg" alt="Contract market where demand shifts right to D prime and supply shifts left to S prime. The price rises from $0.20 to $0.25 while the quantity stays at Q star."></figure>
 
@@ -318,13 +318,13 @@ Prediction markets do a good job of predicting outcomes. Research finds that pri
 
 <figure class="keyed"><img src="/images/money-and-banking/prediction-markets/ch-favorite-longshot.svg" alt="Contract resolution by price. The horizontal axis is the contract price and the vertical axis is the share of contracts that resolve Yes. A dashed gray 45 degree line, marked with a 45 degree angle, shows the efficient price. A key to the right of the graph labels the two lines. The solid line for the actual share sits on the dashed line for most prices, from about $0.20 to $0.80. Below about $0.20 it falls under the dashed line, so cheap contracts are overpriced and happen less often. Above about $0.80 it rises over the dashed line, so expensive contracts are underpriced and happen more often."></figure>
 
-Most contracts resolve Yes about as often as their price implies, so the market is efficient for the vast majority of contracts. However each of these phenomenons leads to errors concentrated at the extremes. Traders are less likely to want to trade on contracts near $1 (favorites) and more willing to trade on contracts near $0 (longshots), bad events are generally less likely to occur than good events with very bad events being even less so, and markets near the extremes are disproportionately thin. All of these lead to contracts near $1 being underpriced, on average, and contracts near $0 being overpriced, on average. Meaning contracts near $0 are less likely to occur than their price suggests and those near $1 are more likely than their prices suggest, on average.
+Most contracts resolve Yes about as often as their price implies, so the market is efficient for the vast majority of contracts. However, each of these patterns pushes errors toward the extremes. Traders avoid favorites near $1 and are drawn to longshots near $0; bad events, and very bad events even more so, are rare, so their overpriced contracts sit near $0; and markets near the extremes tend to be thin. On average, contracts near $0 are overpriced and resolve Yes less often than their price suggests, while contracts near $1 are underpriced and resolve Yes more often.
 
 So what is the verdict? Research suggests large prediction markets are at least as accurate as professional forecasters. Prediction markets update every second, so new information is priced in immediately, while professional forecasts only update every few weeks. Small, predictable errors remain, especially in cheap contracts, thin markets, and bad-times outcomes.
 
 ## Prediction Markets as a Public Good
 
-Recall that a **Public Good** is both non-rivalrous and non-excludable. In Chapter 4, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
+Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The accurate forecasts produced by prediction markets are public goods too.
 
 - **Non-Rivalrous.** One person using a forecast leaves just as much for everyone else. Me checking the odds that the Fed raises rates doesn't use up the forecast for you.
 - **Non-Excludable.** No one can be stopped from using it. Anyone can look up the price on Kalshi or Polymarket for free, even if they never trade.
@@ -548,6 +548,7 @@ Event contracts are not perfect substitutes for futures contracts.
 <li id="fn-3">Market makers know this risk well. Platforms help them absorb it by paying them, through rebates or rewards, for keeping buy and sell orders open, so market making can still be profitable despite adverse selection. <a href="#fnref-3" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-4">As with other assets and derivatives, market makers widen the bid-ask spread when prices are volatile or markets are thin to limit this risk. <a href="#fnref-4" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 <li id="fn-5">Above \(e = 0.50\), a Yes contract starts to act like a No contract with a \(1 - e\) chance of resolution error. At \(e = 1\), a Yes contract pays only when the event doesn't occur, so it is effectively a No contract with no chance of error. <a href="#fnref-5" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-6">This inefficiency is information the price isn't reflecting. If it happens often or predictably, that is evidence against the EMH. <a href="#fnref-6" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms

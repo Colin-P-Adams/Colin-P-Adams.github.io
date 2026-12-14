@@ -10,7 +10,7 @@ There are two mainstream views of macroeconomics. This chapter covers the first,
 
 ## Aggregate Demand and Supply Model
 
-Classical economists describe the whole economy with a model that looks a lot like the goods market from Chapter 1. The difference is in what the axes measure.
+Classical economists describe the whole economy with a model that looks a lot like the goods market from {% include money-and-banking/chapter page="money-and-markets" %}. The difference is in what the axes measure.
 
 - **Consumer Price Index (CPI)** takes the place of price. It tracks how prices across the economy change over time.
 - **Real Gross Domestic Product (RGDP)** takes the place of quantity. It measures everything the economy produces. "Real" means adjusted for inflation, so RGDP only grows when we actually produce more, not when prices rise. For scale, US GDP was $31.4 trillion in 2025.
@@ -152,7 +152,7 @@ Financial markets don't operate perfectly all the time, and some money we save i
 
 <figure><img src="/images/money-and-banking/classical-economics/loanable-funds-reserves.svg" alt="Loanable funds market in a surplus. At the interest rate I star, the quantity demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled reserves."></figure>
 
-When these assumptions fail, the economy may not fix itself, or may take a very long time to. That is the starting point for the second mainstream view of macroeconomics in [Chapter 3: Keynesian Economics](/money-and-banking/keynesian-economics/).
+When these assumptions fail, the economy may not fix itself, or may take a very long time to. That is the starting point for the second mainstream view of macroeconomics in {% include money-and-banking/chapter page="keynesian-economics" title=true %}.
 
 ## Key Terms
 

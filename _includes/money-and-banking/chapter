@@ -1,0 +1,13 @@
+{%- comment -%}
+Link to another chapter by its slug. The number comes from that page's `chapter:` front matter, so it updates when chapters are renumbered.
+Usage: {% include money-and-banking/chapter page="active-vs-passive-investing" %}  ->  Chapter 11 (linked)
+       add title=true for "Chapter 11: Active vs Passive Investing"
+{%- endcomment -%}
+{%- assign _url = "/money-and-banking/" | append: include.page | append: "/" -%}
+{%- assign _p = site.pages | where: "url", _url | first -%}
+{%- if _p and _p.chapter -%}
+{%- assign _t = _p.title | split: ": " | last -%}
+<a href="{{ _url | relative_url }}">Chapter {{ _p.chapter }}{% if include.title %}: {{ _t }}{% endif %}</a>
+{%- else -%}
+Chapter ??
+{%- endif -%}
