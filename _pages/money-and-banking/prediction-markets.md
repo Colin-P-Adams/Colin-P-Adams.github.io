@@ -332,13 +332,13 @@ Public goods are typically underprovided, since it is difficult to profit from t
 2. **Tariffs being imposed or removed.** Importers can decide whether to stock up on inventory.
 3. **Who gets nominated or confirmed to key posts**, like the Chair of the Fed. Investors and businesses can anticipate future policy before it is announced.
 
-Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. Others benefit without paying for it, making them **Free Riders** on your work. Since you can't profit from a published forecast, few people make one.
+Suppose you spend weeks researching whether the Fed will raise rates and publish your forecast. Others benefit without paying for it, making them **Free Riders** on your work. Since forecasts are public goods and difficult to profit off of, they are underprovided. 
 
 Prediction markets solve this problem. You don't publish your research, you trade on it. If you think the Fed is more likely to raise rates than the implied probability ($$b > p$$), you buy Yes, and if you are right, you profit.
 
 <figure><img src="/images/money-and-banking/prediction-markets/ch-research.svg" alt="Contract market where demand shifts right from D to D prime while supply stays the same. The price rises from p star to p prime and the quantity rises from Q star to Q prime."></figure>
 
-Your trades move the price toward your belief. Each trader only tries to profit from their own beliefs and information, but together their trades produce an efficient forecast: the price. No one has to be told to produce it, just like the invisible hand from {% include money-and-banking/chapter page="classical-economics" %}. The forecast has large positive externalities, since it benefits people who never trade, and those benefits are the public good. So who pays for it? The traders who were wrong. These markets are zero-sum, so every dollar earned by a correct trader is a dollar lost by an incorrect one.
+Your trades move the price toward your belief. Each trader only tries to profit from their own beliefs and information, but together their trades produce an efficient forecast: the price. No one has to be told to produce it, similar to the invisible hand from {% include money-and-banking/chapter page="classical-economics" %}. The forecast has large positive externalities, since it benefits people who never trade, and those benefits are the public good. So who pays for it? The traders who were wrong. Ignoring fees, these markets are zero-sum, so every dollar earned by a correct trader is a dollar lost by an incorrect one.
 
 Who benefits from accurate forecasts? Everyone.
 
