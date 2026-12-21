@@ -75,7 +75,7 @@ The vertical portion represents when the economy is at full employment. Thus out
 2. The government engages in expansionary fiscal policy where they decrease taxes and increase government spending to increase aggregate demand.
 
    <figure><img src="/images/money-and-banking/keynesian-economics/a4b-fig5.svg" alt="Fixing a Keynesian recessionary gap, version 2"></figure>
-3. Output increases to full employment ($$Y' = Y^N$$) while prices stay the same ($$CPI' = CPI^*$$). The economy is on the horizontal portion of the AS curve, so there are idle resources. Firms can hire unemployed workers and use idle equipment to produce more without raising prices, like a mostly empty restaurant serving a busload of new customers at the same prices.
+3. Output increases to full employment ($$Y' = Y^N$$) while prices stay the same ($$CPI' = CPI^*$$). The economy is on the horizontal portion of the AS curve, so there are idle resources. Firms can hire unemployed workers and use idle equipment to produce more without raising prices.
 {: .parts}
 
 </div>

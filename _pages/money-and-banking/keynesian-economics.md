@@ -38,7 +38,7 @@ In a recessionary gap, output is below full employment ($$Y^* < Y^N$$).
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap.svg" alt="Keynesian recessionary gap. AD crosses the horizontal part of AS at CPI star and Y star, to the left of Y N."></figure>
 
-Classical economists would do nothing and wait for wages to fall. Keynes would say that people are suffering now and the economy may not fix itself, so the government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
+The economy has idle workers and factories, but not enough people are buying. Classical economists would do nothing and wait for wages to fall. Keynes would say that people are suffering now and the economy may not fix itself, so the government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
 
 1. **Cut taxes.** People keep more of their income, so they have more to spend.
 2. **Raise government spending.** When the government builds a road, it buys materials and pays workers, who then spend that money elsewhere.

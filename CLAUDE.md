@@ -76,8 +76,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   right after the punctuation. A `## Footnotes` section sits after the chapter content and before `## Key Terms`, as
   `<ol class="footnotes-list">` with `<li id="fn-N">text <a href="#fnref-N" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>`.
   A script in `book.html` makes both links jump so the target sits below the top menu.
-- **Save some examples for class.** Colin wants students to have a reason to come to class, so he keeps some lecture examples out
-  of the book. The restaurant and bus example (Keynesian) is class only; the chapter uses the home builders instead.
+- **Some lecture material is left out of the book on purpose.** Don't add back an example Colin removed, or new material from
+  his lecture notes to a finished chapter, without asking him.
 - **Section names:** the Classical and Keynesian chapters both open with a section called Model Setup, with a subsection for
   each curve. Keynesian sections: Model Setup, Recessionary Gaps, Full Employment, Criticisms, Classical vs Keynesian Economics.
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.

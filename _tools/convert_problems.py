@@ -39,6 +39,7 @@ def postprocess(slug, md):
     if slug == "keynesian-economics":
         md = md.replace("2. A budget deficit. The US federal government has had",
                         "2. A budget deficit. As of 2027, the US federal government has had")
+        md = re.sub(r"(without raising prices), like a mostly empty [^.]*\.", r"\1.", md)
     return md
 
 SECTIONS = {
