@@ -171,7 +171,7 @@ The same thing happens in reverse at full employment. If AD increases, tax reven
 
 ## Classical vs Keynesian Economics
 
-So who is right? Well neither is correct all the time. Every recession is different, and if we knew exactly what to do, then I wouldn't include both in this book!
+So who is right? Well, neither is correct all the time. Every recession is different, and if we knew exactly what to do, then I wouldn't include both in this book!
 
 The biggest factor is whether Say's Law holds.
 

@@ -8,7 +8,7 @@
 
 **Budget Surplus**: When government spending is less than its tax revenue
 
-**Contractionary Fiscal Policy**: Government actions that should be taken during full employment: raising taxes and cutting government spending
+**Contractionary Fiscal Policy**: Government actions that should be taken during full employment to decrease aggregate demand: raising taxes and cutting government spending
 
 **Counter-Cyclical Fiscal Policy**: Using expansionary fiscal policy during recessionary gaps and contractionary fiscal policy during full employment
 
@@ -16,7 +16,7 @@
 
 **Direct Crowding Out**: When government spending substitutes for private spending/investment
 
-**Expansionary Fiscal Policy**: Government actions aimed at fixing a recessionary gap: cutting taxes and raising government spending
+**Expansionary Fiscal Policy**: Government actions aimed at fixing a recessionary gap by increasing aggregate demand: cutting taxes and raising government spending
 
 **Full Employment**: When the unemployment rate is at or below 4.5%
 
