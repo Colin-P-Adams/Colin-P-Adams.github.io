@@ -26,7 +26,7 @@ Why can't RGDP go above NRGDP? At full employment, nearly everyone who wants a j
 
 So what happens if people want to buy more anyway? Suppose builders can build at most 1,000 houses a year, but people want to buy 1,200. This is a shortage, just like the one in {% include money-and-banking/chapter page="money-and-markets" %}. Normally, a higher price would lead builders to build more. Here they can't, so the price rises until only 1,000 people still want to buy. Firms also have to offer higher wages to win workers from each other, which raises their costs and pushes prices up even more. The economy produces the same amount as before, but everything costs more. This is why AS is vertical at NRGDP.
 
-One of the biggest differences between Keynesian and classical economics is that Keynes never believes the economy is doing too well. Output can never be higher than NRGDP ($$Y^N$$), so there is no inflationary gap to consider.
+One of the biggest differences between Keynesian and classical economics is that Keynes never believes the economy is doing too well. Output can never be higher than NRGDP ($$Y^N$$), so there is no inflationary gap to consider. Classical economists think the economy can produce more than NRGDP for a while, but can't sustain it. Keynes treats NRGDP as a hard limit.
 
 ### Aggregate Demand
 
