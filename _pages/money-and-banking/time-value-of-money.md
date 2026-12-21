@@ -5,7 +5,7 @@ permalink: /money-and-banking/time-value-of-money/
 
 {% include money-and-banking/toc %}
 
-A dollar today is worth more than a dollar in the future, because a dollar today can be saved and earn interest. This chapter shows how to move money through time: what money today will be worth in the future, what money in the future is worth today, and how inflation and risk change both answers. Every chapter on financial markets after this one builds on these tools.
+This chapter covers the most important idea in finance: the value of money changes with time. A dollar today is worth more than a dollar in the future, because a dollar today can be saved and earn interest. Everything we do for the rest of this book uses the basic principles in this chapter.
 
 ## Future Value
 
