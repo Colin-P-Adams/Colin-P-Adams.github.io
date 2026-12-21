@@ -27,19 +27,19 @@ People solved this by accepting certain goods as money. Even if I don't want the
 - **Giant stones** were used on the Pacific island of Yap. The largest were too heavy to move, so they stayed put and everyone simply remembered who owned them. According to local tradition, one sank to the bottom of the ocean and was still used as money, since everyone agreed on who owned it.
 - **Cigarettes** have been used in prisons. Even people who don't smoke accept them, since they can trade them to someone else.
 
-Gold coins became the most common form of money across the west, but came with a problem: if you owned a lot of them, you might get robbed. The wealthy needed a safe place to keep their gold. They entrusted their gold to the goldsmiths who already had lots of gold, large vaults, and guards. The goldsmith gave each person an "IOU", which could be traded back for the gold at any time. 
+Gold coins became a common form of money across the West, but they came with a problem: if you owned a lot of them, you might get robbed. The wealthy needed a safe place for their gold, so they left it with goldsmiths, who already had large vaults and guards to protect their own gold. The goldsmith gave each person an IOU, which could be traded back for the gold at any time.
 
 People soon began paying each other with the IOUs, since paper is much easier to carry than gold. As long as people trusted the IOUs, few of them came back for their gold. Goldsmiths noticed, and they began writing IOUs for gold that no one had deposited. Suppose a goldsmith holds 1,000 ounces of gold but has written IOUs for 4,000 ounces. People can now spend 4,000 ounces worth of IOUs, even though only 1,000 ounces of gold exist in the vault. The goldsmith created the other 3,000 out of thin air.
 
 This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}.
 
-Early forms of money like grain, tea bricks, and gold coins are all **Commodity Money**, since the money is a commodity. Hence it can be used and is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
+Early forms of money like grain, tea bricks, and gold coins are all **Commodity Money**, since the money itself is a commodity: it can be used and is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
 
-For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968. Today the US uses **Fiat Money**. A $20 bill is just paper, and it has value because the government backs it and people trust that others will accept it although it cannot be redeemed for $20 of gold or silver.
+For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968. Today the US uses **Fiat Money**. A $20 bill is just paper that can't be traded for $20 of gold or silver. It has value because the government backs it and people trust that others will accept it.
 
 Each system has advantages. Commodity money has two.
 
-- **It requires less trust.** Gold is valuable whether society has trust in the government or not. 
+- **It requires less trust.** Gold is valuable whether or not people trust the government.
 - **It is hard to create too much of it.** The only way to get more gold is to find more gold, so prices rarely rise out of control.
 
 Fiat money also has two.
@@ -49,13 +49,13 @@ Fiat money also has two.
 
 ### Functions of Money
 
-Something is money if it fulfills all of the following functions. 
+Something is money if it fulfills all three of the following functions.
 
 1. **Means of Payment**: you can buy things with it. This is probably the most important function. If I can't buy anything with it, I don't want it.
-2. **Store of Value**: it is worth about the same later as it is today. Around 2008, Zimbabwe printed so much money that prices changed constantly, and it eventually issued a 100 trillion dollar bill. People spent their money as fast as they could, before it lost its value, resulting in it being a poor currency leading to their adoption of the US dollar.
+2. **Store of Value**: it is worth about the same later as it is today. Around 2008, Zimbabwe printed so much money that prices changed constantly, and it eventually issued a 100 trillion dollar bill. People spent their money as fast as they could, before it lost its value, and the country eventually switched to foreign currencies, mainly the US dollar.
 3. **Unit of Account**: people quote prices in it and think in terms of it. Americans think of prices in dollars, not euros or pounds. This depends on money being a good store of value, since it is hard to think in terms of something whose value is always changing.
 
-When a form of money fails any of these three functions of money, it typically leads to it failing all three and no longer serving as money. Suppose Walmart stopped accepting the US dollar in place of the Euro reducing USD's ability to serve as a means of payment. As the largest retailer in the world, this would make people want to have a lot less of USD. For some, they may even switch completely to the Euro from USD. As people do this, they would begin to think of prices in Euros rather than USD. As this continues, more and more people will begin using Euros in the US and this will make the value of the USD drop a lot failing the last function, a store of value. 
+When money fails at one of these functions, it typically ends up failing at all three. Suppose Walmart, the largest retailer in the world, stopped accepting US dollars and only took euros. The dollar would become a worse means of payment, so people would hold fewer dollars and more euros. As they spent more euros, they would begin to think of prices in euros, and the dollar would fail as a unit of account. With fewer people wanting dollars, the dollar would lose much of its value and fail as a store of value too.
 
 ## Three Key Markets
 
