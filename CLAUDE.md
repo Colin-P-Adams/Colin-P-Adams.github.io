@@ -33,7 +33,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Drop unneeded "The"** in titles and headings (e.g., "Basics", "Yield Curve", "Federal Funds Market").
 - **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
 - **P\*:** $$P^*$$ is the current market price, not only the equilibrium price, so surplus and shortage graphs use $$P^*$$ too.
-  Labor market graphs use $$W^*$$, since the price is a wage.
+  Labor market graphs use $$W^*$$ for the wage actually paid; the solid line labeled $$MW$$ is the minimum wage. When it
+  binds, $$W^* = MW$$.
   Graphs that illustrate a worked example show its numbers on the labels (e.g., $$P^* = \$80$$).
 - **Trades:** Prediction Markets lists all four trades (buy Yes, sell Yes, buy No, sell No) in Pricing Contracts.
   Colin dropped the "from here on we only talk about buying" rule (Dec 11, 2026); the chapter no longer says it.

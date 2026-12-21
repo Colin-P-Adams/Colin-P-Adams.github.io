@@ -5,13 +5,8 @@
 % Demand and supply
 \draw[thick] (50,450) -- (450,50);
 \draw[thick] (50,50) -- (450,450);
-\filldraw[black] (250,250) circle (6pt);
-\draw[dashed, thick] (250,250) -- (250,0);
-\draw[dashed, thick] (250,250) -- (0,250);
-\node[left] at (0,250) {$W^*$};
-\node[below] at (250,0) {$Q^*$};
 \draw[thick] (0,350) -- (450,350);
-\node[left] at (0,350) {$MW$};
+\node[left] at (0,350) {$W^* = MW$};
 \filldraw[black] (150,350) circle (6pt);
 \filldraw[black] (350,350) circle (6pt);
 \draw[dashed, thick] (150,350) -- (150,0);

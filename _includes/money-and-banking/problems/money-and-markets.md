@@ -71,7 +71,7 @@ It is failing as a store of value, since the money buys half as much each week. 
 
 1. Nothing. A $12 minimum wage doesn't bind, since it is below the equilibrium wage of $14.
 2. A $17 minimum wage binds, since it is above the equilibrium wage. The wage rises to $17, more people want to work, and firms want to hire fewer workers. This creates unemployment, shown below.
-   <figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage W star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
+   <figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above where supply and demand cross, so the actual wage W star equals the minimum wage. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
 3. It doesn't. The minimum wage doesn't bind, since it is far below $45.
 {: .parts}
 
