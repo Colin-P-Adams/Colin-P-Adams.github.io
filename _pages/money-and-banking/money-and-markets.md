@@ -83,11 +83,11 @@ In the **Labor Market**, the roles are reversed. Individuals are the suppliers, 
 
 In the **Low-Skilled Labor Market**, workers have limited formal education, typically less than a college education. This is where the minimum wage can matter. A minimum wage only **binds** if it is above the equilibrium wage. If the equilibrium wage is $15 and the minimum wage is $10, nothing changes, because firms already pay more than the law requires.
 
-<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-not-binding.svg" alt="Low-skilled labor market with a minimum wage that does not bind. The minimum wage M W is below the equilibrium wage P star, so the market stays at the equilibrium quantity Q star."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-not-binding.svg" alt="Low-skilled labor market with a minimum wage that does not bind. The minimum wage M W is below the equilibrium wage W star, so the market stays at the equilibrium quantity Q star."></figure>
 
 If the minimum wage is $18 instead, it binds. More people want to work, but firms want to hire fewer of them. In theory, the difference is unemployment.
 
-<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage P star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage W star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
 
 Notice that this is just a surplus of workers. The difference is that the law keeps the wage from falling to fix it. Firms may respond by using more machines or by going out of business, while the workers who keep their jobs may work harder. In practice, the federal minimum wage affects very few people directly.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
