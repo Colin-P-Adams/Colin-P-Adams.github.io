@@ -5,7 +5,7 @@ permalink: /money-and-banking/money-and-markets/
 
 {% include money-and-banking/toc %}
 
-We use money every day without asking where it came from or why anyone accepts it. This chapter covers how money began, what makes something money, and the three markets we will see over and over in this book: goods, labor, and loanable funds.
+I believe money is the most important invention in human history. Without it, simple purchases would take far longer, and our standard of living would likely be centuries behind where it is now. We begin with where money came from and what it does, then turn to three key markets we will return to throughout this book. You have likely seen these markets in other courses.
 
 ## Origins of Money
 
