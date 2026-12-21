@@ -53,9 +53,9 @@ Compare this to the classical fix, where SRAS shifts right on its own because wa
 
 How much does the government need to spend to close a recessionary gap? Less than the size of the gap, because each dollar gets spent more than once.
 
-When people earn an extra dollar, they spend part of it and save the rest. The share they spend is the **Marginal Propensity to Consume (MPC)**. "Marginal" means we only look at the extra dollar, not at everything a person earns. If you get a $1,000 bonus, spend $750 of it, and save $250, your MPC is $750 / $1,000 = 0.75.
+Suppose you find a $1 on the sidewalk and keep it. You will always choose to spend part (or all) of it and save the rest (potentially all $100). The share you spend is the **Marginal Propensity to Consume (MPC)**. "Marginal" means we only look at the next dollar, not at everything a person earns. If you get a $1,000 bonus, spend $750 of it, and save $250, your MPC is $750 / $1,000 = 0.75.
 
-Suppose everyone's MPC is 0.75 and the government spends $1 to build a road. The construction worker earns the $1 and spends $0.75 at a grocery store. The grocer earns that $0.75 and spends $0.56 of it, and so on. Adding up every round, the government's $1 creates $4 of total spending.
+Suppose everyone's MPC is 0.75 and the government spends $1 to build a road. The construction worker earns the $1 and spends $0.75 at a grocery store. The grocer earns that $0.75 and spends $0.56 (75% of $0.75) of it, and so on. Adding up every round, the government's $1 creates $4 of total spending.
 
 This is the **Keynesian Multiplier**, the total spending created by each dollar of government spending. It depends on the MPC.
 
@@ -77,8 +77,6 @@ $$
 &= \$150 \text{ billion}
 \end{aligned}
 $$
-
-This assumes the government doesn't cut taxes at all. Tax cuts also increase spending, so if the government cuts taxes too, it needs to spend less than $150 billion. Think of this number as the most the government needs to spend to close the gap.
 
 ## Full Employment
 
