@@ -402,13 +402,15 @@ details.collapsible-box[open] > summary::before {
   max-width: 532px;
 }
 
-/* Small two-column tables: about as wide as a graph and centered. Phones are
-   narrower than this, so they don't change. */
+/* Small two-column tables: only as wide as their contents, and centered. */
 .book table.narrow {
-  max-width: 420px;
+  width: auto;
   margin-left: auto;
   margin-right: auto;
-  table-layout: fixed;
+
+  th, td {
+    padding-right: 2em;
+  }
 }
 
 /* Footnotes: a small raised number in the text links down to the Footnotes
