@@ -58,33 +58,10 @@ It is failing as a store of value, since the money buys half as much each week. 
 
 <div class="problem" markdown="1">
 
-**4.** At a price of $24, pizza shops in a town want to sell 900 pizzas a week, but customers only want to buy 500.
-
-1. Is this a surplus or a shortage, and how large is it?
-2. Depict this market. Be sure to label everything.
-3. What will happen to the price, the quantity demanded, and the quantity supplied?
-{: .parts}
-
-<details class="answer-toggle" markdown="1">
-<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
-<div class="answer" markdown="1">
-
-1. It is a surplus of 900 − 500 = 400 pizzas a week, since the quantity supplied is greater than the quantity demanded.
-2. The figure below, where $$P$$ = $24, $$Q^D$$ = 500, and $$Q^S$$ = 900.
-   <figure><img src="/images/money-and-banking/money-and-markets/goods-surplus.svg" alt="Goods market in a surplus. The price P is above where supply and demand cross. At that price, the quantity demanded Q D is less than the quantity supplied Q S."></figure>
-3. The price will fall. As it falls, the quantity demanded increases and the quantity supplied decreases until they are equal, which is equilibrium.
-{: .parts}
-
-</div>
-</details>
-</div>
-
-<div class="problem" markdown="1">
-
-**5.** The equilibrium wage in a town's low-skilled labor market is $14. The minimum wage is currently $9.
+**4.** The equilibrium wage in a town's low-skilled labor market is $14. The minimum wage is currently $9.
 
 1. Suppose the minimum wage increases to $12. What happens to wages and unemployment in this market?
-2. Suppose the minimum wage increases to $17 instead. In theory, what happens? Depict this market.
+2. Suppose the minimum wage increases to $17 instead. What happens? Depict this market.
 3. The equilibrium wage in the high-skilled labor market is $45. How does a $17 minimum wage directly affect this market?
 {: .parts}
 
@@ -104,7 +81,7 @@ It is failing as a store of value, since the money buys half as much each week. 
 
 <div class="problem" markdown="1">
 
-**6.** Many people keep cash hidden at home. Suppose they all decide to deposit it into savings accounts.
+**5.** Many people keep cash hidden at home. Suppose they all decide to deposit it into savings accounts.
 
 1. Was this money in the loanable funds market before? Is it now?
 2. Depict how this affects the loanable funds market. Be sure to label everything.
