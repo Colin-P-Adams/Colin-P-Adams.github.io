@@ -34,13 +34,10 @@ Aggregate demand (AD) is the same as it was in {% include money-and-banking/chap
 
 ## Recessionary Gaps
 
-In a recessionary gap, output is below full employment ($$Y^* < Y^N$$).
-
+In a recessionary gap, output is below full employment ($$Y^* < Y^N$$). 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap.svg" alt="Keynesian recessionary gap. AD crosses the horizontal part of AS at CPI star and Y star, to the left of Y N."></figure>
 
-Imagine a mostly empty restaurant when a bus full of people pulls up. The cooks and servers were standing around, and most of the tables were open. The restaurant serves everyone, and it doesn't need to raise its prices to do so. An economy in a recessionary gap works the same way. It has room to produce more, but not enough people are buying.
-
-Classical economists would do nothing and wait for wages to fall. Keynes says to bring in the bus. The government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
+Classical economists would do nothing and wait for wages to fall. Keynes would say people are suffering and the economy may not fix itself and the government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
 
 1. **Cut taxes.** People keep more of their income, so they have more to spend.
 2. **Raise government spending.** When the government builds a road, it buys materials and pays workers, who then spend that money elsewhere.
