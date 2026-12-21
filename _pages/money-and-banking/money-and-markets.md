@@ -24,6 +24,9 @@ People solved this by accepting certain goods as money. Even if I don't want the
 
 - **Grain** was used in Mesopotamia around 3,000 BC. It was measured in standard units, and some of the earliest written records tracked who owed how much.
 - **Gold coins** were used in what is now Turkey around 600 BC. Most people had no use for gold itself. They wanted it because other people wanted it.
+- **Cacao beans**, which chocolate is made from, were money for the Aztecs and Maya. A price list from 1545 Mexico puts a tomato at 1 bean and a turkey hen at 100.
+- **Tea bricks** were used across China, Tibet, Mongolia, and Siberia into the 20th century. Tea leaves were pressed into hard blocks that were easy to carry and lasted for years. If you couldn't spend your money, you could drink it.
+- **Giant stones** were used on the Pacific island of Yap. The largest were too heavy to move, so they stayed put and everyone simply remembered who owned them. According to local tradition, one sank to the bottom of the ocean and was still used as money, since everyone agreed on who owned it.
 - **Cigarettes** have been used in prisons. Even people who don't smoke accept them, since they can trade them to someone else.
 
 ### Goldsmiths and the First Banks
@@ -34,11 +37,11 @@ As long as people trusted the IOUs, few of them came back for their gold. Goldsm
 
 This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}.
 
-## Commodity Money and Fiat Money
+### Commodity Money and Fiat Money
 
-Grain, gold coins, and cigarettes are all **Commodity Money**, since the money is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
+Grain, cacao beans, tea bricks, and gold coins are all **Commodity Money**, since the money is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
 
-For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968, and foreign governments could no longer trade them for gold after 1971. Today the US uses **Fiat Money**. A $20 bill is just paper, and it has value because the government backs it and people trust that others will accept it.
+For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968. Today the US uses **Fiat Money**. A $20 bill is just paper, and it has value because the government backs it and people trust that others will accept it.
 
 Each system has advantages. Commodity money has two.
 
@@ -50,7 +53,7 @@ Fiat money also has two.
 - **It is very cheap to produce.** If it costs $0.10 to print a $50 bill, whoever prints it gains $49.90. This profit from creating money is called **Seigniorage**.
 - **The amount of money can be adjusted.** The money supply can be increased or decreased to speed up or slow down the economy. This is called monetary policy, and it is the topic of {% include money-and-banking/chapter page="monetary-policy" %}.
 
-## Functions of Money
+### Functions of Money
 
 Something is money if it does three jobs.
 
@@ -90,7 +93,7 @@ If the minimum wage is $18 instead, it binds. More people want to work, but firm
 
 <figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage P star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
 
-Notice that this is just a surplus of workers. The difference is that the law keeps the wage from falling to fix it. Firms may respond by using more machines or by going out of business, while the workers who keep their jobs may work harder. In practice, the federal minimum wage affects very few people directly. In 2024, only about 1% of hourly workers earned the federal minimum wage or less.
+Notice that this is just a surplus of workers. The difference is that the law keeps the wage from falling to fix it. Firms may respond by using more machines or by going out of business, while the workers who keep their jobs may work harder. In practice, the federal minimum wage affects very few people directly.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
 In the **High-Skilled Labor Market**, workers have more formal education through degrees, certificates, experience, and training. Their equilibrium wage is far above the minimum wage, so the minimum wage doesn't affect them directly.
 
@@ -110,6 +113,16 @@ This market differs from the other two in three ways.
 
 When this market works well, money moves from people who don't need it right now to people who do. Whether it works well is at the center of the biggest debate in macroeconomics, which starts in {% include money-and-banking/chapter page="classical-economics" title=true %}.
 
+## Footnotes
+
+<ol class="footnotes-list">
+<li id="fn-1">In 2024, about 1% of hourly workers earned the federal minimum wage or less, according to the <a href="https://www.bls.gov/opub/reports/minimum-wage/2024/">Bureau of Labor Statistics</a>. Hourly workers were 55.6% of all wage and salary workers, so only about 0.6% of all wage and salary workers (0.01 × 0.556 ≈ 0.006) earned the federal minimum wage or less. Many states also set their own minimum wage above the federal one. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+</ol>
+
 ## Key Terms
 
 {% include money-and-banking/key-terms/money-and-markets.md %}
+
+## Practice Problems
+
+{% include money-and-banking/problems/money-and-markets.md %}

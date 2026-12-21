@@ -84,7 +84,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   generated with `python3 _tools/convert_problems.py <path to .tex>`, which also writes the figures' TikZ files.
   Running it again reproduces the current includes exactly; `postprocess()` in that script re-applies website-only
   edits (b instead of q, upright fee formula, buying only, "As of 2027" answers). Add any new website-only edit there too.
-  Classical Economics is **not** regenerated (edited by hand).
+  Classical Economics is **not** regenerated (edited by hand). Money and Markets problems were written for the website
+  (Dec 21, 2026) and are not in the LaTeX master or the PDF.
 - The PDF version is `teaching/MoneyBanking.pdf` (from Colin's OneDrive
   `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
   Teaching page ("Materials") and at the top of All Practice Problems. The PDF and LaTeX still use q and the older
@@ -108,8 +109,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   subsections). Hovering a section shows its subsections in a pop-out panel to the right of the box (left of it on
   screens under about 1,700px). On screens 1,400px and wider the middle column shifts right 1.5em.
 - **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III New Topics (12 Prediction
-  Markets). Written so far: 1 Money and Markets (Origins of Money + Three
-  Key Markets from the notes; no practice problems, so no Practice Problems section), 2 Classical Economics and
+  Markets). Written so far: 1 Money and Markets (Colin wants exactly two
+  numbered sections, Origins of Money and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
   navigation and Table of Contents).

@@ -7,6 +7,10 @@ permalink: /money-and-banking/practice-problems/
 
 These are all of the practice problems from the book, organized by chapter. I recommend you work each problem on your own before checking the answer. Reading an answer is much easier than producing one, and only the second shows you are ready for an exam. A PDF version of these practice problems is available <a href="/teaching/MoneyBanking.pdf" target="_blank">here</a>.
 
+## {% include money-and-banking/chapter page="money-and-markets" title=true plain=true %}
+
+{% include money-and-banking/problems/money-and-markets.md %}
+
 ## {% include money-and-banking/chapter page="classical-economics" title=true plain=true %}
 
 {% include money-and-banking/problems/classical-economics.md %}
