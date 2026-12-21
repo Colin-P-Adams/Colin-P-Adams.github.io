@@ -7,9 +7,13 @@ permalink: /money-and-banking/keynesian-economics/
 
 The second mainstream view of macroeconomics is **Keynesian Economics**, which says the government can fix the economy when it doesn't fix itself. John Maynard Keynes developed it in the 1930s, when the Great Depression had dragged on for years and the economy still wasn't fixing itself the way classical economists predicted. This chapter covers how Keynes viewed the economy, what he thought the government should do, and the problems with his approach.
 
-## Aggregate Supply
+## Model Setup
 
-Classical economists say the economy will fix itself in the long run. Keynes had a famous response: "In the long run we are all dead." People are suffering now, so we should help them now. For this reason, the Keynesian model has no long run. It has only two curves. Aggregate demand is the same as it was in {% include money-and-banking/chapter page="classical-economics" %}, and there is a single **Aggregate Supply (AS)** curve instead of separate short-run and long-run curves.
+Classical economists say the economy will fix itself in the long run. Keynes had a famous response: "In the long run we are all dead." People are suffering now, so we should help them now. For this reason, the Keynesian model has no long run. It has only two curves: aggregate supply and aggregate demand.
+
+### Aggregate Supply
+
+There is a single **Aggregate Supply (AS)** curve instead of separate short-run and long-run curves.
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-aggregate-supply.svg" alt="Keynesian aggregate supply curve. AS is horizontal until output reaches Y N, then turns vertical."></figure>
 
@@ -18,11 +22,15 @@ The AS curve has two parts.
 1. **The horizontal part** is where the unemployment rate is above 4.5%. The economy has idle resources, like unemployed workers and empty factories. Firms can hire those workers and produce more without raising prices.
 2. **The vertical part** is **Full Employment**, where the unemployment rate is at or below 4.5%. Everyone who can easily be put to work already is, so output can't increase any further. If people try to buy more, prices rise instead.
 
-There is no such thing as an inflationary gap here, because output can never go past $$Y^N$$. To Keynes, the economy can never be doing too well. That leaves only two scenarios: a recessionary gap and full employment.
+There is no such thing as an inflationary gap here, because output can never go past $$Y^N$$. To Keynes, the economy can never be doing too well.
+
+### Aggregate Demand
+
+Aggregate demand (AD) is the same as it was in {% include money-and-banking/chapter page="classical-economics" %}. It slopes downward, since people buy fewer goods and services when CPI increases. Where AD crosses AS tells us how the economy is doing. There are only two scenarios: AD crosses the horizontal part of AS in a recessionary gap, and it crosses the vertical part at full employment.
 
 ## Recessionary Gaps
 
-In a recessionary gap, AD crosses the horizontal part of AS. Output is below full employment ($$Y^* < Y^N$$).
+In a recessionary gap, output is below full employment ($$Y^* < Y^N$$).
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap.svg" alt="Keynesian recessionary gap. AD crosses the horizontal part of AS at CPI star and Y star, to the left of Y N."></figure>
 
@@ -41,7 +49,7 @@ Compare this to the classical fix, where SRAS shifts right on its own because wa
 
 ## Full Employment
 
-At full employment, AD crosses the vertical part of AS.
+At full employment, the economy is producing as much as it can ($$Y^* = Y^N$$).
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-full-employment.svg" alt="Full employment. AD crosses the vertical part of AS, so output Y star equals Y N and the price level is CPI star, above the horizontal part of AS."></figure>
 

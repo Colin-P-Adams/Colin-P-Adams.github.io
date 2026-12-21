@@ -7,7 +7,7 @@ permalink: /money-and-banking/classical-economics/
 
 There are two mainstream views of macroeconomics. This chapter covers the first, **Classical Economics**, which says that free markets, driven by individuals acting in their own self-interest, allocate resources efficiently on their own. You may have heard this idea called the "invisible hand" or laissez-faire, which means hands off. If classical economists are right, the economy fixes its own problems, and the government does not need to step in.
 
-## Aggregate Demand and Supply Model
+## Model Setup
 
 Classical economists describe the whole economy with a model that looks a lot like the goods market from {% include money-and-banking/chapter page="money-and-markets" %}. The difference is in what the axes measure.
 
