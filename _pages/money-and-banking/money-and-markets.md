@@ -9,12 +9,14 @@ I believe money is the most important invention in human history. Without it, si
 
 ## Origins of Money
 
-Suppose I want a haircut, but money doesn't exist. I have to find a barber, and then I have to offer something the barber wants in return. I teach finance, so I need a barber who happens to want a finance lesson which is very unlikely. The trade only happens with a **Double Coincidence of Wants**, where each of us wants what the other has. If the barber wants bread instead, I have to find a baker who wants a finance lesson, trade for bread, and then go back to the barber.
+Suppose I want a haircut, but money doesn't exist. I have to find a barber and offer something the barber wants in return. I teach finance, so I need a barber who happens to want a finance lesson, which is very unlikely. The trade only happens with a **Double Coincidence of Wants**, where each of us wants what the other has. If the barber wants bread instead, I have to find a baker who wants a finance lesson, trade for bread, and then go back to the barber.
+
+After enough of these searches, I might give up on finance. More people would trade for a math or literature lesson, so I start teaching those instead. If every finance teacher does the same, no one teaches finance, even though it is incredibly valuable to some people.
 
 Trading this way creates two problems.
 
-1. **Everyone wastes time.** Getting one thing you want can take a long chain of separate trades, potentially making trading more time consuming than actually producing the good or service you need to start this trade of chains.
-2. **Everyone produces the same things.** The safest goods to make are the ones most people want, since those are the easiest to trade. Few people specialize in anything else, so there is little variety and little improvement over time.
+1. **Everyone wastes time.** Getting one thing you want can take a long chain of trades, which could take longer than producing the good or service you started with.
+2. **Everyone produces the same things.** The safest goods to make are the ones most people want, since they are the easiest to trade. Goods that are very valuable to only a few people stop being made, so there is little variety and little improvement over time.
 
 People solved this by accepting certain goods as money. Even if I don't want the good myself, I will accept it because I know everyone else will too. Many goods have played this role.
 
