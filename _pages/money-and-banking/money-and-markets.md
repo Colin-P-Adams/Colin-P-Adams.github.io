@@ -108,7 +108,7 @@ When this market works well, money moves from people who don't need it right now
 ## Footnotes
 
 <ol class="footnotes-list">
-<li id="fn-1">In 2024, about 1% of hourly workers earned the federal minimum wage or less, according to the <a href="https://www.bls.gov/opub/reports/minimum-wage/2024/">Bureau of Labor Statistics</a>. Hourly workers were 55.6% of all wage and salary workers, so only about 0.6% of all wage and salary workers (0.01 × 0.556 ≈ 0.006) earned the federal minimum wage or less. Many states also set their own minimum wage above the federal one. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-1">In 2024, about 1% of hourly workers earned the federal minimum wage or less, according to the <a href="https://www.bls.gov/opub/reports/minimum-wage/2024/">Bureau of Labor Statistics</a>. Hourly workers were 55.6% of all wage and salary workers, so only about 0.6% of all workers earned the federal minimum wage. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
