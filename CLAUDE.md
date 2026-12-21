@@ -50,6 +50,12 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Math inside raw HTML** (footnotes, `<li>`): kramdown doesn't touch it, so `$$...$$` becomes display math. Use `\(...\)` there.
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
+- **Key terms live in `_includes/money-and-banking/key-terms/<slug>.md`** (edit them there). Each chapter's
+  `## Key Terms` section and the All Key Terms page (`/money-and-banking/key-terms/`) both include that file. When a new
+  chapter gets key terms, add its section to `_pages/money-and-banking/key-terms.md`. The sidebar's last group is
+  "Practice" (All Key Terms, All Practice Problems).
+- **Link colors:** links in the text (chapter links, footnote numbers and arrows, paragraph links) use the site's
+  teal ($primary-color), never the default link blue.
 - **Key terms** (section at the end of each chapter): alphabetical, `**Term**: definition`, Title Case, no final
   period. Bold each key term once, where the chapter first discusses it at length (not a passing first mention). The chapter's opening paragraph is a preview and does
   not count: bold the first mention after it. A bold list label counts as that

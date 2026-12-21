@@ -28,7 +28,7 @@ Platforms argue their contracts are **Derivatives**. Derivatives are contracts w
 
 Many states argue that sports contracts are gambling, since there is no real difference between betting on the Atlanta Falcons to win and buying a contract that pays if the Falcons win. The CFTC can block any contract having to do with terrorism, war, gaming, or illegal activity if it is contrary to the public interest. Many states claim sports contracts are gaming, but this has rarely been tested in court. Election contracts, however, have largely been found not to be gaming, so event contracts about politics are derivatives regulated by the CFTC, not the states.
 
-Courts have disagreed on the legality of event contracts. On April 6, 2026, the federal appeals court covering New Jersey ruled that the contracts are derivatives, implying they are legal federally, while on August 28, 2026, the federal appeals court covering Nevada ruled that they are sports gambling, implying it is up to the states to regulate them. In September 2026, New Jersey asked the Supreme Court to settle the question.
+Courts have disagreed on the legality of event contracts. On April 6, 2026, the federal appeals court covering New Jersey ruled that the contracts are likely derivatives, implying they are legal federally, while on August 28, 2026, the federal appeals court covering Nevada ruled that sports contracts are likely sports gambling, so the states can regulate them. In September 2026, New Jersey asked the Supreme Court to settle the question.
 
 Compare this to traditional sports betting, either in person at a casino or through a sportsbook app. As of 2027, 39 states and Washington, DC allow some form of it. Of those, 28 states and DC allow both in-person and online betting, 8 states allow in-person betting only, and 3 allow online betting only. The other 11 states do not allow it at all.
 
@@ -553,47 +553,7 @@ Event contracts are not perfect substitutes for futures contracts.
 
 ## Key Terms
 
-<div class="key-terms" markdown="1">
-
-**Adverse Selection**: When one side of a transaction has more or better information than the other and selects into the market, hurting the less informed side
-
-**Asymmetric Information**: When one side of a deal or transaction knows more than the other side, typically leading to adverse selection or moral hazard
-
-**Derivatives**: Contracts whose value comes from something else, such as an asset, a price, or an event. Examples include futures, options, and swaps
-
-**Event Contract**: A contract, traded on a designated contract market, that pays $1 if the stated event happens and $0 if it doesn't
-
-**Favorite-Longshot Bias**: The tendency for unlikely outcomes (longshots or underdogs) to be overpriced and likely outcomes (favorites) to be underpriced, common in event contracts and sports gambling
-
-**Free Rider**: Someone who benefits from a good, service, or group effort without paying or contributing their fair share, which often leads to public goods being underprovided
-
-**Futures Contracts**: An agreement to buy or sell a set quantity of something at a set price on a future date, most common in agriculture for goods like wheat and other grains
-
-**Hedging**: Taking a position that reduces a risk you already face
-
-**Implied Probability**: Probability of an outcome that is embedded in the price of the contract
-
-**Insider Trading**: Trading on important information that is not public, typically obtained through a job or position of trust
-
-**Market Makers**: Traders who always post prices to buy (bid price) and sell (ask price)
-
-**Mention Markets**: Contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase
-
-**Moral Hazard**: When one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to
-
-**Oracle**: A system that reports a real-world outcome, which determines the winning (paying) and losing sides of an event contract
-
-**Public Good**: A good that is non-rivalrous and non-excludable
-
-**Resolution Risk**: Risk that a contract resolves differently from what actually happened, causing it to pay out incorrectly
-
-**Resolution Rules**: The written terms, set before trading begins, that determine how a contract resolves
-
-**Source Agencies**: Official sources used to determine the initial outcome of a contract
-
-**Thin Markets**: Markets with few trades or participants
-
-</div>
+{% include money-and-banking/key-terms/prediction-markets.md %}
 
 ## Practice Problems
 

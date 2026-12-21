@@ -78,7 +78,9 @@ money-and-banking:
       #   url: /money-and-banking/cryptocurrency/
       #   chapter: true
 
-  - title: "Practice Problems"
+  - title: "Practice"
     children:
+      - title: "All Key Terms"
+        url: /money-and-banking/key-terms/
       - title: "All Practice Problems"
         url: /money-and-banking/practice-problems/

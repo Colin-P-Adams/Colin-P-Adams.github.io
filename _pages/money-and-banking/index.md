@@ -31,8 +31,9 @@ permalink: /money-and-banking/
 - [{% include money-and-banking/chapter page="cryptocurrency" title=true plain=true %}](/money-and-banking/cryptocurrency/)
 {% endcomment %}
 
-## Practice Problems
+## Practice
 
+- [All Key Terms](/money-and-banking/key-terms/)
 - [All Practice Problems](/money-and-banking/practice-problems/)
 
 </div>
