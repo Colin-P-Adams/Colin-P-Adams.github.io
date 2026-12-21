@@ -19,10 +19,14 @@ There is a single **Aggregate Supply (AS)** curve instead of separate short-run 
 
 The AS curve has two parts.
 
-1. **The horizontal part** is where RGDP < NRGDP, hence we are underproducting, corresponding to the unemployment rate being above 4.5%. The economy has idle resources, like unemployed workers and empty factories. When we are operating on the horizontal portion of the AS curve, firms can hire those workers and produce more without raising prices.
-2. **The vertical part** is when we are under **Full Employment**, where the unemployment rate is at or below 4.5% and RGDP = NRGP, so output can't increase any further.
+1. **The horizontal part** is where $$RGDP < NRGDP$$. The economy is underproducing, so the unemployment rate is above 4.5%. There are idle resources, like unemployed workers and empty factories, so firms can hire those workers and produce more without raising prices.
+2. **The vertical part** is **Full Employment**, where $$RGDP = NRGDP$$ and the unemployment rate is at or below 4.5%. Output can't increase any further.
 
-One of the biggest distinctions of Keynesian Economics from Classical is that Keynes never believes the economy can be doing too well. Because of this, there is no inflationary gap to consider, because output can never be higher than the NRGDP ($$Y^N$$).
+Why can't RGDP go above NRGDP? At full employment, nearly everyone who wants a job has one, and the factories are already running. The only way for one firm to produce more is to hire workers away from another firm, which then produces less. Total output doesn't change.
+
+So what happens if people want to buy more anyway? Suppose builders can build at most 1,000 houses a year, but people want to buy 1,200. This is a shortage, just like the one in {% include money-and-banking/chapter page="money-and-markets" %}. Normally, a higher price would lead builders to build more. Here they can't, so the price rises until only 1,000 people still want to buy. Firms also have to offer higher wages to win workers from each other, which raises their costs and pushes prices up even more. The economy produces the same amount as before, but everything costs more. This is why AS is vertical at NRGDP.
+
+One of the biggest differences between Keynesian and classical economics is that Keynes never believes the economy is doing too well. Output can never be higher than NRGDP ($$Y^N$$), so there is no inflationary gap to consider.
 
 ### Aggregate Demand
 
