@@ -49,6 +49,33 @@ AD shifts right until the economy reaches full employment ($$Y' = Y^N$$). Output
 
 Compare this to the classical fix, where SRAS shifts right on its own because wages fall. Keynesian economics shifts demand instead of supply, and the government causes the shift.
 
+### Keynesian Multiplier
+
+How much does the government need to spend to close a recessionary gap? Less than the size of the gap, because each dollar gets spent more than once. Suppose the government spends $1 to build a road, and people spend 75% of every extra dollar they earn. The construction worker earns the $1 and spends $0.75 at a grocery store. The grocer earns that $0.75 and spends $0.56 of it, and so on. Adding up every round, the government's $1 creates $4 of total spending.
+
+The share of each extra dollar that people spend is the **Marginal Propensity to Consume (MPC)**, which is 0.75 here. It determines the **Keynesian Multiplier**, the total spending created by each dollar of government spending.
+
+$$
+\begin{aligned}
+\text{Keynesian Multiplier} &= \frac{1}{1 - MPC} \\[6pt]
+&= \frac{1}{1 - 0.75} = 4
+\end{aligned}
+$$
+
+The more people spend out of each dollar, the larger the multiplier.
+
+Now suppose RGDP is $29.4 trillion and NRGDP is $30 trillion, so the recessionary gap is $600 billion. Since each dollar the government spends increases RGDP by $4, we divide the gap by the multiplier.
+
+$$
+\begin{aligned}
+\text{Spending Needed} &= \frac{\text{Recessionary Gap}}{\text{Keynesian Multiplier}} \\[6pt]
+&= \frac{\$600 \text{ billion}}{4} \\[6pt]
+&= \$150 \text{ billion}
+\end{aligned}
+$$
+
+This assumes the government doesn't cut taxes at all. Tax cuts also increase spending, so if the government cuts taxes too, it needs to spend less than $150 billion. Think of this number as the most the government needs to spend to close the gap.
+
 ## Full Employment
 
 At full employment, the economy is producing as much as it can ($$Y^* = Y^N$$).
@@ -86,7 +113,7 @@ If banks know the government will bail them out when they fail, they will take m
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime."></figure>
 
-The interest rate rises, and private borrowing falls. Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create.
+The interest rate rises, and private borrowing falls. Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create, which makes the multiplier smaller than our formula says.
 
 ### Time Lags
 

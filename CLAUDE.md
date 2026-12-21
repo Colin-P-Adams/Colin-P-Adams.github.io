@@ -192,6 +192,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 - Three Keynesian problem graphs (a6c, a7d, a8d) were corrected on the website Dec 21, 2026 so CPI' sits where AD' crosses AS.
   Colin was given the LaTeX; until it is in Overleaf, rerunning `convert_problems.py` brings the error back.
+- Keynesian problems 3(c), 3(d) and 4(d) (Keynesian multiplier) were added on the website Dec 21, 2026. Colin was given the LaTeX;
+  until it is in Overleaf, rerunning `convert_problems.py` drops them.
 - Write the remaining chapters (one at a time, from the lecture notes, following the rules above).
 - Possibly shorten Prediction Markets further (Polymarket dispute steps, legal background, hedging math).
 - Solve the heading + bold key term duplication.

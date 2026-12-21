@@ -38,6 +38,8 @@ The vertical portion represents when the economy is at full employment. Thus out
 
 1. Depict the economy, according to Keynesian economists. Be sure to label everything.
 2. How does this economy get fixed, according to Keynesian economists? Include a depiction of this fix in your graph from part (a).
+3. Suppose RGDP is $27.2 trillion, NRGDP is $28 trillion, and the MPC is 0.80. How much does the government need to spend to close the recessionary gap if it doesn't cut taxes?
+4. How would your answer to part (c) change if the government also cut taxes? Explain.
 {: .parts}
 
 <details class="answer-toggle" markdown="1">
@@ -50,6 +52,26 @@ The vertical portion represents when the economy is at full employment. Thus out
 2. The government engages in expansionary fiscal policy where they decrease taxes and increase government spending to increase aggregate demand.
 
    <figure><img src="/images/money-and-banking/keynesian-economics/a3b-fig3.svg" alt="Fixing a recessionary gap"></figure>
+3. First, find the recessionary gap and the Keynesian multiplier. Then divide.
+
+   $$
+   \begin{aligned}
+   \text{Gap} &= \$28 \text{ trillion} - \$27.2 \text{ trillion} \\
+   &= \$800 \text{ billion}
+   \end{aligned}
+   $$
+
+   $$
+   \text{Keynesian Multiplier} = \frac{1}{1 - 0.80} = 5
+   $$
+
+   $$
+   \begin{aligned}
+   \text{Spending Needed} &= \frac{\$800 \text{ billion}}{5} \\[6pt]
+   &= \$160 \text{ billion}
+   \end{aligned}
+   $$
+4. The government would need to spend less than $160 billion. Tax cuts leave people with more money to spend, which closes part of the gap. The $160 billion is the most the government needs to spend.
 {: .parts}
 
 </div>
@@ -63,6 +85,7 @@ The vertical portion represents when the economy is at full employment. Thus out
 1. Depict this economy. Be sure to label everything.
 2. How does this economy get fixed, according to Keynesian economists? Include a depiction of this fix in your graph from part (a).
 3. What happens to output and prices as a result of the fix in part (b)? Explain why.
+4. Suppose the government closes the gap by spending $120 billion without cutting taxes, and the MPC is 0.60. How large was the recessionary gap?
 {: .parts}
 
 <details class="answer-toggle" markdown="1">
@@ -76,6 +99,18 @@ The vertical portion represents when the economy is at full employment. Thus out
 
    <figure><img src="/images/money-and-banking/keynesian-economics/a4b-fig5.svg" alt="Fixing a Keynesian recessionary gap, version 2"></figure>
 3. Output increases to full employment ($$Y' = Y^N$$) while prices stay the same ($$CPI' = CPI^*$$). The economy is on the horizontal portion of the AS curve, so there are idle resources. Firms can hire unemployed workers and use idle equipment to produce more without raising prices.
+4. Each dollar of government spending increases RGDP by the Keynesian multiplier.
+
+   $$
+   \text{Keynesian Multiplier} = \frac{1}{1 - 0.60} = 2.5
+   $$
+
+   $$
+   \begin{aligned}
+   \text{Recessionary Gap} &= \$120 \text{ billion} \times 2.5 \\
+   &= \$300 \text{ billion}
+   \end{aligned}
+   $$
 {: .parts}
 
 </div>

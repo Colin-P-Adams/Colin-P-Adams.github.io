@@ -26,7 +26,11 @@
 
 **Keynesian Economics**: An economic theory that governments can "fix" the economy when it doesn't fix itself
 
+**Keynesian Multiplier**: The total spending created by each dollar of government spending
+
 **Legislative Lag**: The time it takes for Congress to write, negotiate, and pass a bill
+
+**Marginal Propensity to Consume (MPC)**: The share of each extra dollar earned that people spend
 
 **Moral Hazard**: When a person changes their behavior in a way that hurts others due to their own incentives
 
