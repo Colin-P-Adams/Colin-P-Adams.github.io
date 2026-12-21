@@ -36,83 +36,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**2.** A Yes contract on “Will CPI inflation exceed 3% this year?” currently trades at &#36;0.40. You think there is only a 25% chance inflation exceeds 3%. Assume there are no fees on these contracts.
-
-1. Should you buy Yes or No contracts? Explain.
-2. What is your expected profit if you buy 200 of these contracts?
-{: .parts}
-
-<details class="answer-toggle" markdown="1">
-<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
-<div class="answer" markdown="1">
-
-1. Buy No contracts (at $$\$1 - \$0.40 = \$0.60$$ each), since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
-2. $$E[\text{Profit of buying No}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract
-
-   $$
-   \$0.15\times200 = \$30
-   $$
-{: .parts}
-
-</div>
-</details>
-</div>
-
-<div class="problem" markdown="1">
-
-**3.** A Yes contract on “Will the S&amp;P 500 finish the year higher than it started?” trades at &#36;0.55. After reading about the economy, you put the odds that the S&amp;P 500 finishes the year higher at about 70%. You have &#36;330 to spend on contracts. Assume there are no fees on these contracts.
-
-1. Does the market think the S&amp;P 500 is more or less likely to finish the year higher than you do? Should you buy Yes or No contracts?
-2. How many contracts can you buy with your &#36;330?
-3. What is your expected profit on all of the contracts you buy?
-{: .parts}
-
-<details class="answer-toggle" markdown="1">
-<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
-<div class="answer" markdown="1">
-
-1. The market implies a 55% chance, so it thinks the S&amp;P 500 is less likely to finish higher than you do. Since $$b = 0.70 > p = 0.55$$, buy Yes contracts.
-2. $$\$330 / \$0.55 = 600$$ contracts
-3. $$E[\text{Profit}] = (b - p)\times600 = (0.70-0.55)\times600 = \$90$$
-{: .parts}
-
-</div>
-</details>
-</div>
-
-<div class="problem" markdown="1">
-
-**4.** You bought 300 Yes contracts on “Will the Fed cut interest rates at its next meeting?” at &#36;0.35 each. A week later, the price has risen to &#36;0.60, and you sell all 300 Yes contracts. Kalshi charges the same fee as in the first problem, rounded up to the nearest cent.
-
-1. What is the total amount you spent buying the contracts, including fees?
-2. How much do you receive from selling the contracts, after fees?
-3. What is your total profit?
-{: .parts}
-
-<details class="answer-toggle" markdown="1">
-<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
-<div class="answer" markdown="1">
-
-1. $$\text{Fee} = 0.07\times300\times0.35\times(1-0.35) = \$4.7775 \approx \$4.78$$
-
-   $$
-   300\times\$0.35 + \$4.78 = \$105.00 + \$4.78 = \$109.78
-   $$
-2. $$\text{Fee} = 0.07\times300\times0.60\times(1-0.60) = \$5.04$$
-
-   $$
-   300\times\$0.60 - \$5.04 = \$180.00 - \$5.04 = \$174.96
-   $$
-3. $$\text{Profit} = \$174.96 - \$109.78 = \$65.18$$
-{: .parts}
-
-</div>
-</details>
-</div>
-
-<div class="problem" markdown="1">
-
-**5.** A Yes contract on “Will a hurricane make landfall in Florida in August?” trades at &#36;0.45. You don't own any contracts, and you think there is only a 30% chance a hurricane makes landfall. Assume there are no fees on these contracts.
+**2.** A Yes contract on “Will a hurricane make landfall in Florida in August?” trades at &#36;0.45. You don't own any contracts, and you think there is only a 30% chance a hurricane makes landfall. Assume there are no fees on these contracts.
 
 1. Would you rather buy Yes contracts or sell Yes contracts? Explain.
 2. What is your expected profit if you sell 400 Yes contracts?
@@ -142,20 +66,22 @@ $$
 
 <div class="problem" markdown="1">
 
-**6.** A Yes contract on “Will the unemployment rate be above 5% in March?” trades at &#36;0.30, so a No contract trades at &#36;0.70. Assume there are no fees on these contracts.
+**3.** A Yes contract on “Will CPI inflation exceed 3% this year?” currently trades at &#36;0.40. You think there is only a 25% chance inflation exceeds 3%. Assume there are no fees on these contracts.
 
-1. You sell 100 Yes contracts. How much do you receive today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
-2. Instead, you buy 100 No contracts. How much do you pay today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
-3. Compare your answers. Why are these two trades the same?
+1. Should you buy Yes or No contracts? Explain.
+2. What is your expected profit if you buy 200 of these contracts?
 {: .parts}
 
 <details class="answer-toggle" markdown="1">
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-1. You receive $$100\times\$0.30 = \$30$$ today. If the unemployment rate is above 5%, you pay &#36;100, so your profit is $$\$30 - \$100 = -\$70$$. If it is not, you pay nothing, so your profit is &#36;30.
-2. You pay $$100\times\$0.70 = \$70$$ today. If the unemployment rate is above 5%, your No contracts pay &#36;0, so your profit is $$-\$70$$. If it is not, they pay &#36;100, so your profit is $$\$100 - \$70 = \$30$$.
-3. The profits are the same in both outcomes. Selling Yes and buying No both pay off when the event doesn't happen, so selling Yes at $$p$$ is the same trade as buying No at $$1 - p$$.
+1. Buy No contracts (at $$\$1 - \$0.40 = \$0.60$$ each), since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.
+2. $$E[\text{Profit of buying No}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract
+
+   $$
+   \$0.15\times200 = \$30
+   $$
 {: .parts}
 
 </div>
@@ -164,7 +90,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**7.** You own 250 No contracts on “Will Congress pass the budget bill by Friday?” that you bought at &#36;0.40 each. After a key vote, the Yes contract now trades at &#36;0.85, so the No contract trades at &#36;0.15. You now think there is a 90% chance the bill passes. Assume there are no fees on these contracts.
+**4.** You own 250 No contracts on “Will Congress pass the budget bill by Friday?” that you bought at &#36;0.40 each. After a key vote, the Yes contract now trades at &#36;0.85, so the No contract trades at &#36;0.15. You now think there is a 90% chance the bill passes. Assume there are no fees on these contracts.
 
 1. If you sell all 250 No contracts now, how much do you receive? What is your profit?
 2. If you keep the No contracts until the contract resolves, what is your expected profit?
@@ -186,6 +112,80 @@ $$
    E[\text{Profit}] = 250\times(0.10\times\$1) - \$100 = \$25 - \$100 = -\$75
    $$
 3. Sell. You lose money either way, but selling loses &#36;62.50 while keeping them loses &#36;75 on average. To you, a No contract is worth only &#36;0.10, but the market will pay &#36;0.15 for it.
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**5.** A Yes contract on “Will the S&amp;P 500 finish the year higher than it started?” trades at &#36;0.55. After reading about the economy, you put the odds that the S&amp;P 500 finishes the year higher at about 70%. You have &#36;330 to spend on contracts. Assume there are no fees on these contracts.
+
+1. Does the market think the S&amp;P 500 is more or less likely to finish the year higher than you do? Should you buy Yes or No contracts?
+2. How many contracts can you buy with your &#36;330?
+3. What is your expected profit on all of the contracts you buy?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. The market implies a 55% chance, so it thinks the S&amp;P 500 is less likely to finish higher than you do. Since $$b = 0.70 > p = 0.55$$, buy Yes contracts.
+2. $$\$330 / \$0.55 = 600$$ contracts
+3. $$E[\text{Profit}] = (b - p)\times600 = (0.70-0.55)\times600 = \$90$$
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**6.** You bought 300 Yes contracts on “Will the Fed cut interest rates at its next meeting?” at &#36;0.35 each. A week later, the price has risen to &#36;0.60, and you sell all 300 Yes contracts. Kalshi charges the same fee as in the first problem, rounded up to the nearest cent.
+
+1. What is the total amount you spent buying the contracts, including fees?
+2. How much do you receive from selling the contracts, after fees?
+3. What is your total profit?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. $$\text{Fee} = 0.07\times300\times0.35\times(1-0.35) = \$4.7775 \approx \$4.78$$
+
+   $$
+   300\times\$0.35 + \$4.78 = \$105.00 + \$4.78 = \$109.78
+   $$
+2. $$\text{Fee} = 0.07\times300\times0.60\times(1-0.60) = \$5.04$$
+
+   $$
+   300\times\$0.60 - \$5.04 = \$180.00 - \$5.04 = \$174.96
+   $$
+3. $$\text{Profit} = \$174.96 - \$109.78 = \$65.18$$
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**7.** A Yes contract on “Will the unemployment rate be above 5% in March?” trades at &#36;0.30, so a No contract trades at &#36;0.70. Assume there are no fees on these contracts.
+
+1. You sell 100 Yes contracts. How much do you receive today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
+2. Instead, you buy 100 No contracts. How much do you pay today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
+3. Compare your answers. Why are these two trades the same?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. You receive $$100\times\$0.30 = \$30$$ today. If the unemployment rate is above 5%, you pay &#36;100, so your profit is $$\$30 - \$100 = -\$70$$. If it is not, you pay nothing, so your profit is &#36;30.
+2. You pay $$100\times\$0.70 = \$70$$ today. If the unemployment rate is above 5%, your No contracts pay &#36;0, so your profit is $$-\$70$$. If it is not, they pay &#36;100, so your profit is $$\$100 - \$70 = \$30$$.
+3. The profits are the same in both outcomes. Selling Yes and buying No both pay off when the event doesn't happen, so selling Yes at $$p$$ is the same trade as buying No at $$1 - p$$.
 {: .parts}
 
 </div>
