@@ -18,10 +18,11 @@ There is a single **Aggregate Supply (AS)** curve instead of separate short-run 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-aggregate-supply.svg" alt="Keynesian aggregate supply curve. AS is horizontal until output reaches Y N, then turns vertical."></figure>
 
 The AS curve has two parts.
-1. **The horizontal part** is where the unemployment rate is above 4.5%. The economy has idle resources, like unemployed workers and empty factories. Firms can hire those workers and produce more without raising prices.
-2. **The vertical part** is **Full Employment**, where the unemployment rate is at or below 4.5%. Everyone who can easily be put to work already is, so output can't increase any further. If people try to buy more, prices rise instead.
 
-There is no such thing as an inflationary gap here, because output can never go past $$Y^N$$. To Keynes, the economy can never be doing too well.
+1. **The horizontal part** is where RGDP < NRGDP, hence we are underproducting, corresponding to the unemployment rate being above 4.5%. The economy has idle resources, like unemployed workers and empty factories. When we are operating on the horizontal portion of the AS curve, firms can hire those workers and produce more without raising prices.
+2. **The vertical part** is when we are under **Full Employment**, where the unemployment rate is at or below 4.5% and RGDP = NRGP, so output can't increase any further.
+
+One of the biggest distinctions of Keynesian Economics from Classical is that Keynes never believes the economy can be doing too well. Because of this, there is no inflationary gap to consider, because output can never be higher than the NRGDP ($$Y^N$$).
 
 ### Aggregate Demand
 
