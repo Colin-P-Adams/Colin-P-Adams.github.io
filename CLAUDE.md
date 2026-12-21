@@ -80,6 +80,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
   his lecture notes to a finished chapter, without asking him.
 - **Section names:** the Classical and Keynesian chapters both open with a section called Model Setup, with a subsection for
   each curve. Keynesian sections: Model Setup, Recessionary Gaps, Full Employment, Criticisms, Classical vs Keynesian Economics.
+- **Shared examples and terms:** the coin flip bets appear in both Monetary Policy (risk aversion) and Time Value of Money (risk);
+  keep both, with different numbers. Systematic and idiosyncratic risk are defined only in Time Value of Money; Active vs
+  Passive Investing uses them without redefining them (not bold, no key terms).
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
 
 ## Practice problems
