@@ -85,7 +85,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Running it again reproduces the current includes exactly; `postprocess()` in that script re-applies website-only
   edits (b instead of q, upright fee formula, buying only, "As of 2027" answers). Add any new website-only edit there too.
   Classical Economics is **not** regenerated (edited by hand).
-- The PDF version is `teaching/MoneyBanking2026.pdf` (from Colin's OneDrive
+- The PDF version is `teaching/MoneyBanking.pdf` (from Colin's OneDrive
   `Teaching/2026/Money and Banking (Fall 2026)/Practice Materials/M+B Student Materials.pdf`). It is linked on the
   Teaching page ("Materials") and at the top of All Practice Problems. The PDF and LaTeX still use q and the older
   Fed chair and budget answers.
