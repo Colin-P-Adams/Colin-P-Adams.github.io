@@ -34,9 +34,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
 - **Trades:** Prediction Markets lists all four trades (buy Yes, sell Yes, buy No, sell No) in Pricing Contracts.
   Colin dropped the "from here on we only talk about buying" rule (Dec 11, 2026); the chapter no longer says it.
-  The original practice problems use buy-only wording on the website (`BUY_ONLY` in the converter). Five problems
+  The original practice problems use buy-only wording (now in the LaTeX master itself, Dec 21, 2026). Five problems
   added Dec 21, 2026 deliberately use selling Yes (2, 6, 7) and selling No (4, 8), mixed in with the buying
-  problems; keep their selling wording. These exist only in Claude's copy of the master (/home/claude/work), not Overleaf.
+  problems; keep their selling wording. Colin was given the full updated Prediction Markets section to paste into Overleaf (Dec 21, 2026).
 - **Chapter numbers are automatic** (like LaTeX). They come from the order of entries marked `chapter: true` under
   `money-and-banking` in `_data/navigation.yml`. To add, remove or reorder chapters, edit only that list (and the
   Table of Contents order in `index.md` / practice problems page order if needed). Page `title:` is the plain name

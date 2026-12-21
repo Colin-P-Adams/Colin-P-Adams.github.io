@@ -14,40 +14,8 @@ SRC = sys.argv[1] if len(sys.argv) > 1 else "Money_and_Banking_Practice_Problems
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-BUY_ONLY = [
-    ("3. A month later, the price has risen to &#36;0.65 and you sell all 150 Yes contracts. How much do you receive after fees? What is your total profit?",
-     "3. A month later, the Yes price has risen to &#36;0.65. To lock in your gain, you buy 150 No contracts at &#36;0.35 each. How much do you spend on this trade, including fees? What is your total profit?"),
-    (r"""3. $$\text{Fee} = 0.07\times150\times0.65\times(1-0.65) = \$2.38875 \approx \$2.39$$
-
-   $$
-   150\times\$0.65 - \$2.39 = \$97.50 - \$2.39 = \$95.11
-   $$
-
-   $$
-   \text{Profit} = \$95.11 - \$65.56 = \$29.55
-   $$""",
-     r"""3. $$\text{Fee} = 0.07\times150\times0.35\times(1-0.35) = \$2.38875 \approx \$2.39$$
-
-   $$
-   150\times\$0.35 + \$2.39 = \$52.50 + \$2.39 = \$54.89
-   $$
-
-   You now hold 150 Yes and 150 No contracts, so you receive $$150\times\$1 = \$150$$ no matter what happens.
-
-   $$
-   \text{Profit} = \$150 - \$65.56 - \$54.89 = \$29.55
-   $$"""),
-    ("1. Should you buy or sell Yes contracts? Explain.\n2. What is your expected profit if you sell 200 of these contracts?",
-     "1. Should you buy Yes or No contracts? Explain.\n2. What is your expected profit if you buy 200 of these contracts?"),
-    (r"1. Sell Yes contracts, since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does.",
-     r"1. Buy No contracts (at $$\$1 - \$0.40 = \$0.60$$ each), since $$b = 0.25 < p = 0.40$$. You think inflation is less likely to exceed 3% than the market does."),
-    (r"2. $$E[\textit{Profit of selling Yes}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract",
-     r"2. $$E[\text{Profit of buying No}] = p - b = 0.40 - 0.25 = \$0.15$$ per contract"),
-    ("Should you buy or sell Yes contracts?", "Should you buy Yes or No contracts?"),
-    ("2. Traders would sell Yes contracts instead of buying them.", "2. Traders would buy No contracts instead of Yes contracts."),
-    ("finish the year higher than it started?” is selling for &#36;0.55.", "finish the year higher than it started?” trades at &#36;0.55."),
-    ("Senate race?” which sells for &#36;0.60.", "Senate race?” which trades at &#36;0.60."),
-]
+# Buy-only edits now live in the LaTeX master itself (Dec 21, 2026).
+BUY_ONLY = []
 
 
 def postprocess(slug, md):
@@ -65,6 +33,7 @@ def postprocess(slug, md):
                 print("WARNING: buy-only edit not applied:", old[:60])
         # New selling problems (added Dec 2026) keep selling wording.
         md = md.replace(r"\textit{Profit of selling Yes}", r"\text{Profit of selling Yes}")
+        md = md.replace(r"\textit{Profit of buying No}", r"\text{Profit of buying No}")
     if slug == "federal-reserve-and-money-supply":
         md = md.replace("4. Kevin Warsh,", "4. As of 2027, Kevin Warsh,")
     if slug == "keynesian-economics":
