@@ -73,9 +73,9 @@ In a **Shortage**, the price is too low. Suppose the store charges $20 instead. 
 
 <figure><img src="/images/money-and-banking/money-and-markets/goods-shortage.svg" alt="Goods market in a shortage. The market price P star is $20, below where supply and demand cross. At that price, the quantity supplied Q S is 40 and the quantity demanded Q D is 100."></figure>
 
-The market is naturally driven to **Equilibrium**, where the quantity supplied equals the quantity demanded ($$Q^S = Q^D$$). At $50, the store makes 70 hoodies and customers buy all 70. No other price sells more. If the price rose, consumers would buy fewer. If the price fell, producers would make fewer.
+The market is naturally driven to **Equilibrium**, where the quantity supplied equals the quantity demanded ($$Q^* = Q^S = Q^D$$). At $50, the store makes 70 hoodies and customers buy all 70. No other price sells more. If the price rose, consumers would buy fewer. If the price fell, producers would make fewer.
 
-<figure><img src="/images/money-and-banking/money-and-markets/goods-equilibrium.svg" alt="Goods market in equilibrium. Supply and demand cross at the price P star of $50 and the quantity Q star of 70, where Q S equals Q D."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/goods-equilibrium.svg" alt="Goods market in equilibrium. Supply and demand cross at the price P star of $50 and the quantity Q star of 70."></figure>
 
 ### Labor Market
 
