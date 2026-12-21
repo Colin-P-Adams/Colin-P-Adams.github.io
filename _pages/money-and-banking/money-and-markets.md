@@ -107,7 +107,7 @@ This market differs from the other two in three ways.
 2. **Most people are on both sides of it.** You might save through a bank account and bonds while borrowing through a credit card and a mortgage.
 3. **You are always in it.** You buy a hamburger once and leave the goods market. Your bank account is open 24/7, and your mortgage lasts until you pay it off.
 
-When this market works well, money moves from people who don't need it right now to people who do for the price of the going interest rate. We will spend much of this class investigating how well this market operates and what the government or other entities should do in response.
+When this market works well, money moves from people who don't need it right now to people who do, and the price they pay is the going interest rate. We will spend much of this book investigating how well this market operates and what the government or other entities should do in response.
 
 ## Footnotes
 

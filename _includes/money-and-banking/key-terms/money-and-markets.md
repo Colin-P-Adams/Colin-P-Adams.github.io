@@ -1,10 +1,10 @@
 <div class="key-terms" markdown="1">
 
-**Binds**: When the minimum wage directly affects the market, i.e. it is above the equilibrium wage
+**Binds**: When a price ceiling or price floor, such as the minimum wage, directly affects the market
 
 **Commodity Money**: A money system where money has intrinsic value
 
-**Double Coincidence of Wants**: In order for a trade to occur, both parties must want what the other has
+**Double Coincidence of Wants**: A necessary condition for a trade to occur, being that both parties must want what the other has
 
 **Equilibrium**: When the quantity supplied equals the quantity demanded
 

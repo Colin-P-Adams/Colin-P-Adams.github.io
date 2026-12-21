@@ -113,7 +113,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   subsections). Hovering a section shows its subsections in a pop-out panel to the right of the box (left of it on
   screens under about 1,700px). On screens 1,400px and wider the middle column shifts right 1.5em.
 - **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III New Topics (12 Prediction
-  Markets). Written so far: 1 Money and Markets (Colin wants exactly two
+  Markets). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
   numbered sections, Origins of Money (only subsection: Functions of Money) and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
