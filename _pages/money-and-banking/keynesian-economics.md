@@ -166,8 +166,6 @@ In 2026, the government spent more on interest for its existing debt than on the
 | 2025 | $1.8 trillion |
 | 2026 | $2.0 trillion |
 
-The US rarely runs a surplus because of politics. A surplus requires higher taxes or fewer government benefits, and it is hard to win an election by promising either one.
-
 Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
 
 1. People earn and spend less, so the government collects less in taxes.
@@ -176,7 +174,7 @@ Why not require a balanced budget every year? Because it makes recessionary gaps
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-balanced-budget.svg" alt="A balanced budget during a recessionary gap. AD shifts left to AD prime along the horizontal part of AS, so output falls from Y star to Y prime, even further below Y N."></figure>
 
-The same thing happens in reverse at full employment. If AD increases, tax revenue increases, so the government spends more, which increases AD again. Output can't increase, so a balanced budget only creates inflation. A balanced budget is the opposite of counter-cyclical fiscal policy: it pushes the economy further in whatever direction it is already going.
+The same thing happens in reverse at full employment. If AD increases, tax revenue increases, so the government spends more, which increases AD again creating an overcooked economy. Output can't increase, so a balanced budget only creates inflation. A balanced budget is the opposite of counter-cyclical fiscal policy: it pushes the economy further in whatever direction it is already going.
 
 ## Classical vs Keynesian Economics
 
