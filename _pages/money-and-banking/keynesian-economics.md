@@ -51,9 +51,13 @@ Compare this to the classical fix, where SRAS shifts right on its own because wa
 
 ### Keynesian Multiplier
 
-How much does the government need to spend to close a recessionary gap? Less than the size of the gap, because each dollar gets spent more than once. Suppose the government spends $1 to build a road, and people spend 75% of every extra dollar they earn. The construction worker earns the $1 and spends $0.75 at a grocery store. The grocer earns that $0.75 and spends $0.56 of it, and so on. Adding up every round, the government's $1 creates $4 of total spending.
+How much does the government need to spend to close a recessionary gap? Less than the size of the gap, because each dollar gets spent more than once.
 
-The share of each extra dollar that people spend is the **Marginal Propensity to Consume (MPC)**, which is 0.75 here. It determines the **Keynesian Multiplier**, the total spending created by each dollar of government spending.
+When people earn an extra dollar, they spend part of it and save the rest. The share they spend is the **Marginal Propensity to Consume (MPC)**. "Marginal" means we only look at the extra dollar, not at everything a person earns. If you get a $1,000 bonus, spend $750 of it, and save $250, your MPC is $750 / $1,000 = 0.75.
+
+Suppose everyone's MPC is 0.75 and the government spends $1 to build a road. The construction worker earns the $1 and spends $0.75 at a grocery store. The grocer earns that $0.75 and spends $0.56 of it, and so on. Adding up every round, the government's $1 creates $4 of total spending.
+
+This is the **Keynesian Multiplier**, the total spending created by each dollar of government spending. It depends on the MPC.
 
 $$
 \begin{aligned}
@@ -62,7 +66,7 @@ $$
 \end{aligned}
 $$
 
-The more people spend out of each dollar, the larger the multiplier.
+The higher the MPC, the more of each dollar gets passed on, so the larger the multiplier.
 
 Now suppose RGDP is $29.4 trillion and NRGDP is $30 trillion, so the recessionary gap is $600 billion. Since each dollar the government spends increases RGDP by $4, we divide the gap by the multiplier.
 
