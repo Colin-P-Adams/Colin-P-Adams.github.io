@@ -91,8 +91,8 @@
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-2-0" x="210.57" y="145.77"/>
 </g>
-<path fill="none" stroke-width="1.19" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 99.15 30.31 L 74.61 30.31 " transform="matrix(0.99, 0, 0, -0.99, 75.10, 161.19)"/>
-<path fill="none" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -1.91 2.55 C -1.75 1.59 -0.00 0.16 0.47 -0.00 C -0.00 -0.16 -1.75 -1.59 -1.91 -2.55 " transform="matrix(-0.99, 0, 0, 0.99, 149.58, 130.93)"/>
+<path fill="none" stroke-width="1.19" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 97.17 36.82 L 75.46 36.82 " transform="matrix(0.99, 0, 0, -0.99, 75.10, 161.19)"/>
+<path fill="none" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -1.91 2.55 C -1.75 1.59 -0.00 0.16 0.47 0.00 C -0.00 -0.15 -1.75 -1.59 -1.91 -2.55 " transform="matrix(-0.99, 0, 0, 0.99, 150.43, 124.42)"/>
 <path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" stroke-width="0.39" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 62.38 56.66 C 62.38 56.69 62.36 56.72 62.32 56.72 C 62.29 56.72 62.26 56.69 62.26 56.66 C 62.26 56.63 62.29 56.60 62.32 56.60 C 62.36 56.60 62.38 56.63 62.38 56.66 Z M 62.38 56.66 " transform="matrix(0.99, 0, 0, -0.99, 75.10, 161.19)"/>
 <path fill="none" stroke-width="0.79" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98 2.98" stroke-miterlimit="10" d="M 14.16 56.66 L -0.00 56.66 " transform="matrix(0.99, 0, 0, -0.99, 75.10, 161.19)"/>
 <path fill="none" stroke-width="0.79" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98 2.98" stroke-miterlimit="10" d="M 62.32 56.66 L 62.32 -0.00 " transform="matrix(0.99, 0, 0, -0.99, 75.10, 161.19)"/>

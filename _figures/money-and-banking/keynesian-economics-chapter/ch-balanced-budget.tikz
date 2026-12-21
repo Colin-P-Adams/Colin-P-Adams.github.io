@@ -9,7 +9,7 @@
 \node[font=\bfseries, anchor=west] at (405,110) {AD};
 \draw[thick] (50,230) -- (400,55);
 \node[font=\bfseries, anchor=west] at (405,55) {AD$'$};
-\draw[very thick, ->] (350,107) -- (260,107);
+\draw[very thick, ->] (343,130) -- (263,130);
 \filldraw[black] (220,200) circle (6pt);
 \draw[dashed, thick] (50,200) -- (0,200);
 \draw[dashed, thick] (220,200) -- (220,0);

@@ -152,6 +152,8 @@ In practice, the US almost always runs a deficit, in good times and bad. As of 2
 | Medicare and Medicaid | $1.8 trillion |
 | Net interest on debt | $1.1 trillion |
 | Military | $0.9 trillion |
+| Other spending | $1.9 trillion |
+{: .narrow}
 
 In 2026, the government spent more on interest for its existing debt than on the military.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
 
@@ -165,6 +167,7 @@ In 2026, the government spent more on interest for its existing debt than on the
 | 2024 | $1.8 trillion |
 | 2025 | $1.8 trillion |
 | 2026 | $2.0 trillion |
+{: .narrow}
 
 Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
 
@@ -174,7 +177,7 @@ Why not require a balanced budget every year? Because it makes recessionary gaps
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-balanced-budget.svg" alt="A balanced budget during a recessionary gap. AD shifts left to AD prime along the horizontal part of AS, so output falls from Y star to Y prime, even further below Y N."></figure>
 
-The same thing happens in reverse at full employment. If AD increases, tax revenue increases, so the government spends more, which increases AD again creating an overcooked economy. Output can't increase, so a balanced budget only creates inflation. A balanced budget is the opposite of counter-cyclical fiscal policy: it pushes the economy further in whatever direction it is already going.
+The same thing happens in reverse at full employment. If AD increases, tax revenue increases, so the government spends more, which increases AD again and creates an overcooked economy. Output can't increase, so a balanced budget only creates inflation. A balanced budget is the opposite of counter-cyclical fiscal policy: it pushes the economy further in whatever direction it is already going.
 
 ## Classical vs Keynesian Economics
 

@@ -130,6 +130,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="keyed"` for a graph with a key beside it, sized so its text matches the 440px market graphs;
   `class="map"` for wider
   figures).
+- **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is narrow and centered.
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
   text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look
   identical. Both use 0.85rem.
@@ -185,7 +186,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 ## Yearly updates
 
 - **Keynesian Economics, Debt section:** Colin keeps the two budget tables and updates them each year. Final numbers come out in
-  early November in CBO's "Monthly Budget Review: Summary for Fiscal Year". Update both tables, footnote 2 and its link, and
+  early November in CBO's "Monthly Budget Review: Summary for Fiscal Year". "Other" is total spending minus the
+  listed categories. Update both tables, footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
 
 ## Still to do
