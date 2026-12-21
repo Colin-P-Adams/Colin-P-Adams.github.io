@@ -84,7 +84,7 @@ At full employment, the economy is producing as much as it can ($$Y^* = Y^N$$).
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-full-employment.svg" alt="Full employment. AD crosses the vertical part of AS, so output Y star equals Y N and the price level is CPI star, above the horizontal part of AS."></figure>
 
-Keynes doesn't think full employment needs to be fixed because the economy is "too hot" or that people will make poor decisions, but he doesn't think the government should do nothing either. This is the time for **Contractionary Fiscal Policy**, which decreases aggregate demand by raising taxes and cutting government spending.
+Unlike classical economists, Keynes doesn't worry that the economy is "too hot" or that people will make poor decisions, so he doesn't think full employment needs to be fixed. He doesn't think the government should do nothing either. This is the time for **Contractionary Fiscal Policy**, which decreases aggregate demand by raising taxes and cutting government spending.
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-contractionary-policy.svg" alt="Contractionary fiscal policy at full employment. AD shifts left to AD prime along the vertical part of AS. CPI falls from CPI star to CPI prime while output stays at Y N."></figure>
 
@@ -94,7 +94,7 @@ Together, these two policies make up **Counter-Cyclical Fiscal Policy**, where t
 
 ## Criticisms
 
-Expansionary fiscal policy promoted by Keynes has five main problems.
+The expansionary fiscal policy Keynes promoted has five main problems.
 
 ### Overcooked Economy
 
@@ -108,14 +108,16 @@ If banks know the government will bail them out when they fail, they will take m
 
 ### Crowding Out
 
-**Crowding Out** is when government spending or borrowing hurts private businesses and it can happen in two ways.
+**Crowding Out** is when government spending or borrowing hurts private businesses. It can happen in two ways.
 
 1. **Direct Crowding Out** is when the government does something a private business would have done. If the government builds a library, no one will open a private one. The government's spending replaces private spending instead of adding to it.
-2. **Indirect Crowding Out** happens through the loanable funds market. The government almost always borrows to pay for expansionary fiscal policy since it has already budgeted to spend every dollar it brings in via tax revenue. Every dollar it borrows is a dollar that businesses and households can't, so the supply of funds left for them decreases.
+2. **Indirect Crowding Out** happens through the loanable funds market. The government almost always borrows to pay for expansionary fiscal policy since it has already budgeted to spend every dollar it collects in taxes. Every dollar it borrows is a dollar that businesses and households can't, so the supply of funds left for them decreases.
 
-<figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime."></figure>
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime. Q dagger, to the left of Q prime, is where S prime meets the original interest rate I star."></figure>
 
-The going interest rate rises, and private borrowing falls. Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create, which makes the multiplier smaller than previously shown.
+The going interest rate rises, and private borrowing falls. At the original interest rate, the government's borrowing would take $$Q^* - Q^\dagger$$ away from private borrowers. But the higher interest rate leads people to save more ($$Q' - Q^\dagger$$), so private borrowing only falls by $$Q^* - Q'$$, which is less than the amount the government borrows.
+
+Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create, which makes the multiplier smaller than previously shown.
 
 ### Time Lags
 
