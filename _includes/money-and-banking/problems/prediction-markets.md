@@ -82,7 +82,145 @@ $$
 
 <div class="problem" markdown="1">
 
-**4.** A prediction market offers a Yes contract on “Will the national average gas price be above &#36;4 per gallon on July 1?” In May, the world's major oil-producing countries announce they will sharply increase how much oil they produce over the summer.
+**4.** You bought 300 Yes contracts on “Will the Fed cut interest rates at its next meeting?” at &#36;0.35 each. A week later, the price has risen to &#36;0.60, and you sell all 300 Yes contracts. Kalshi charges the same fee as in the first problem, rounded up to the nearest cent.
+
+1. What is the total amount you spent buying the contracts, including fees?
+2. How much do you receive from selling the contracts, after fees?
+3. What is your total profit?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. $$\text{Fee} = 0.07\times300\times0.35\times(1-0.35) = \$4.7775 \approx \$4.78$$
+
+   $$
+   300\times\$0.35 + \$4.78 = \$105.00 + \$4.78 = \$109.78
+   $$
+2. $$\text{Fee} = 0.07\times300\times0.60\times(1-0.60) = \$5.04$$
+
+   $$
+   300\times\$0.60 - \$5.04 = \$180.00 - \$5.04 = \$174.96
+   $$
+3. $$\text{Profit} = \$174.96 - \$109.78 = \$65.18$$
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**5.** A Yes contract on “Will a hurricane make landfall in Florida in August?” trades at &#36;0.45. You don't own any contracts, and you think there is only a 30% chance a hurricane makes landfall. Assume there are no fees on these contracts.
+
+1. Would you rather buy Yes contracts or sell Yes contracts? Explain.
+2. What is your expected profit if you sell 400 Yes contracts?
+3. What is your profit if a hurricane makes landfall? What if one does not?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. Sell Yes contracts, since $$b = 0.30 < p = 0.45$$. You think a hurricane is less likely than the market does.
+2. $$E[\text{Profit of selling Yes}] = p - b = 0.45 - 0.30 = \$0.15$$ per contract
+
+   $$
+   \$0.15\times400 = \$60
+   $$
+3. You receive $$400\times\$0.45 = \$180$$ today. If a hurricane makes landfall, you pay $$400\times\$1 = \$400$$, so your profit is $$\$180 - \$400 = -\$220$$. If one does not, you pay nothing, so your profit is $$\$180$$.
+
+   $$
+   E[\text{Profit}] = 0.30\times(-\$220) + 0.70\times\$180 = -\$66 + \$126 = \$60
+   $$
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**6.** A Yes contract on “Will the unemployment rate be above 5% in March?” trades at &#36;0.30, so a No contract trades at &#36;0.70. Assume there are no fees on these contracts.
+
+1. You sell 100 Yes contracts. How much do you receive today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
+2. Instead, you buy 100 No contracts. How much do you pay today? What is your profit if the unemployment rate ends up above 5%? What if it does not?
+3. Compare your answers. Why are these two trades the same?
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. You receive $$100\times\$0.30 = \$30$$ today. If the unemployment rate is above 5%, you pay &#36;100, so your profit is $$\$30 - \$100 = -\$70$$. If it is not, you pay nothing, so your profit is &#36;30.
+2. You pay $$100\times\$0.70 = \$70$$ today. If the unemployment rate is above 5%, your No contracts pay &#36;0, so your profit is $$-\$70$$. If it is not, they pay &#36;100, so your profit is $$\$100 - \$70 = \$30$$.
+3. The profits are the same in both outcomes. Selling Yes and buying No both pay off when the event doesn't happen, so selling Yes at $$p$$ is the same trade as buying No at $$1 - p$$.
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**7.** You own 250 No contracts on “Will Congress pass the budget bill by Friday?” that you bought at &#36;0.40 each. After a key vote, the Yes contract now trades at &#36;0.85, so the No contract trades at &#36;0.15. You now think there is a 90% chance the bill passes. Assume there are no fees on these contracts.
+
+1. If you sell all 250 No contracts now, how much do you receive? What is your profit?
+2. If you keep the No contracts until the contract resolves, what is your expected profit?
+3. Should you sell your No contracts or keep them? Explain.
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. $$250\times\$0.15 = \$37.50$$
+
+   $$
+   \text{Profit} = \$37.50 - 250\times\$0.40 = \$37.50 - \$100 = -\$62.50
+   $$
+2. Each No contract pays &#36;1 with probability $$1 - b = 0.10$$.
+
+   $$
+   E[\text{Profit}] = 250\times(0.10\times\$1) - \$100 = \$25 - \$100 = -\$75
+   $$
+3. Sell. You lose money either way, but selling loses &#36;62.50 while keeping them loses &#36;75 on average. To you, a No contract is worth only &#36;0.10, but the market will pay &#36;0.15 for it.
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**8.** You own 500 No contracts on “Will the S&amp;P 500 hit a record high this month?” that you bought at &#36;0.50 each. The Yes contract now trades at &#36;0.40, so the No contract trades at &#36;0.60. After new economic data comes out, you now think there is a 55% chance the S&amp;P 500 hits a record high this month. Assume there are no fees on these contracts.
+
+1. What is your profit if you sell all 500 No contracts now?
+2. What is your expected profit if you keep them until the contract resolves?
+3. Should you sell or keep your No contracts? Selling No works like which trade involving Yes contracts? Explain.
+{: .parts}
+
+<details class="answer-toggle" markdown="1">
+<summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
+<div class="answer" markdown="1">
+
+1. $$\text{Profit} = 500\times(\$0.60 - \$0.50) = \$50$$
+2. Each No contract pays &#36;1 with probability $$1 - b = 0.45$$.
+
+   $$
+   E[\text{Profit}] = 500\times(0.45\times\$1 - \$0.50) = -\$25
+   $$
+3. Sell. To you, a No contract is worth &#36;0.45, but the market will pay &#36;0.60 for it. Selling No works like buying Yes: both pay off when the S&amp;P 500 hits a record high. Since $$b = 0.55 > p = 0.40$$, you think the Yes contract is underpriced, so you want to be on the Yes side.
+{: .parts}
+
+</div>
+</details>
+</div>
+
+<div class="problem" markdown="1">
+
+**9.** A prediction market offers a Yes contract on “Will the national average gas price be above &#36;4 per gallon on July 1?” In May, the world's major oil-producing countries announce they will sharply increase how much oil they produce over the summer.
 
 1. Illustrate this market and show how the announcement affects the market.
 2. What happens to the implied probability of the contract?
@@ -94,7 +232,7 @@ $$
 
 1. More oil production lowers gas prices, so gas above &#36;4 becomes less likely. Fewer traders think the contract is underpriced, so demand decreases. More traders think it is overpriced, so supply increases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a4a-fig1.svg" alt="Supply and demand graph for the Yes contract on gas above 4 dollars. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a9a-fig1.svg" alt="Supply and demand graph for the Yes contract on gas above 4 dollars. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
 2. The price, and thus the implied probability, decreases
 {: .parts}
 
@@ -104,7 +242,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**5.** Consider the market for Yes contracts on “Will the unemployment rate be above 5% at the end of the year?” Congress passes a law raising the federal minimum wage well above what most low-skill workers currently earn.
+**10.** Consider the market for Yes contracts on “Will the unemployment rate be above 5% at the end of the year?” Congress passes a law raising the federal minimum wage well above what most low-skill workers currently earn.
 
 1. How does the new law affect the labor market? How does this change traders' beliefs about the unemployment rate?
 2. Draw the supply and demand graph for this Yes contract and show how the law affects this market.
@@ -118,7 +256,7 @@ $$
 1. The minimum wage is a price floor above the market wage. Firms hire fewer workers while more people want to work, creating a surplus of labor (unemployment). Traders believe the unemployment rate is more likely to end the year above 5% ($$b$$ increases).
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a5b-fig2.svg" alt="Supply and demand graph for the Yes contract on unemployment above 5 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a10b-fig2.svg" alt="Supply and demand graph for the Yes contract on unemployment above 5 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 3. The price increases. The change in quantity is ambiguous due to the law of concurrent shifts.
 {: .parts}
 
@@ -128,7 +266,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**6.** Consider the market for Yes contracts on “Will CPI inflation exceed 4% this year?” Congress passes a large spending bill that sends checks to most households.
+**11.** Consider the market for Yes contracts on “Will CPI inflation exceed 4% this year?” Congress passes a large spending bill that sends checks to most households.
 
 1. Illustrate this market and show how the spending bill affects it. Explain.
 2. What happens to the price of the Yes contract?
@@ -140,7 +278,7 @@ $$
 
 1. The checks increase consumption, so AD shifts right and the price level rises. Inflation above 4% becomes more likely ($$b$$ increases). More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a6a-fig3.svg" alt="Supply and demand graph for the Yes contract on CPI inflation above 4 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a11a-fig3.svg" alt="Supply and demand graph for the Yes contract on CPI inflation above 4 percent. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 2. The price, and thus the implied probability, increases
 {: .parts}
 
@@ -150,7 +288,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**7.** Consider the market for Yes contracts on “Will the Fed cut interest rates at its next meeting?” The morning before the meeting, a jobs report shows the unemployment rate jumped far more than expected.
+**12.** Consider the market for Yes contracts on “Will the Fed cut interest rates at its next meeting?” The morning before the meeting, a jobs report shows the unemployment rate jumped far more than expected.
 
 1. How does this news change traders' beliefs about the Fed cutting rates?
 2. Draw the supply and demand graph for this Yes contract and show how this news affects this market.
@@ -164,7 +302,7 @@ $$
 1. Higher unemployment makes it more likely the Fed engages in expansionary monetary policy, so traders believe a rate cut is more likely ($$b$$ increases)
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a7b-fig4.svg" alt="Supply and demand graph for the Yes contract on a Fed rate cut. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a12b-fig4.svg" alt="Supply and demand graph for the Yes contract on a Fed rate cut. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 3. The price and implied probability increase. The change in quantity is ambiguous due to the law of concurrent shifts.
 {: .parts}
 
@@ -174,7 +312,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**8.** The government reports that the economy shrank last quarter, far worse than expected. Consider two markets: Yes contracts on “Will the economy enter a recession this year?” and Yes contracts on “Will the Fed raise interest rates at its next meeting?”
+**13.** The government reports that the economy shrank last quarter, far worse than expected. Consider two markets: Yes contracts on “Will the economy enter a recession this year?” and Yes contracts on “Will the Fed raise interest rates at its next meeting?”
 
 1. Graph how the report affects each market.
 2. Why does the same news raise the price of one Yes contract and lower the price of the other?
@@ -186,11 +324,11 @@ $$
 
 1. Recession contract: traders believe a recession is more likely ($$b$$ increases), so demand increases and supply decreases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a8a-fig5.svg" alt="Supply and demand graph for the Yes contract on a recession. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a13a-fig5.svg" alt="Supply and demand graph for the Yes contract on a recession. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 
    Fed contract: traders believe a rate hike is less likely ($$b$$ decreases), so demand decreases and supply increases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a8a-fig6.svg" alt="Supply and demand graph for the Yes contract on a Fed rate hike. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a13a-fig6.svg" alt="Supply and demand graph for the Yes contract on a Fed rate hike. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
 2. A shrinking economy makes a recession more likely. It also makes the Fed more likely to engage in expansionary monetary policy (lowering rates) rather than raising them. The news raises $$b$$ for the recession contract and lowers $$b$$ for the rate hike contract.
 {: .parts}
 
@@ -200,7 +338,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**9.** A prediction market offers a Yes contract on “Will the economy enter a recession next year?” This week, the interest rate on 3-month Treasury bills rose above the interest rate on 10-year Treasury bonds.
+**14.** A prediction market offers a Yes contract on “Will the economy enter a recession next year?” This week, the interest rate on 3-month Treasury bills rose above the interest rate on 10-year Treasury bonds.
 
 1. What happened to the yield curve? How does this change traders' beliefs about a recession?
 2. Graph how this affects the market for this Yes contract. What happens to the implied probability?
@@ -213,7 +351,7 @@ $$
 1. The yield curve inverted. An inverted yield curve has preceded nearly every recession, so traders believe a recession is more likely ($$b$$ increases).
 2. More traders think the contract is underpriced, so demand increases. Fewer traders think it is overpriced, so supply decreases. The implied probability increases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a9b-fig7.svg" alt="Supply and demand graph for the Yes contract on a recession next year. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a14b-fig7.svg" alt="Supply and demand graph for the Yes contract on a recession next year. Demand shifts right from D to D prime and supply shifts left from S to S prime, so the price rises from p star to p prime."></figure>
 {: .parts}
 
 </div>
@@ -222,7 +360,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**10.** Consider the market for Yes contracts on “Will General Motors' stock finish the month higher than it started?” Today, S&amp;P announces that General Motors will be removed from the S&amp;P 500 next week.
+**15.** Consider the market for Yes contracts on “Will General Motors' stock finish the month higher than it started?” Today, S&amp;P announces that General Motors will be removed from the S&amp;P 500 next week.
 
 1. How will index funds that track the S&amp;P 500 respond to this announcement? How does this change traders' beliefs about General Motors' stock price?
 2. Graph how the announcement affects the market for this Yes contract.
@@ -235,7 +373,7 @@ $$
 1. Index funds must hold every stock in the S&amp;P 500 in proportion to its size, so they will all sell their General Motors shares. This selling pushes General Motors' stock price down, so traders believe it is less likely to finish the month higher ($$b$$ decreases).
 2. Fewer traders think the contract is underpriced, so demand decreases. More traders think it is overpriced, so supply increases.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a10b-fig8.svg" alt="Supply and demand graph for the Yes contract on General Motors' stock finishing the month higher. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a15b-fig8.svg" alt="Supply and demand graph for the Yes contract on General Motors' stock finishing the month higher. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from p star to p prime."></figure>
 {: .parts}
 
 </div>
@@ -244,7 +382,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**11.** A Yes contract on “Will AMD's stock close higher on Friday than it did on Monday?” trades at &#36;0.55. On Wednesday, AMD reports quarterly profits equal to what analysts had predicted.
+**16.** A Yes contract on “Will AMD's stock close higher on Friday than it did on Monday?” trades at &#36;0.55. On Wednesday, AMD reports quarterly profits equal to what analysts had predicted.
 
 1. Graph how the profit report affects the market for this Yes contract. Explain.
 2. Right after the report, a trader buys Yes contracts because AMD “had a good quarter.” Should he expect to profit? Explain.
@@ -256,7 +394,7 @@ $$
 
 1. The profits were what analysts expected, so the report contains no new information. The &#36;0.55 price already reflected those expected profits. Beliefs ($$b$$) do not change, so neither curve shifts and the price stays at &#36;0.55.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a11a-fig9.svg" alt="Supply and demand graph for the Yes contract on AMD's stock. Neither curve shifts, so the price stays at p star equals 55 cents."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a16a-fig9.svg" alt="Supply and demand graph for the Yes contract on AMD's stock. Neither curve shifts, so the price stays at p star equals 55 cents."></figure>
 2. No. A good quarter was already expected and priced in, so $$b = p$$ and $$E[\text{Profit}] = b - p = \$0$$. Like the stock market, you cannot beat an efficient market by trading on public information.
 {: .parts}
 
@@ -266,7 +404,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**12.** A researcher studies thousands of past prediction market contracts and finds that Yes contracts trading at &#36;0.10 end up resolving Yes only 5% of the time.
+**17.** A researcher studies thousands of past prediction market contracts and finds that Yes contracts trading at &#36;0.10 end up resolving Yes only 5% of the time.
 
 1. Are these contracts overpriced or underpriced? Explain.
 2. Suppose traders learn about this research. How would they change their trading of these contracts? Graph how this affects the market for a &#36;0.10 contract.
@@ -284,7 +422,7 @@ $$
    $$
 2. Traders would buy No contracts instead of Yes contracts. Demand decreases and supply increases, so the price falls from $$p^* = \$0.10$$ toward $$p' = \$0.05$$.
 
-   <figure><img src="/images/money-and-banking/prediction-markets/a12b-fig10.svg" alt="Supply and demand graph for a Yes contract priced at 10 cents. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from 10 cents to 5 cents."></figure>
+   <figure><img src="/images/money-and-banking/prediction-markets/a17b-fig10.svg" alt="Supply and demand graph for a Yes contract priced at 10 cents. Demand shifts left from D to D prime and supply shifts right from S to S prime, so the price falls from 10 cents to 5 cents."></figure>
 3. &#36;0.05, so that the price matches how often the contracts resolve Yes
 {: .parts}
 
@@ -294,7 +432,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**13.** Market makers for the Yes contract on “Will the unemployment rate rise above 5% this month?” are willing to buy Yes at &#36;0.47 and sell Yes at &#36;0.49. Assume there are no fees on these contracts.
+**18.** Market makers for the Yes contract on “Will the unemployment rate rise above 5% this month?” are willing to buy Yes at &#36;0.47 and sell Yes at &#36;0.49. Assume there are no fees on these contracts.
 
 1. If you want to buy Yes contracts right now, what price do you pay? If you want to sell Yes contracts, what price do you receive?
 2. If the market makers buy 1,000 Yes contracts and sell 1,000 Yes contracts at these prices, how much do they earn?
@@ -314,7 +452,7 @@ $$
 3. The market makers sell each Yes contract for &#36;0.49, but it is now worth &#36;0.60
 
    $$
-   E[\textit{Profit of selling Yes}] = p - b = 0.49 - 0.60 = -\$0.11 \textit{ per contract}
+   E[\text{Profit of selling Yes}] = p - b = 0.49 - 0.60 = -\$0.11 \textit{ per contract}
    $$
 {: .parts}
 
@@ -324,7 +462,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**14.** A prediction market offers a Yes contract on “Will the incumbent win this year's U.S. Senate race?” which trades at &#36;0.60. The contract resolves based on the Associated Press's race call on election night. Because the race is expected to be very close, there is a 10% chance that a later recount reverses the result after the contract has already resolved. Assume there are no fees on these contracts.
+**19.** A prediction market offers a Yes contract on “Will the incumbent win this year's U.S. Senate race?” which trades at &#36;0.60. The contract resolves based on the Associated Press's race call on election night. Because the race is expected to be very close, there is a 10% chance that a later recount reverses the result after the contract has already resolved. Assume there are no fees on these contracts.
 
 1. What is the most you should be willing to pay for one Yes contract?
 2. If you buy 500 Yes contracts at the current price, how much do you expect to gain or lose?
@@ -356,7 +494,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**15.** A Yes contract on “Will the high temperature in Atlanta exceed 95 degrees on July 4?” trades at &#36;0.75. You believe there is an 80% chance the temperature exceeds 95 degrees, but you also think there is a 5% chance the contract resolves incorrectly. Assume there are no fees on these contracts.
+**20.** A Yes contract on “Will the high temperature in Atlanta exceed 95 degrees on July 4?” trades at &#36;0.75. You believe there is an 80% chance the temperature exceeds 95 degrees, but you also think there is a 5% chance the contract resolves incorrectly. Assume there are no fees on these contracts.
 
 1. What is your expected profit per Yes contract?
 2. What would your expected profit per contract be if there were no chance of an incorrect resolution?
@@ -387,7 +525,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**16.** On Polymarket, a proposer resolves a contract as Yes. You believe the proposal is wrong, and you are 75% sure. The proposal is in its second round, so if you dispute by posting a &#36;750 bond, the question goes to a vote of UMA token holders. Assume the voters will decide correctly.
+**21.** On Polymarket, a proposer resolves a contract as Yes. You believe the proposal is wrong, and you are 75% sure. The proposal is in its second round, so if you dispute by posting a &#36;750 bond, the question goes to a vote of UMA token holders. Assume the voters will decide correctly.
 
 1. If you dispute and the voters side with you, how much do you receive from the bonds in total?
 2. If you dispute and the voters side against you, how much do you lose?
@@ -417,7 +555,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**17.** You own 1,000 Yes contracts that you bought at &#36;0.30 each. After the end date, a proposer resolves the contract as No in its second proposal round. You are 90% sure the event happened and the contract should resolve Yes. You are deciding whether to dispute. If you do, assume the voters resolve the dispute correctly and the contracts carry no fees.
+**22.** You own 1,000 Yes contracts that you bought at &#36;0.30 each. After the end date, a proposer resolves the contract as No in its second proposal round. You are 90% sure the event happened and the contract should resolve Yes. You are deciding whether to dispute. If you do, assume the voters resolve the dispute correctly and the contracts carry no fees.
 
 1. If you do not dispute, what is your profit on the contracts?
 2. What is your expected profit on the bond if you dispute?
@@ -454,7 +592,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**18.** You own 2,000 Yes contracts that you bought at &#36;0.45 each. After the end date, a proposer resolves the contract as No in its second proposal round. You are 60% sure the event happened and the contract should resolve Yes. If you dispute, assume the voters resolve the dispute correctly and the contracts carry no fees.
+**23.** You own 2,000 Yes contracts that you bought at &#36;0.45 each. After the end date, a proposer resolves the contract as No in its second proposal round. You are 60% sure the event happened and the contract should resolve Yes. If you dispute, assume the voters resolve the dispute correctly and the contracts carry no fees.
 
 1. What is your expected profit on the bond alone if you dispute? Would someone who does not own any contracts dispute?
 2. If you do not dispute, what is your profit on the contracts?
@@ -485,7 +623,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**19.** A small business imports furniture to sell in its store. If no new tariff is placed on the furniture it imports, the business earns &#36;80,000 in revenue this year. If a new tariff is imposed, its costs rise and it earns only &#36;20,000. A prediction market offers a Yes contract that pays &#36;1 if the new tariff is imposed by the end of the year, which is currently priced at &#36;0.35. Assume there are no fees on these contracts.
+**24.** A small business imports furniture to sell in its store. If no new tariff is placed on the furniture it imports, the business earns &#36;80,000 in revenue this year. If a new tariff is imposed, its costs rise and it earns only &#36;20,000. A prediction market offers a Yes contract that pays &#36;1 if the new tariff is imposed by the end of the year, which is currently priced at &#36;0.35. Assume there are no fees on these contracts.
 
 1. What is the business's expected revenue if it does not hedge?
 2. How many Yes contracts should the business buy if they want to hedge?
@@ -516,7 +654,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**20.** A toy retailer imports most of its holiday inventory by ship. If dockworkers go on strike before November, the retailer will have to fly its inventory in instead, adding &#36;15,000 to its shipping costs. Traders in a prediction market currently put the chance of a strike before November at 40%, and the market offers a Yes contract that pays &#36;1 if the strike happens. Assume there are no fees on these contracts.
+**25.** A toy retailer imports most of its holiday inventory by ship. If dockworkers go on strike before November, the retailer will have to fly its inventory in instead, adding &#36;15,000 to its shipping costs. Traders in a prediction market currently put the chance of a strike before November at 40%, and the market offers a Yes contract that pays &#36;1 if the strike happens. Assume there are no fees on these contracts.
 
 1. On average, how much should the retailer expect the possibility of a strike to cost it?
 2. Explain how the retailer can use the prediction market to protect itself. How many Yes contracts does it need to do this?
@@ -562,7 +700,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**21.** An outdoor concert promoter earns &#36;50,000 in revenue if it does not rain on the day of the concert. If it rains, the promoter must issue refunds and earns only &#36;10,000. A prediction market offers a Yes contract that pays &#36;1 if it rains in the city on the day of the concert, which is priced at &#36;0.30. The promoter believes there is a 25% chance of rain. Assume there are no fees on these contracts.
+**26.** An outdoor concert promoter earns &#36;50,000 in revenue if it does not rain on the day of the concert. If it rains, the promoter must issue refunds and earns only &#36;10,000. A prediction market offers a Yes contract that pays &#36;1 if it rains in the city on the day of the concert, which is priced at &#36;0.30. The promoter believes there is a 25% chance of rain. Assume there are no fees on these contracts.
 
 1. What is the promoter's expected revenue if they do not hedge?
 2. How many Yes contracts should the promoter buy if they decide to hedge?
@@ -591,7 +729,7 @@ $$
 
 <div class="problem" markdown="1">
 
-**22.** A hotel on the Gulf Coast normally earns &#36;60,000 during the first week of September, but it loses &#36;24,000 of that if a hurricane makes landfall nearby. A prediction market offers a Yes contract that pays &#36;1 if a hurricane makes landfall nearby that week, and it currently trades at &#36;0.20. The hotel's manager thinks there is a 15% chance that a hurricane hits. Assume there are no fees on these contracts.
+**27.** A hotel on the Gulf Coast normally earns &#36;60,000 during the first week of September, but it loses &#36;24,000 of that if a hurricane makes landfall nearby. A prediction market offers a Yes contract that pays &#36;1 if a hurricane makes landfall nearby that week, and it currently trades at &#36;0.20. The hotel's manager thinks there is a 15% chance that a hurricane hits. Assume there are no fees on these contracts.
 
 1. If the hotel does nothing, how much revenue should it expect to earn that week?
 2. How many Yes contracts does the hotel need to remove all uncertainty about its revenue?

@@ -9,26 +9,26 @@ permalink: /money-and-banking/
 
 ## Part I: Macroeconomics
 
-- [Chapter 1: Money and Markets](/money-and-banking/money-and-markets/)
-- [Chapter 2: Classical Economics](/money-and-banking/classical-economics/)
-- [Chapter 3: Keynesian Economics](/money-and-banking/keynesian-economics/)
-- [Chapter 4: Federal Reserve and the Money Supply](/money-and-banking/federal-reserve-and-money-supply/)
-- [Chapter 5: Monetary Policy](/money-and-banking/monetary-policy/)
-- [Chapter 6: Federal Funds Market](/money-and-banking/federal-funds-market/)
+- [{% include money-and-banking/chapter page="money-and-markets" title=true plain=true %}](/money-and-banking/money-and-markets/)
+- [{% include money-and-banking/chapter page="classical-economics" title=true plain=true %}](/money-and-banking/classical-economics/)
+- [{% include money-and-banking/chapter page="keynesian-economics" title=true plain=true %}](/money-and-banking/keynesian-economics/)
+- [{% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true plain=true %}](/money-and-banking/federal-reserve-and-money-supply/)
+- [{% include money-and-banking/chapter page="monetary-policy" title=true plain=true %}](/money-and-banking/monetary-policy/)
+- [{% include money-and-banking/chapter page="federal-funds-market" title=true plain=true %}](/money-and-banking/federal-funds-market/)
 
 ## Part II: Financial Markets
 
-- [Chapter 7: Time Value of Money](/money-and-banking/time-value-of-money/)
-- [Chapter 8: Bonds](/money-and-banking/bonds/)
-- [Chapter 9: Yield Curve](/money-and-banking/yield-curve/)
-- [Chapter 10: Stocks](/money-and-banking/stocks/)
-- [Chapter 11: Active vs Passive Investing](/money-and-banking/active-vs-passive-investing/)
+- [{% include money-and-banking/chapter page="time-value-of-money" title=true plain=true %}](/money-and-banking/time-value-of-money/)
+- [{% include money-and-banking/chapter page="bonds" title=true plain=true %}](/money-and-banking/bonds/)
+- [{% include money-and-banking/chapter page="yield-curve" title=true plain=true %}](/money-and-banking/yield-curve/)
+- [{% include money-and-banking/chapter page="stocks" title=true plain=true %}](/money-and-banking/stocks/)
+- [{% include money-and-banking/chapter page="active-vs-passive-investing" title=true plain=true %}](/money-and-banking/active-vs-passive-investing/)
 
 ## Part III: New Topics in Finance
 
-- [Chapter 12: Prediction Markets](/money-and-banking/prediction-markets/)
+- [{% include money-and-banking/chapter page="prediction-markets" title=true plain=true %}](/money-and-banking/prediction-markets/)
 {% comment %}
-- [Chapter 13: Cryptocurrency](/money-and-banking/cryptocurrency/)
+- [{% include money-and-banking/chapter page="cryptocurrency" title=true plain=true %}](/money-and-banking/cryptocurrency/)
 {% endcomment %}
 
 ## Practice Problems

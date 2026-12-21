@@ -63,6 +63,8 @@ def postprocess(slug, md):
                 md = md.replace(old, new)
             else:
                 print("WARNING: buy-only edit not applied:", old[:60])
+        # New selling problems (added Dec 2026) keep selling wording.
+        md = md.replace(r"\textit{Profit of selling Yes}", r"\text{Profit of selling Yes}")
     if slug == "federal-reserve-and-money-supply":
         md = md.replace("4. Kevin Warsh,", "4. As of 2027, Kevin Warsh,")
     if slug == "keynesian-economics":

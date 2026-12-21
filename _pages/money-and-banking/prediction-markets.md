@@ -1,6 +1,5 @@
 ---
-chapter: 12
-title: "Chapter 12: Prediction Markets"
+title: "Prediction Markets"
 permalink: /money-and-banking/prediction-markets/
 ---
 
@@ -581,10 +580,6 @@ Event contracts are not perfect substitutes for futures contracts.
 **Mention Markets**: Contracts on whether a public speaker (the president, the Chair of the Fed, etc.) says a specific word or phrase
 
 **Moral Hazard**: When one party in a transaction acts in a way that hurts the other party after the transaction has already occurred or been agreed to
-
-**Non-Excludable**: When it is impossible (or very difficult and costly) to stop people from using a good, service, or resource once it exists, even if they haven't paid for it
-
-**Non-Rivalrous**: When one person's use or consumption of a good or resource does not reduce the amount or quality available to others
 
 **Oracle**: A system that reports a real-world outcome, which determines the winning (paying) and losing sides of an event contract
 

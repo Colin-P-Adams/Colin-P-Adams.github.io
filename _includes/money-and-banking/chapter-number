@@ -1,0 +1,15 @@
+{%- comment -%}
+Sets chapter_number for the page at include.url ("" if it isn't a chapter).
+Chapters are numbered by their order in _data/navigation.yml (entries with
+chapter: true), like LaTeX: reorder or add chapters there and every number updates.
+{%- endcomment -%}
+{%- assign chapter_number = "" -%}
+{%- assign _cn = 0 -%}
+{%- for _sec in site.data.navigation["money-and-banking"] -%}
+{%- for _c in _sec.children -%}
+{%- if _c.chapter -%}
+{%- assign _cn = _cn | plus: 1 -%}
+{%- if _c.url == include.url -%}{%- assign chapter_number = _cn -%}{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}

@@ -1,6 +1,5 @@
 ---
-chapter: 2
-title: "Chapter 2: Classical Economics"
+title: "Classical Economics"
 permalink: /money-and-banking/classical-economics/
 ---
 

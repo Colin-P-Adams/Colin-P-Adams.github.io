@@ -1,13 +1,16 @@
 {%- comment -%}
-Link to another chapter by its slug. The number comes from that page's `chapter:` front matter, so it updates when chapters are renumbered.
+Reference to another chapter by its slug, numbered automatically from _data/navigation.yml.
 Usage: {% include money-and-banking/chapter page="active-vs-passive-investing" %}  ->  Chapter 11 (linked)
-       add title=true for "Chapter 11: Active vs Passive Investing"
+       title=true  ->  "Chapter 11: Active vs Passive Investing"
+       plain=true  ->  no link (for the Table of Contents and headings)
+A slug that isn't a numbered chapter prints "Chapter ??".
 {%- endcomment -%}
 {%- assign _url = "/money-and-banking/" | append: include.page | append: "/" -%}
+{%- include money-and-banking/chapter-number url=_url -%}
 {%- assign _p = site.pages | where: "url", _url | first -%}
-{%- if _p and _p.chapter -%}
-{%- assign _t = _p.title | split: ": " | last -%}
-<a class="chapter-ref" href="{{ _url | relative_url }}">Chapter {{ _p.chapter }}{% if include.title %}: {{ _t }}{% endif %}</a>
+{%- if chapter_number != "" and _p -%}
+{%- capture _txt -%}Chapter {{ chapter_number }}{% if include.title %}: {{ _p.title }}{% endif %}{%- endcapture -%}
+{%- if include.plain -%}{{ _txt }}{%- else -%}<a class="chapter-ref" href="{{ _url | relative_url }}">{{ _txt }}</a>{%- endif -%}
 {%- else -%}
 Chapter ??
 {%- endif -%}

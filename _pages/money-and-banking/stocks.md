@@ -1,6 +1,5 @@
 ---
-chapter: 10
-title: "Chapter 10: Stocks"
+title: "Stocks"
 permalink: /money-and-banking/stocks/
 ---
 

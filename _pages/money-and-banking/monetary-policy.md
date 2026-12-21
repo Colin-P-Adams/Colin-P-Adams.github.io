@@ -1,6 +1,5 @@
 ---
-chapter: 5
-title: "Chapter 5: Monetary Policy"
+title: "Monetary Policy"
 permalink: /money-and-banking/monetary-policy/
 ---
 

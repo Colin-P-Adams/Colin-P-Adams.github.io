@@ -1,6 +1,5 @@
 ---
-chapter: 13
-title: "Chapter 13: Cryptocurrency"
+title: "Cryptocurrency"
 permalink: /money-and-banking/cryptocurrency/
 published: false
 ---

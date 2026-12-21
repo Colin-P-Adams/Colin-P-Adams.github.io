@@ -34,11 +34,18 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Notation:** in Prediction Markets, the price is $$p$$ and a trader's belief is $$b$$ (not $$q$$).
 - **Trades:** Prediction Markets lists all four trades (buy Yes, sell Yes, buy No, sell No) in Pricing Contracts.
   Colin dropped the "from here on we only talk about buying" rule (Dec 11, 2026); the chapter no longer says it.
-  The practice problems still use the buy-only wording (`BUY_ONLY` in the converter) unless Colin changes that.
-- **Chapter references:** never type "Chapter N" in body text. Use
-  `{% include money-and-banking/chapter page="<slug>" %}` (add `title=true` for "Chapter N: Title"). It links to the chapter
-  and reads the number from that page's `chapter:` front matter, so renumbering updates every reference. A missing page
-  prints "Chapter ??". Page titles, the Table of Contents, the sidebar and the practice problems page still hard-code numbers.
+  The original practice problems use buy-only wording on the website (`BUY_ONLY` in the converter). Five problems
+  added Dec 21, 2026 (4-8) deliberately use selling Yes (4-6) and selling No (7-8); keep their selling wording.
+- **Chapter numbers are automatic** (like LaTeX). They come from the order of entries marked `chapter: true` under
+  `money-and-banking` in `_data/navigation.yml`. To add, remove or reorder chapters, edit only that list (and the
+  Table of Contents order in `index.md` / practice problems page order if needed). Page `title:` is the plain name
+  ("Prediction Markets"); the page heading, browser tab, sidebar, Table of Contents, All Practice Problems headings,
+  section numbers (N.1) and chapter links all add the number. Helpers: `_includes/money-and-banking/chapter-number`
+  (sets `chapter_number`), `page-title` (sets `page_title`, used by `_layouts/single.html` and `_includes/seo.html`).
+  A hidden chapter (commented out in the navigation) gets no number.
+- **Chapter references:** never type "Chapter N" anywhere. Use
+  `{% include money-and-banking/chapter page="<slug>" %}` for a link, add `title=true` for "Chapter N: Title" and
+  `plain=true` for no link. A slug that isn't a numbered chapter prints "Chapter ??".
 - **Math inside raw HTML** (footnotes, `<li>`): kramdown doesn't touch it, so `$$...$$` becomes display math. Use `\(...\)` there.
 - **Equations** that stand alone go on their own line as a display block (`$$` on its own lines, blank line before).
   Kramdown turns `$$...$$` inside a sentence into inline math. Write `1{,}000` inside math so commas don't add space.
@@ -51,7 +58,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Aggregate Demand). Colin wants to solve this later; leave it for now.
 - **Bold only key terms.** No bold or italics for emphasis in the text. Bold labels that start a list item or a
   short example paragraph (e.g., **Primary market**:, **The Maduro raid.**) are allowed.
-- **Section numbers:** each chapter file has `chapter: N` in its front matter. CSS numbers every `##` section
+- **Section numbers:** the book layout sets the chapter number automatically (see above). CSS numbers every `##` section
   N.1, N.2, ... in the heading and the "On This Page" box. Subsections, Footnotes, Key Terms and Practice Problems
   are not numbered. Never type numbers into headings.
 - **Footnotes:** in the text, `<sup class="fn-ref" id="fnref-N"><a href="#fn-N" aria-label="Footnote N">N</a></sup>`
