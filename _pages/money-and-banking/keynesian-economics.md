@@ -178,7 +178,7 @@ The biggest factor is whether Say's Law holds.
 - **If financial markets work well**, the money people save is loaned out and spent. Production equals consumption, the economy fixes itself, and classical economics is valid. The government doesn't need to step in.
 - **If financial markets work poorly**, some of the money people save is never spent. The economy doesn't fix itself, and Keynesian economics is valid. The government needs to step in.
 
-Everything in macroeconomics hinges on financial markets, and financial markets depend on trust. This gives the government a second role. If people don't trust the government or the banks, they won't save in the financial markets, and those markets will work poorly. A government that damages that trust will have to step in more often, which gives it more chances to make mistakes and damage trust again.
+Everything in macroeconomics hinges on financial markets, and financial markets depend on trust. This gives the government a second role: protecting that trust. If people don't trust the government or the banks, they won't save in the financial markets, and those markets will work poorly. A government that damages that trust will have to step in more often, which gives it more chances to make mistakes and damage trust again.
 
 We will come back to both views throughout this book. Next, we turn to the institution created to keep people's trust in banks, in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true %}.
 
