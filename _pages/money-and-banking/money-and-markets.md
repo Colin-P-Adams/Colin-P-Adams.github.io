@@ -65,17 +65,17 @@ Money makes it possible for markets to work without a double coincidence of want
 
 The **Goods Market** is where finished goods and services are bought and sold, from hamburgers to haircuts. Consumers want to pay less, so they are willing to buy more when the price is low, and demand slopes downward. Producers want to charge more, so they are able and willing to sell more when the price is high, and supply slopes upward. There are three possible scenarios.
 
-In a **Surplus**, the price is too high. Suppose a store makes 100 hoodies, the quantity supplied (Q^S) and prices them at $80, but customers only buy 40, the quantity demanded (Q^D). The store isn't happy, since it is stuck with 60 hoodies that didn't sell. Consumers aren't happy either, since many of them are willing to buy a hoodie at a lower price but can't. The result is the store lowering its price to sell more hoodies and the consumers being able to buy more at this lower price. Overall, everyone is happier in the end.
+In a **Surplus**, the price is too high. Suppose a store prices hoodies at $80 ($$P^*$$) and makes 100 of them, the quantity supplied ($$Q^S$$), but customers only buy 40, the quantity demanded ($$Q^D$$). The store isn't happy, since it is stuck with 60 hoodies that didn't sell. Consumers aren't happy either, since many of them are willing to buy a hoodie at a lower price but can't. As a result, the store lowers its price to sell more hoodies, and consumers buy more at this lower price. Overall, everyone is happier in the end.
 
-<figure><img src="/images/money-and-banking/money-and-markets/goods-surplus.svg" alt="Goods market in a surplus. The price P is above where supply and demand cross. At that price, the quantity demanded Q D is less than the quantity supplied Q S."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/goods-surplus.svg" alt="Goods market in a surplus. The market price P star is $80, above where supply and demand cross. At that price, the quantity demanded Q D is 40 and the quantity supplied Q S is 100."></figure>
 
-In a **Shortage**, the price is too low. Suppose the store charges $20 instead. Now 100 people want a hoodie, but at that price it is only worth making 40. The store isn't happy, since it is selling few hoodies for little money. Consumers aren't happy, since 60 of them want a hoodie, are willing to pay more for it, but can't get one. This results in the store raising their prices making everyone, other than those able to buy the hoodies at the cheap price, better off.
+In a **Shortage**, the price is too low. Suppose the store charges $20 instead. Now 100 people want a hoodie, but at that price it is only worth making 40. The store isn't happy, since it is selling few hoodies for little money. Consumers aren't happy, since 60 of them want a hoodie and can't get one, even though many are willing to pay more. As a result, the store raises its price, making everyone better off except those who were able to buy a hoodie at the lower price.
 
-<figure><img src="/images/money-and-banking/money-and-markets/goods-shortage.svg" alt="Goods market in a shortage. The price P is below where supply and demand cross. At that price, the quantity supplied Q S is less than the quantity demanded Q D."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/goods-shortage.svg" alt="Goods market in a shortage. The market price P star is $20, below where supply and demand cross. At that price, the quantity supplied Q S is 40 and the quantity demanded Q D is 100."></figure>
 
-The market is naturally driven to **Equilibrium**, where the quantity supplied equals the quantity demanded. At $50, the store makes 70 hoodies and customers buy all 70. No other price sells more. If the price rose, consumers would buy fewer. If the price fell, producers would make fewer.
+The market is naturally driven to **Equilibrium**, where the quantity supplied equals the quantity demanded ($$Q^S = Q^D$$). At $50, the store makes 70 hoodies and customers buy all 70. No other price sells more. If the price rose, consumers would buy fewer. If the price fell, producers would make fewer.
 
-<figure><img src="/images/money-and-banking/money-and-markets/goods-equilibrium.svg" alt="Goods market in equilibrium. Supply and demand cross at the price P star and the quantity Q star."></figure>
+<figure><img src="/images/money-and-banking/money-and-markets/goods-equilibrium.svg" alt="Goods market in equilibrium. Supply and demand cross at the price P star of $50 and the quantity Q star of 70, where Q S equals Q D."></figure>
 
 ### Labor Market
 

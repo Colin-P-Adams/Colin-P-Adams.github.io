@@ -10,9 +10,9 @@
 \filldraw[black] (350,150) circle (6pt);
 \draw[dashed, thick] (150,150) -- (150,0);
 \draw[dashed, thick] (350,150) -- (350,0);
-\node[left] at (0,150) {$P$};
-\node[below] at (150,0) {$Q^S$};
-\node[below] at (350,0) {$Q^D$};
+\node[left] at (0,150) {$P^* = \$20$};
+\node[below] at (150,0) {$Q^S = 40$};
+\node[below] at (350,0) {$Q^D = 100$};
 \node[font=\bfseries, anchor=west] at (455,450) {S};
 \node[font=\bfseries, anchor=west] at (455,50) {D};
 \end{tikzpicture}
