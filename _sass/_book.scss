@@ -397,6 +397,11 @@ details.collapsible-box[open] > summary::before {
   transform: translate3d(0, 0, 0);
 }
 
+/* Full text width graphs, such as a line graph over time. */
+.book figure.wide img {
+  max-width: none;
+}
+
 /* Graphs with a key beside them: same text size as the 440px market graphs. */
 .book figure.keyed img {
   max-width: 532px;

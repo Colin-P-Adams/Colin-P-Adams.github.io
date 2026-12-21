@@ -153,10 +153,11 @@ In practice, the US almost always runs a deficit, in good times and bad. As of 2
 | Net interest on debt | $1.1 trillion |
 | Military | $0.9 trillion |
 | Other spending | $1.9 trillion |
+{: .narrow}
 
 In 2026, the government spent more on interest for its existing debt than on the military.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
 
-<figure><img src="/images/money-and-banking/keynesian-economics/ch-deficits.svg" alt="Line graph of the federal budget deficit each fiscal year from 2000 to 2026. The government ran surpluses in 2000 and 2001, shown below zero. Deficits then grew to about $0.4 trillion by 2004, jumped to $1.4 trillion in 2009, fell to about $0.4 trillion by 2015, peaked at $3.1 trillion in 2020, and were about $2.0 trillion in 2026."></figure>
+<figure class="wide"><img src="/images/money-and-banking/keynesian-economics/ch-deficits.svg" alt="Line graph of the federal budget deficit each fiscal year from 2000 to 2026. The government ran surpluses in 2000 and 2001, shown below zero. Deficits then grew to about $0.4 trillion by 2004, jumped to $1.4 trillion in 2009, fell to about $0.4 trillion by 2015, peaked at $3.1 trillion in 2020, and were about $2.0 trillion in 2026."></figure>
 
 Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
 

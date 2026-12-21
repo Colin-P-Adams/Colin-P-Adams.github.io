@@ -128,7 +128,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Figures use `scale=0.01` with coordinates in the hundreds; keep every coordinate under about 575 or TeX overflows
   (use `scale=0.02` and halve the numbers if more room is needed). In the page:
   `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="keyed"` for a graph with a key beside it, sized so its text matches the 440px market graphs;
-  `class="map"` for wider
+  `class="wide"` for full text width, `class="map"` for wider
   figures).
 - **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is only as wide as its contents and centered.
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
@@ -185,7 +185,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 ## Yearly updates
 
-- **Keynesian Economics, Debt section:** Colin keeps the budget table (full text width) and the deficit line graph (`ch-deficits.tikz`, data from FRED series FYFSD) and updates both each year. Final numbers come out in
+- **Keynesian Economics, Debt section:** Colin keeps the budget table (narrow) and the full-width deficit line graph (`ch-deficits.tikz`, data from FRED series FYFSD) and updates both each year. Final numbers come out in
   early November in CBO's "Monthly Budget Review: Summary for Fiscal Year". "Other" is total spending minus the
   listed categories. Update the table, add the new year to the graph, update footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
