@@ -7,6 +7,10 @@ permalink: /money-and-banking/key-terms/
 
 These are all of the key terms from the book, organized by chapter.
 
+## {% include money-and-banking/chapter page="money-and-markets" title=true plain=true %}
+
+{% include money-and-banking/key-terms/money-and-markets.md %}
+
 ## {% include money-and-banking/chapter page="classical-economics" title=true plain=true %}
 
 {% include money-and-banking/key-terms/classical-economics.md %}

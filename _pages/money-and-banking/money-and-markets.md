@@ -5,12 +5,111 @@ permalink: /money-and-banking/money-and-markets/
 
 {% include money-and-banking/toc %}
 
-*This chapter is coming soon.*
+We use money every day without asking where it came from or why anyone accepts it. This chapter covers how money began, what makes something money, and the three markets we will see over and over in this book: goods, labor, and loanable funds.
+
+## Origins of Money
+
+### Trading Without Money
+
+Suppose I want a haircut, but money doesn't exist. I have to find a barber, and then I have to offer something the barber wants in return. I teach economics, so I need a barber who happens to want an economics lesson. The trade only happens with a **Double Coincidence of Wants**, where each of us wants what the other has. If the barber wants bread instead, I have to find a baker who wants an economics lesson, trade for bread, and then go back to the barber.
+
+Trading this way creates two problems.
+
+1. **Everyone wastes time.** Getting one thing you want can take a long chain of separate trades.
+2. **Everyone produces the same things.** The safest goods to make are the ones most people want, since those are the easiest to trade. Few people specialize in anything else, so there is little variety and little improvement over time.
+
+### First Forms of Money
+
+People solved this by accepting certain goods as money. Even if I don't want the good myself, I will accept it because I know everyone else will too. Many goods have played this role.
+
+- **Grain** was used in Mesopotamia around 3,000 BC. It was measured in standard units, and some of the earliest written records tracked who owed how much.
+- **Gold coins** were used in what is now Turkey around 600 BC. Most people had no use for gold itself. They wanted it because other people wanted it.
+- **Cigarettes** have been used in prisons. Even people who don't smoke accept them, since they can trade them to someone else.
+
+### Goldsmiths and the First Banks
+
+Gold has a problem: if you own a lot of it, you might get robbed. Goldsmiths already had strong vaults and guards, so people began leaving their gold with them. The goldsmith gave each person an IOU, which could be traded back for the gold at any time. People soon began paying each other with the IOUs, since paper is much easier to carry than gold.
+
+As long as people trusted the IOUs, few of them came back for their gold. Goldsmiths noticed, and they began writing IOUs for gold that no one had deposited. Suppose a goldsmith holds 1,000 ounces of gold but has written IOUs for 4,000 ounces. People can now spend 4,000 ounces worth of IOUs, even though only 1,000 ounces of gold exist in the vault. The goldsmith created the other 3,000 out of thin air.
+
+This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}.
+
+## Commodity Money and Fiat Money
+
+Grain, gold coins, and cigarettes are all **Commodity Money**, since the money is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
+
+For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968, and foreign governments could no longer trade them for gold after 1971. Today the US uses **Fiat Money**. A $20 bill is just paper, and it has value because the government backs it and people trust that others will accept it.
+
+Each system has advantages. Commodity money has two.
+
+- **It requires less trust.** Gold is valuable no matter who is in charge of the government.
+- **It is hard to create too much of it.** The only way to get more gold is to find more gold, so prices rarely rise out of control.
+
+Fiat money also has two.
+
+- **It is very cheap to produce.** If it costs $0.10 to print a $50 bill, whoever prints it gains $49.90. This profit from creating money is called **Seigniorage**.
+- **The amount of money can be adjusted.** The money supply can be increased or decreased to speed up or slow down the economy. This is called monetary policy, and it is the topic of {% include money-and-banking/chapter page="monetary-policy" %}.
+
+## Functions of Money
+
+Something is money if it does three jobs.
+
+1. **Means of Payment**: you can buy things with it. This is probably the most important function. If I can't buy anything with it, I don't want it.
+2. **Store of Value**: it is worth about the same later as it is today. Around 2008, Zimbabwe printed so much money that prices changed constantly, and it eventually issued a 100 trillion dollar bill. People spent their money as fast as they could, before it lost its value.
+3. **Unit of Account**: people quote prices in it and think in terms of it. Americans think of prices in dollars, not euros or pounds. This depends on money being a good store of value, since it is hard to think in terms of something whose value is always changing.
+
+## Three Key Markets
+
+Money makes it possible for markets to work without a double coincidence of wants. Three markets will come up throughout this book. All three work the same way: supply slopes upward, demand slopes downward, and the price adjusts until the two sides agree. What changes is who is buying, who is selling, and what the price is called.
+
+### Goods Market
+
+The **Goods Market** is where finished goods and services are bought and sold, from hamburgers to haircuts. Consumers want to pay less, so they buy more when the price is low, and demand slopes downward. Producers want to charge more, so they sell more when the price is high, and supply slopes upward. There are three possible scenarios.
+
+In a **Surplus**, the price is too high. Suppose a store makes 100 hoodies and prices them at $80, but customers only buy 40. The store isn't happy, since it is stuck with 60 hoodies that didn't sell. Consumers aren't happy either, since many of them would buy a hoodie at a lower price. The store will lower its price.
+
+<figure><img src="/images/money-and-banking/money-and-markets/goods-surplus.svg" alt="Goods market in a surplus. The price P is above where supply and demand cross. At that price, the quantity demanded Q D is less than the quantity supplied Q S."></figure>
+
+In a **Shortage**, the price is too low. Suppose the store charges $20 instead. Now 100 people want a hoodie, but at that price it is only worth making 40. The store isn't happy, since it is selling few hoodies for little money. Consumers aren't happy, since 60 of them want a hoodie and can't get one. The store can raise its price and still sell every hoodie it makes.
+
+<figure><img src="/images/money-and-banking/money-and-markets/goods-shortage.svg" alt="Goods market in a shortage. The price P is below where supply and demand cross. At that price, the quantity supplied Q S is less than the quantity demanded Q D."></figure>
+
+The market is naturally driven to **Equilibrium**, where the quantity supplied equals the quantity demanded. At $50, the store makes 70 hoodies and customers buy all 70. No other price sells more. If the price rose, consumers would buy fewer. If the price fell, producers would make fewer.
+
+<figure><img src="/images/money-and-banking/money-and-markets/goods-equilibrium.svg" alt="Goods market in equilibrium. Supply and demand cross at the price P star and the quantity Q star."></figure>
+
+### Labor Market
+
+In the **Labor Market**, the roles are reversed. Individuals are the suppliers, since they sell their labor, and firms are the demanders, since they need workers to produce goods and services. The price is the wage. We will talk about this market the least, but it matters whenever we talk about unemployment. It is easier to think of it as two smaller markets.
+
+In the **Low-Skilled Labor Market**, workers have limited formal education, typically less than a college education. This is where the minimum wage can matter. A minimum wage only **binds** if it is above the equilibrium wage. If the equilibrium wage is $15 and the minimum wage is $10, nothing changes, because firms already pay more than the law requires.
+
+<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-not-binding.svg" alt="Low-skilled labor market with a minimum wage that does not bind. The minimum wage M W is below the equilibrium wage P star, so the market stays at the equilibrium quantity Q star."></figure>
+
+If the minimum wage is $18 instead, it binds. More people want to work, but firms want to hire fewer of them. In theory, the difference is unemployment.
+
+<figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage P star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
+
+Notice that this is just a surplus of workers. The difference is that the law keeps the wage from falling to fix it. Firms may respond by using more machines or by going out of business, while the workers who keep their jobs may work harder. In practice, the federal minimum wage affects very few people directly. In 2024, only about 1% of hourly workers earned the federal minimum wage or less.
+
+In the **High-Skilled Labor Market**, workers have more formal education through degrees, certificates, experience, and training. Their equilibrium wage is far above the minimum wage, so the minimum wage doesn't affect them directly.
+
+### Loanable Funds Market
+
+The **Loanable Funds Market** is the most important market in this book. Savers supply funds, borrowers demand funds, and the price is the interest rate. When interest rates are high, saving pays more, so people save more, and supply slopes upward. High interest rates also make borrowing more expensive, so people borrow less, and demand slopes downward.
+
+<figure><img src="/images/money-and-banking/money-and-markets/loanable-funds.svg" alt="Loanable funds market. The supply curve is savers and the demand curve is borrowers. They cross at the interest rate I star and the quantity Q star."></figure>
+
+Not all money is in this market. The money in your checking and savings accounts is, because your bank loans it out. The cash in your wallet isn't, because no one can borrow it while you are holding it.
+
+This market differs from the other two in three ways.
+
+1. **Almost everyone is in it.** If you have a bank account or a loan, you are in this market.
+2. **Most people are on both sides of it.** You might save through a bank account and bonds while borrowing through a credit card and a mortgage.
+3. **You are always in it.** You buy a hamburger once and leave the goods market. Your bank account is open 24/7, and your mortgage lasts until you pay it off.
+
+When this market works well, money moves from people who don't need it right now to people who do. Whether it works well is at the center of the biggest debate in macroeconomics, which starts in {% include money-and-banking/chapter page="classical-economics" title=true %}.
 
 ## Key Terms
 
-*Coming soon.*
-
-## Practice Problems
-
-*Coming soon.*
+{% include money-and-banking/key-terms/money-and-markets.md %}

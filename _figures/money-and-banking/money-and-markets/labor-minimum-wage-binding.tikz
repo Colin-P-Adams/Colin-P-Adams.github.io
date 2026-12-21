@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.01]
+\node[font=\bfseries] at (250,490) {Low-Skilled Labor};
+\draw[thick,->] (0,0) -- (0,500) node[above] {Wage (\$)};
+\draw[thick,->] (0,0) -- (500,0) node[right, align=left] {Quantity};
+% Demand and supply
+\draw[thick] (50,450) -- (450,50);
+\draw[thick] (50,50) -- (450,450);
+\filldraw[black] (250,250) circle (6pt);
+\draw[dashed, thick] (250,250) -- (250,0);
+\draw[dashed, thick] (250,250) -- (0,250);
+\node[left] at (0,250) {$P^*$};
+\node[below] at (250,0) {$Q^*$};
+\draw[thick] (0,350) -- (450,350);
+\node[left] at (0,350) {$MW$};
+\filldraw[black] (150,350) circle (6pt);
+\filldraw[black] (350,350) circle (6pt);
+\draw[dashed, thick] (150,350) -- (150,0);
+\draw[dashed, thick] (350,350) -- (350,0);
+\draw[thick, <->] (150,385) -- (350,385);
+\node[above] at (250,385) {Unemployment};
+\node[below] at (150,0) {$Q^D$};
+\node[below] at (350,0) {$Q^S$};
+\node[font=\bfseries, anchor=west] at (455,450) {S (Workers)};
+\node[font=\bfseries, anchor=west] at (455,50) {D (Firms)};
+\end{tikzpicture}

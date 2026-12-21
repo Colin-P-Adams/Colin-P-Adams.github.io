@@ -108,7 +108,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
   subsections). Hovering a section shows its subsections in a pop-out panel to the right of the box (left of it on
   screens under about 1,700px). On screens 1,400px and wider the middle column shifts right 1.5em.
 - **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III New Topics (12 Prediction
-  Markets). Written so far: 2 Classical Economics and 12 Prediction Markets; the rest say "coming soon" but already
+  Markets). Written so far: 1 Money and Markets (Origins of Money + Three
+  Key Markets from the notes; no practice problems, so no Practice Problems section), 2 Classical Economics and
+  12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
   navigation and Table of Contents).
 - **Figures:** `cd _figures/money-and-banking/<folder> && sh ../../build.sh ../../../images/money-and-banking/<chapter>`.
