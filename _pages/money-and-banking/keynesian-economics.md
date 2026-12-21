@@ -106,9 +106,32 @@ Counter-cyclical fiscal policy only works if the government saves during good ti
 - **Budget Surplus**: the government spends less than it collects in taxes. This is what pays for expansionary fiscal policy.
 - **Balanced Budget**: the government spends exactly what it collects in taxes.
 
-In practice, the US almost always runs a deficit, in good times and bad. As of 2027, the last surplus was in 2001. In 2026, the government spent $7.4 trillion but collected only $5.4 trillion, leaving a deficit of $2.0 trillion. It spent more on interest for its existing debt ($1.1 trillion) than on the military ($0.9 trillion).<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
+In practice, the US almost always runs a deficit, in good times and bad. As of 2027, the last surplus was in 2001.
 
-The reason is politics. A surplus requires higher taxes or fewer government benefits, and it is hard to win an election by promising either one.
+| Federal Budget | 2026 Amount |
+|:---|:---|
+| Total spending | $7.4 trillion |
+| Total revenue | $5.4 trillion |
+| Deficit | $2.0 trillion |
+| Social Security | $1.7 trillion |
+| Medicare and Medicaid | $1.8 trillion |
+| Net interest on debt | $1.1 trillion |
+| Military | $0.9 trillion |
+
+In 2026, the government spent more on interest for its existing debt than on the military.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
+
+| Year | Deficit |
+|:---|:---|
+| 2019 | $1.0 trillion |
+| 2020 | $3.1 trillion |
+| 2021 | $2.8 trillion |
+| 2022 | $1.4 trillion |
+| 2023 | $1.7 trillion |
+| 2024 | $1.8 trillion |
+| 2025 | $1.8 trillion |
+| 2026 | $2.0 trillion |
+
+The US rarely runs a surplus because of politics. A surplus requires higher taxes or fewer government benefits, and it is hard to win an election by promising either one.
 
 Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
 
@@ -137,7 +160,7 @@ We will come back to both views throughout this book. Next, we turn to the insti
 
 <ol class="footnotes-list">
 <li id="fn-1">By the end of January 2010, about $298 billion of the $787 billion package had been spent or given out as tax relief, according to the <a href="https://obamawhitehouse.archives.gov/node/8933">White House</a>. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
-<li id="fn-2">These are for fiscal year 2026, which ended on September 30, 2026, according to the <a href="https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf">Congressional Budget Office</a>. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-2">Years in both tables are fiscal years, which end on September 30. The 2026 numbers are from the <a href="https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf">Congressional Budget Office</a>. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms

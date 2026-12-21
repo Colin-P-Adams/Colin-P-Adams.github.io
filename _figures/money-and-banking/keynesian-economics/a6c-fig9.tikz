@@ -9,10 +9,10 @@
 \draw[thick] (50,405) -- (450,205);
 
 
-\draw[thick] (130,485) -- (450,325);
+\draw[thick] (130,445) -- (450,285);
 
 
-\draw[very thick, ->] (330,300) -- (410,300);
+\draw[very thick, ->] (330,305) -- (400,305);
 
 
 \filldraw[black] (300,280) circle (6pt);
@@ -28,7 +28,7 @@
 
 \node[font=\bfseries] at (320,470) {AS};
 \node[font=\bfseries] at (470,205) {AD};
-\node[font=\bfseries] at (470,325) {AD$'$};
+\node[font=\bfseries] at (470,285) {AD$'$};
 
 
 \node[left] at (0,280) {$CPI^*$};
