@@ -5,11 +5,11 @@ permalink: /money-and-banking/keynesian-economics/
 
 {% include money-and-banking/toc %}
 
-The second mainstream view of macroeconomics is **Keynesian Economics**, which says the government can fix the economy when it doesn't fix itself. John Maynard Keynes developed it in the 1930s, when the Great Depression had dragged on for years and the economy still wasn't fixing itself the way classical economists predicted. This chapter covers how Keynes viewed the economy, what he thought the government should do, and the problems with his approach.
+The second mainstream view of macroeconomics is **Keynesian Economics**, which says the government can fix the economy when it doesn't fix itself. John Maynard Keynes developed it in the 1930s, when the Great Depression had dragged on for years and the economy still wasn't fixing itself the way classical economists predicted.
 
 ## Model Setup
 
-Classical economists say the economy will fix itself in the long run. Keynes had a famous response: "In the long run we are all dead." People are suffering now, so we should help them now. For this reason, the Keynesian model has no long run. It has only two curves: aggregate supply and aggregate demand.
+Classical economists say the economy will fix itself in the long run. Keynes had an iconic response: "In the long run we are all dead." Keynes believed that we should prioritize helping people who are suffering now. For this reason, the Keynesian model has no long run. It has only two curves: aggregate supply and aggregate demand.
 
 ### Aggregate Supply
 
@@ -18,7 +18,6 @@ There is a single **Aggregate Supply (AS)** curve instead of separate short-run 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-aggregate-supply.svg" alt="Keynesian aggregate supply curve. AS is horizontal until output reaches Y N, then turns vertical."></figure>
 
 The AS curve has two parts.
-
 1. **The horizontal part** is where the unemployment rate is above 4.5%. The economy has idle resources, like unemployed workers and empty factories. Firms can hire those workers and produce more without raising prices.
 2. **The vertical part** is **Full Employment**, where the unemployment rate is at or below 4.5%. Everyone who can easily be put to work already is, so output can't increase any further. If people try to buy more, prices rise instead.
 
