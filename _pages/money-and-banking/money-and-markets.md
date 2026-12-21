@@ -85,7 +85,7 @@ In the **Low-Skilled Labor Market**, workers have limited formal education, typi
 
 <figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-not-binding.svg" alt="Low-skilled labor market with a minimum wage that does not bind. The minimum wage M W is below the equilibrium wage W star, so the market stays at the equilibrium quantity Q star."></figure>
 
-If the minimum wage is $18 instead, it binds. More people want to work, but firms want to hire fewer of them. In theory, the difference is unemployment.
+If the minimum wage is $18 instead, it binds. More people want to work, but firms want to hire fewer of them. The difference between the amount of people who want to work at $18 ($$Q^S$$) and the amount of people hired at a wage of $18 ($$Q^D$$) is unemployment.
 
 <figure><img src="/images/money-and-banking/money-and-markets/labor-minimum-wage-binding.svg" alt="Low-skilled labor market with a minimum wage that binds. The minimum wage M W is above the equilibrium wage W star. The quantity of labor demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled unemployment."></figure>
 
