@@ -120,7 +120,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Markets). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
   numbered sections, Origins of Money (only subsection: Functions of Money) and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics,
   3 Keynesian Economics (first draft finished Dec 21, 2026, reviewed by Colin; its figures are in
-  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`), and
+  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 7 Time Value of Money (first draft Dec 21, 2026, not yet reviewed by Colin; sections Future Value, Present Value,
+  Fisher Equation (subsection Inflation and Interest Rates), Risk; figures in `_figures/money-and-banking/time-value-of-money-chapter/`), and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
   navigation and Table of Contents).
@@ -196,6 +197,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Colin was given the LaTeX; until it is in Overleaf, rerunning `convert_problems.py` brings the error back.
 - Keynesian problems 3(c), 3(d) and 4(d) (Keynesian multiplier) were added on the website Dec 21, 2026. Colin was given the LaTeX;
   until it is in Overleaf, rerunning `convert_problems.py` drops them.
+- Time Value of Money problem graphs 9(a) and 10(a) were swapped on the website (Dec 21, 2026) to match the PDF; the TikZ files
+  had them backwards. Check the LaTeX master; if it has them backwards too, rerunning `convert_problems.py` swaps them back.
 - Write the remaining chapters (one at a time, from the lecture notes, following the rules above).
 - Possibly shorten Prediction Markets further (Polymarket dispute steps, legal background, hedging math).
 - Solve the heading + bold key term duplication.
