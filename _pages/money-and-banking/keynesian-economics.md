@@ -113,9 +113,13 @@ If banks know the government will bail them out when they fail, they will take m
 1. **Direct Crowding Out** is when the government does something a private business would have done. If the government builds a library, no one will open a private one. The government's spending replaces private spending instead of adding to it.
 2. **Indirect Crowding Out** happens through the loanable funds market. The government almost always borrows to pay for expansionary fiscal policy since it has already budgeted to spend every dollar it collects in taxes. Every dollar it borrows is a dollar that businesses and households can't, so the supply of funds left for them decreases.
 
-<figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime. Q dagger, to the left of Q prime, is where S prime meets the original interest rate I star."></figure>
+The graph below shows the loanable funds market for private borrowers only, meaning everyone except the government.
 
-The going interest rate rises, and private borrowing falls. At the original interest rate, the government's borrowing would take $$Q^* - Q^\dagger$$ away from private borrowers. But the higher interest rate leads people to save more ($$Q' - Q^\dagger$$), so private borrowing only falls by $$Q^* - Q'$$, which is less than the amount the government borrows.
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market for private borrowers only. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime. Q dagger, to the left of Q prime, is where S prime meets the original interest rate I star."></figure>
+
+The going interest rate rises, and private borrowing falls from $$Q^*$$ to $$Q'$$. At the original interest rate, the government's borrowing would take $$Q^* - Q^\dagger$$ away from private borrowers. But the higher interest rate leads people to save more ($$Q' - Q^\dagger$$), so private borrowing only falls by $$Q^* - Q'$$, which is less than the amount the government borrows.
+
+This means total borrowing increases, even though $$Q'$$ is less than $$Q^*$$. The graph leaves out the government's borrowing. Once we add it back in, total borrowing is higher than before by $$Q' - Q^\dagger$$, the extra saving.
 
 Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create, which makes the multiplier smaller than previously shown.
 

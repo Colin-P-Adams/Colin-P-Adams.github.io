@@ -1,6 +1,7 @@
 \begin{tikzpicture}[scale=0.01]
+\node[font=\bfseries, yshift=8pt] at (250,570) {Loanable Funds for Private Borrowers};
 \draw[thick,->] (0,0) -- (0,500) node[above] {Interest Rate (\%)};
-\draw[thick,->] (0,0) -- (500,0) node[right] {Quantity (\$)};
+\draw[thick,->] (0,0) -- (500,0) node[right] {Private Borrowing (\$)};
 \draw[thick] (50,50) -- (450,450);
 \draw[thick] (30,150) -- (350,470);
 \draw[thick] (50,450) -- (450,50);
