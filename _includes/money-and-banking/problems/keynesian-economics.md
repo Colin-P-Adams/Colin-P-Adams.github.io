@@ -71,7 +71,7 @@ The vertical portion represents when the economy is at full employment. Thus out
    &= \$160 \text{ billion}
    \end{aligned}
    $$
-4. The government would need to spend less than $160 billion. Tax cuts leave people with more money to spend, which closes part of the gap. The $160 billion is the most the government needs to spend.
+4. The government would need to spend less than $160 billion. Tax cuts leave people with more money to spend, which closes part of the gap.
 {: .parts}
 
 </div>
