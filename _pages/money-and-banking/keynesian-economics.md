@@ -5,11 +5,136 @@ permalink: /money-and-banking/keynesian-economics/
 
 {% include money-and-banking/toc %}
 
-*This chapter is coming soon.*
+The second mainstream view of macroeconomics is **Keynesian Economics**, which says the government can fix the economy when it doesn't fix itself. John Maynard Keynes developed it in the 1930s, when the Great Depression had dragged on for years and the economy still wasn't fixing itself the way classical economists predicted. This chapter covers how Keynes viewed the economy, what he thought the government should do, and the problems with his approach.
+
+## Aggregate Supply
+
+Classical economists say the economy will fix itself in the long run. Keynes had a famous response: "In the long run we are all dead." People are suffering now, so we should help them now. For this reason, the Keynesian model has no long run. It has only two curves. Aggregate demand is the same as it was in {% include money-and-banking/chapter page="classical-economics" %}, and there is a single **Aggregate Supply (AS)** curve instead of separate short-run and long-run curves.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-aggregate-supply.svg" alt="Keynesian aggregate supply curve. AS is horizontal until output reaches Y N, then turns vertical."></figure>
+
+The AS curve has two parts.
+
+1. **The horizontal part** is where the unemployment rate is above 4.5%. The economy has idle resources, like unemployed workers and empty factories. Firms can hire those workers and produce more without raising prices.
+2. **The vertical part** is **Full Employment**, where the unemployment rate is at or below 4.5%. Everyone who can easily be put to work already is, so output can't increase any further. If people try to buy more, prices rise instead.
+
+There is no such thing as an inflationary gap here, because output can never go past $$Y^N$$. To Keynes, the economy can never be doing too well. That leaves only two scenarios: a recessionary gap and full employment.
+
+## Recessionary Gaps
+
+In a recessionary gap, AD crosses the horizontal part of AS. Output is below full employment ($$Y^* < Y^N$$).
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap.svg" alt="Keynesian recessionary gap. AD crosses the horizontal part of AS at CPI star and Y star, to the left of Y N."></figure>
+
+Imagine a mostly empty restaurant when a bus full of people pulls up. The cooks and servers were standing around, and most of the tables were open. The restaurant serves everyone, and it doesn't need to raise its prices to do so. An economy in a recessionary gap works the same way. It has room to produce more, but not enough people are buying.
+
+Classical economists would do nothing and wait for wages to fall. Keynes says to bring in the bus. The government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
+
+1. **Cut taxes.** People keep more of their income, so they have more to spend.
+2. **Raise government spending.** When the government builds a road, it buys materials and pays workers, who then spend that money elsewhere.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap-fix.svg" alt="Fixing a recessionary gap with expansionary fiscal policy. AD shifts right to AD prime, and output rises from Y star to Y prime, which equals Y N. CPI does not change."></figure>
+
+AD shifts right until the economy reaches full employment ($$Y' = Y^N$$). Output increases, and prices stay the same.
+
+Compare this to the classical fix, where SRAS shifts right on its own because wages fall. Keynesian economics shifts demand instead of supply, and the government causes the shift.
+
+## Full Employment
+
+At full employment, AD crosses the vertical part of AS.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-full-employment.svg" alt="Full employment. AD crosses the vertical part of AS, so output Y star equals Y N and the price level is CPI star, above the horizontal part of AS."></figure>
+
+Now imagine the bus pulls up to a full restaurant. Every table is taken and there is a line out the door. The restaurant can't serve more people, but it can raise its prices and still fill every seat.
+
+Keynes doesn't think full employment needs to be fixed, but he doesn't think the government should do nothing either. This is the time for **Contractionary Fiscal Policy**, which decreases aggregate demand by raising taxes and cutting government spending.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-contractionary-policy.svg" alt="Contractionary fiscal policy at full employment. AD shifts left to AD prime along the vertical part of AS. CPI falls from CPI star to CPI prime while output stays at Y N."></figure>
+
+Prices come back down, and the economy stays at full employment. The government also ends up with extra money, which is the main point. It can use this money to pay for expansionary fiscal policy during the next recessionary gap.
+
+Together, these two policies make up **Counter-Cyclical Fiscal Policy**, where the government pushes against whatever the economy is doing. It spends more in bad times to help people now, and it saves in good times to pay for it.
+
+## Criticisms
+
+Keynesian economics sounds simple, but expansionary fiscal policy has five problems.
+
+### Overcooked Economy
+
+The government doesn't know exactly how much to increase AD. If it does too much, or if the economy is already at full employment, AD shifts along the vertical part of AS. Output can't increase, so the only result is higher prices. This is an overcooked economy: inflation with no benefit.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-overcooked-economy.svg" alt="An overcooked economy. AD shifts right to AD prime along the vertical part of AS. Output stays at Y N while CPI rises from CPI star to CPI prime."></figure>
+
+### Perverse Incentives
+
+If banks know the government will bail them out when they fail, they will take more risk. If a risky loan works out, the bank keeps the profit. If it doesn't, taxpayers cover the loss. This is an example of **Moral Hazard**, where someone acts differently because other people will pay for the consequences. Bailing out banks during the Great Recession may have helped the economy at the time, but it also taught banks that they could be rescued again.
+
+### Crowding Out
+
+**Crowding Out** is when government spending or borrowing hurts private businesses. It happens in two ways.
+
+1. **Direct Crowding Out** is when the government does something a private business would have done. If the government builds a library, no one will open a private one. The government's spending replaces private spending instead of adding to it.
+2. **Indirect Crowding Out** happens through the loanable funds market. The government usually borrows to pay for expansionary fiscal policy. Every dollar it borrows is a dollar that businesses and households can't, so the supply of funds left for them decreases.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-indirect-crowding-out.svg" alt="Indirect crowding out in the loanable funds market. The supply of funds available to private borrowers shifts left from S to S prime. The interest rate rises from I star to I prime and the quantity falls from Q star to Q prime."></figure>
+
+The interest rate rises, and private borrowing falls. Some people don't buy a house or start a business because the loan is now too expensive. This cancels out part of the increase in AD the government was trying to create.
+
+### Time Lags
+
+Fiscal policy is slow. There are three lags between the start of a recession and when the policy helps.
+
+1. **Recognition Lag**: it takes about 6 months to realize a recession is happening, since economic data comes out after the fact.
+2. **Legislative Lag**: it takes about 6 months for Congress to write, negotiate, and pass a bill.
+3. **Implementation Lag**: once the bill is signed, it takes time to hand out the money and start the programs.
+
+The Great Recession is a good example. It began in December 2007, but the American Recovery and Reinvestment Act wasn't signed until February 2009, 14 months later. The recession ended in June 2009, and most of the money still hadn't gone out by the start of 2010.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup> Unemployment was still high, so the money may have helped. But if the lags are long enough, the policy arrives after the economy has fixed itself, and the result is an overcooked economy.
+
+### Debt
+
+Counter-cyclical fiscal policy only works if the government saves during good times. There are three possibilities for its budget.
+
+- **Budget Deficit**: the government spends more than it collects in taxes, and it borrows the difference.
+- **Budget Surplus**: the government spends less than it collects in taxes. This is what pays for expansionary fiscal policy.
+- **Balanced Budget**: the government spends exactly what it collects in taxes.
+
+In practice, the US almost always runs a deficit, in good times and bad. As of 2027, the last surplus was in 2001. In 2026, the government spent $7.4 trillion but collected only $5.4 trillion, leaving a deficit of $2.0 trillion. It spent more on interest for its existing debt ($1.1 trillion) than on the military ($0.9 trillion).<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
+
+The reason is politics. A surplus requires higher taxes or fewer government benefits, and it is hard to win an election by promising either one.
+
+Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
+
+1. People earn and spend less, so the government collects less in taxes.
+2. To keep the budget balanced, the government has to cut spending.
+3. Less government spending decreases AD again, so tax revenue falls again, and the cycle repeats.
+
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-balanced-budget.svg" alt="A balanced budget during a recessionary gap. AD shifts left to AD prime along the horizontal part of AS, so output falls from Y star to Y prime, even further below Y N."></figure>
+
+The same thing happens in reverse at full employment. If AD increases, tax revenue increases, so the government spends more, which increases AD again. Output can't increase, so a balanced budget only creates inflation. A balanced budget is the opposite of counter-cyclical fiscal policy: it pushes the economy further in whatever direction it is already going.
+
+## Classical vs Keynesian Economics
+
+So who is right? Neither is correct all the time. Every recession is different, and if we knew exactly what to do, we would just do it.
+
+The biggest factor is whether Say's Law holds.
+
+- **If financial markets work well**, the money people save is loaned out and spent. Production equals consumption, the economy fixes itself, and classical economics is valid. The government doesn't need to step in.
+- **If financial markets work poorly**, some of the money people save is never spent. The economy doesn't fix itself, and Keynesian economics is valid. The government needs to step in.
+
+Everything in macroeconomics hinges on financial markets, and financial markets depend on trust. This gives the government a second role. If people don't trust the government or the banks, they won't save in the financial markets, and those markets will work poorly. A government that damages that trust will have to step in more often, which gives it more chances to make mistakes and damage trust again.
+
+We will come back to both views throughout this book. Next, we turn to the institution created to keep people's trust in banks, in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true %}.
+
+## Footnotes
+
+<ol class="footnotes-list">
+<li id="fn-1">By the end of January 2010, about $298 billion of the $787 billion package had been spent or given out as tax relief, according to the <a href="https://obamawhitehouse.archives.gov/node/8933">White House</a>. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-2">These are for fiscal year 2026, which ended on September 30, 2026, according to the <a href="https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf">Congressional Budget Office</a>. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+</ol>
 
 ## Key Terms
 
-*Coming soon.*
+{% include money-and-banking/key-terms/keynesian-economics.md %}
 
 ## Practice Problems
 
