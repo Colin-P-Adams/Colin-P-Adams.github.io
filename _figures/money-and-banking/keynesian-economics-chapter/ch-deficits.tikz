@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.01]
+\draw[thick] (60,0) -- (60,520);
+\draw[thick] (60,0) -- (540,0);
+\draw[very thin, gray!40] (60,90) -- (540,90);
+\node[left] at (60,90) {\$0};
+\draw[very thin, gray!40] (60,220) -- (540,220);
+\node[left] at (60,220) {\$1};
+\draw[very thin, gray!40] (60,350) -- (540,350);
+\node[left] at (60,350) {\$2};
+\draw[very thin, gray!40] (60,480) -- (540,480);
+\node[left] at (60,480) {\$3};
+\draw[thick, dashed] (60,90) -- (540,90);
+\draw[thick] (60,0) -- (60,-12) node[below] {2000};
+\draw[thick] (150,0) -- (150,-12) node[below] {2005};
+\draw[thick] (240,0) -- (240,-12) node[below] {2010};
+\draw[thick] (330,0) -- (330,-12) node[below] {2015};
+\draw[thick] (420,0) -- (420,-12) node[below] {2020};
+\draw[thick] (510,0) -- (510,-12) node[below] {2025};
+\draw[very thick] (60,59) -- (78,73) -- (96,111) -- (114,139) -- (132,144) -- (150,131) -- (168,122) -- (186,111) -- (204,150) -- (222,274) -- (240,258) -- (258,259) -- (276,230) -- (294,178) -- (312,153) -- (330,147) -- (348,166) -- (366,177) -- (384,191) -- (402,218) -- (420,497) -- (438,450) -- (456,269) -- (474,310) -- (492,328) -- (510,321) -- (528,349);
+\node[anchor=west, font=\small] at (130,60) {Below \$0 = surplus};
+\node[rotate=90] at (-55,260) {Deficit (\$ trillions)};
+\node at (300,-85) {Fiscal Year};
+\end{tikzpicture}

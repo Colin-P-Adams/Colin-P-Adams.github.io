@@ -153,21 +153,10 @@ In practice, the US almost always runs a deficit, in good times and bad. As of 2
 | Net interest on debt | $1.1 trillion |
 | Military | $0.9 trillion |
 | Other spending | $1.9 trillion |
-{: .narrow}
 
 In 2026, the government spent more on interest for its existing debt than on the military.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
 
-| Year | Deficit |
-|:---|:---|
-| 2019 | $1.0 trillion |
-| 2020 | $3.1 trillion |
-| 2021 | $2.8 trillion |
-| 2022 | $1.4 trillion |
-| 2023 | $1.7 trillion |
-| 2024 | $1.8 trillion |
-| 2025 | $1.8 trillion |
-| 2026 | $2.0 trillion |
-{: .narrow}
+<figure><img src="/images/money-and-banking/keynesian-economics/ch-deficits.svg" alt="Line graph of the federal budget deficit each fiscal year from 2000 to 2026. The government ran surpluses in 2000 and 2001, shown below zero. Deficits then grew to about $0.4 trillion by 2004, jumped to $1.4 trillion in 2009, fell to about $0.4 trillion by 2015, peaked at $3.1 trillion in 2020, and were about $2.0 trillion in 2026."></figure>
 
 Why not require a balanced budget every year? Because it makes recessionary gaps even worse. Suppose AD decreases and the economy enters a recessionary gap.
 
@@ -196,7 +185,7 @@ We will come back to both views throughout this book. Next, we turn to the insti
 
 <ol class="footnotes-list">
 <li id="fn-1">By the end of January 2010, about $298 billion of the $787 billion package had been spent or given out as tax relief, according to the <a href="https://obamawhitehouse.archives.gov/node/8933">White House</a>. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
-<li id="fn-2">Years in both tables are fiscal years, which end on September 30. The 2026 numbers are from the <a href="https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf">Congressional Budget Office</a>. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-2">Years in the table and the graph are fiscal years, which end on September 30. The 2026 budget numbers are from the <a href="https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf">Congressional Budget Office</a>, and the yearly deficits are from <a href="https://fred.stlouisfed.org/series/FYFSD">FRED</a>. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms

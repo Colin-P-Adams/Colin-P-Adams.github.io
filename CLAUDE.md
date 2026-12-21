@@ -185,9 +185,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 ## Yearly updates
 
-- **Keynesian Economics, Debt section:** Colin keeps the two budget tables and updates them each year. Final numbers come out in
+- **Keynesian Economics, Debt section:** Colin keeps the budget table (full text width) and the deficit line graph (`ch-deficits.tikz`, data from FRED series FYFSD) and updates both each year. Final numbers come out in
   early November in CBO's "Monthly Budget Review: Summary for Fiscal Year". "Other" is total spending minus the
-  listed categories. Update both tables, footnote 2 and its link, and
+  listed categories. Update the table, add the new year to the graph, update footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
 
 ## Still to do
