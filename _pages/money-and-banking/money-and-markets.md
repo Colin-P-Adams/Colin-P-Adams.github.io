@@ -9,16 +9,12 @@ We use money every day without asking where it came from or why anyone accepts i
 
 ## Origins of Money
 
-### Trading Without Money
-
 Suppose I want a haircut, but money doesn't exist. I have to find a barber, and then I have to offer something the barber wants in return. I teach economics, so I need a barber who happens to want an economics lesson. The trade only happens with a **Double Coincidence of Wants**, where each of us wants what the other has. If the barber wants bread instead, I have to find a baker who wants an economics lesson, trade for bread, and then go back to the barber.
 
 Trading this way creates two problems.
 
 1. **Everyone wastes time.** Getting one thing you want can take a long chain of separate trades.
 2. **Everyone produces the same things.** The safest goods to make are the ones most people want, since those are the easiest to trade. Few people specialize in anything else, so there is little variety and little improvement over time.
-
-### First Forms of Money
 
 People solved this by accepting certain goods as money. Even if I don't want the good myself, I will accept it because I know everyone else will too. Many goods have played this role.
 
@@ -29,17 +25,13 @@ People solved this by accepting certain goods as money. Even if I don't want the
 - **Giant stones** were used on the Pacific island of Yap. The largest were too heavy to move, so they stayed put and everyone simply remembered who owned them. According to local tradition, one sank to the bottom of the ocean and was still used as money, since everyone agreed on who owned it.
 - **Cigarettes** have been used in prisons. Even people who don't smoke accept them, since they can trade them to someone else.
 
-### Goldsmiths and the First Banks
-
-Gold has a problem: if you own a lot of it, you might get robbed. Goldsmiths already had strong vaults and guards, so people began leaving their gold with them. The goldsmith gave each person an IOU, which could be traded back for the gold at any time. People soon began paying each other with the IOUs, since paper is much easier to carry than gold.
+Gold coins came with a problem: if you owned a lot of them, you might get robbed. Goldsmiths already had strong vaults and guards, so people began leaving their gold with them. The goldsmith gave each person an IOU, which could be traded back for the gold at any time. People soon began paying each other with the IOUs, since paper is much easier to carry than gold.
 
 As long as people trusted the IOUs, few of them came back for their gold. Goldsmiths noticed, and they began writing IOUs for gold that no one had deposited. Suppose a goldsmith holds 1,000 ounces of gold but has written IOUs for 4,000 ounces. People can now spend 4,000 ounces worth of IOUs, even though only 1,000 ounces of gold exist in the vault. The goldsmith created the other 3,000 out of thin air.
 
 This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}.
 
-### Commodity Money and Fiat Money
-
-Grain, cacao beans, tea bricks, and gold coins are all **Commodity Money**, since the money is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
+Early forms of money like grain, tea bricks, and gold coins are all **Commodity Money**, since the money is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
 
 For most of its history, the US used commodity money. A dollar could be traded for gold or silver. This ended in steps: people could no longer trade dollars for gold after 1933 or for silver after 1968. Today the US uses **Fiat Money**. A $20 bill is just paper, and it has value because the government backs it and people trust that others will accept it.
 
