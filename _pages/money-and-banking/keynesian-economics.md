@@ -34,10 +34,11 @@ Aggregate demand (AD) is the same as it was in {% include money-and-banking/chap
 
 ## Recessionary Gaps
 
-In a recessionary gap, output is below full employment ($$Y^* < Y^N$$). 
+In a recessionary gap, output is below full employment ($$Y^* < Y^N$$).
+
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap.svg" alt="Keynesian recessionary gap. AD crosses the horizontal part of AS at CPI star and Y star, to the left of Y N."></figure>
 
-Classical economists would do nothing and wait for wages to fall. Keynes would say people are suffering and the economy may not fix itself and the government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
+Classical economists would do nothing and wait for wages to fall. Keynes would say that people are suffering now and the economy may not fix itself, so the government should use **Expansionary Fiscal Policy**, which increases aggregate demand in two ways.
 
 1. **Cut taxes.** People keep more of their income, so they have more to spend.
 2. **Raise government spending.** When the government builds a road, it buys materials and pays workers, who then spend that money elsewhere.
@@ -53,8 +54,6 @@ Compare this to the classical fix, where SRAS shifts right on its own because wa
 At full employment, the economy is producing as much as it can ($$Y^* = Y^N$$).
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-full-employment.svg" alt="Full employment. AD crosses the vertical part of AS, so output Y star equals Y N and the price level is CPI star, above the horizontal part of AS."></figure>
-
-Now imagine the bus pulls up to a full restaurant. Every table is taken and there is a line out the door. The restaurant can't serve more people, but it can raise its prices and still fill every seat.
 
 Keynes doesn't think full employment needs to be fixed, but he doesn't think the government should do nothing either. This is the time for **Contractionary Fiscal Policy**, which decreases aggregate demand by raising taxes and cutting government spending.
 
