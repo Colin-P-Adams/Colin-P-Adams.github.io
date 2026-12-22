@@ -89,7 +89,7 @@ Destroying the money decreases the money supply and leaves banks with fewer exce
 
 Open market sales have a limit that purchases don't: the Fed can only sell what it has already bought.
 
-**Raising the required reserve rate.** This does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate years in advance, so banks have time to build up their reserves.
+**Raising the required reserve rate.** This does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most other banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate many months or years in advance, so banks have time to build up their reserves.
 
 **Raising the interest on reserves above the federal funds rate.** This affects the money supply in two ways.
 
