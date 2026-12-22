@@ -53,7 +53,7 @@ If all consumer lending suddenly became much more profitable, the shifts could b
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-increase.svg" alt="Increasing the money supply in the federal funds market. S shifts right to S prime and D shifts left to D prime. The federal funds rate falls from FFR star to FFR prime, still above the interest on reserves, and the quantity stays at Q star."></figure>
 
-**Lowering the discount rate below the federal funds rate.** The ceiling now binds, so the federal funds rate falls to the new discount rate. Banks want to borrow more than other banks want to lend ($$Q^D > Q^S$$), and the rest is borrowed from the Fed.
+**Lowering the discount rate below the federal funds rate.** The ceiling now binds, so the federal funds rate falls to the new discount rate and we are in a surplus. Banks want to borrow more than other banks want to lend ($$Q^D > Q^S$$), and the rest is borrowed from the Fed.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-lower-dr.svg" alt="Lowering the discount rate below the federal funds rate. The new discount rate DR prime is below FFR star, so the federal funds rate falls to DR prime. At that rate, quantity supplied Q S is less than quantity demanded Q D."></figure>
 
@@ -61,28 +61,28 @@ Either way, a lower federal funds rate makes banks lend more aggressively, and t
 
 ## Decreasing the Money Supply
 
-**Open market sales.** Suppose the discount rate is 6%, the federal funds rate is 4%, and the interest on reserves is 2%. The Fed sells bonds, and banks are left with fewer excess reserves. Banks lend less to other banks, so supply decreases. Banks that are now short of reserves need to borrow more, so demand increases. The federal funds rate rises, here from 4% to 5%. If the shifts are big enough, it rises all the way to the discount rate.
+**Open market sales.** Suppose the discount rate is 6%, the federal funds rate is 4%, and the interest on reserves is 2%. The Fed sells bonds, and banks are left with fewer excess reserves. Banks lend less to other banks, so supply decreases. Banks that are now short of reserves need to borrow more, so demand increases. The federal funds rate rises, here from 4% to 5%. If the shifts are big enough, it rises all the way to the discount rate and we have another shortage.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-decrease.svg" alt="Open market sales in the federal funds market. S shifts left to S prime and D shifts right to D prime. The federal funds rate rises from 4 percent to 5 percent, below the 6 percent discount rate and above the 2 percent interest on reserves."></figure>
 
-**Raising the interest on reserves above the federal funds rate.** The floor now binds, so the federal funds rate rises to the new interest on reserves. Banks want to lend more than other banks want to borrow ($$Q^S > Q^D$$), and the rest is kept at the Fed.
+**Raising the interest on reserves above the federal funds rate.** The floor now binds, so the federal funds rate rises to the new interest on reserves and we are in a shortage. Banks want to lend more than other banks want to borrow ($$Q^S > Q^D$$), and the rest is kept at the Fed.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-raise-ior.svg" alt="Raising the interest on reserves above the federal funds rate. The new interest on reserves IOR prime is above FFR star, so the federal funds rate rises to IOR prime. At that rate, quantity demanded Q D is less than quantity supplied Q S."></figure>
 
-Either way, a higher federal funds rate makes banks skittish, and the money supply decreases a lot.
+Either way, a higher federal funds rate makes banks skittish, and the money supply decreases a lot as they make fewer loans.
 
 ## Federal Funds Rate Drives All Rates
 
 Lending to another bank overnight is almost risk-free, and the money comes back right away. Lending to a customer is different. It comes with three kinds of risk.
 
-1. **Inflation Risk** is the risk that the inflation rate changes. If inflation rises, the money the bank gets back is worth less than expected. Banks prefer steady inflation.
+1. **Inflation Risk** is the risk that the inflation rate changes. If inflation rises, the money the bank gets back is worth less than expected. Banks prefer steady, predictable inflation.
 2. **Interest Rate Risk** is the risk that interest rates change. Suppose a bank gives you a 30-year mortgage at 3%, and then rates rise to 6%. The bank is stuck earning 3% for 30 years when it could be earning 6%. If rates fall instead, you can refinance at the lower rate, and the bank loses its good deal.
 3. **Default Risk** is the risk that the borrower doesn't pay back the full loan plus interest. It grows with the length of the loan, since the next 30 years are much less certain than the next 5.
 
 Banks will never lend to you at the federal funds rate. They charge extra for the risk and for waiting to be paid back.
 
 - The **Risk Premium** is extra interest that covers inflation risk, interest rate risk and default risk.
-- The **Liquidity Premium** is extra interest for waiting to be paid back. A car loan lasts a few years, but a mortgage can last 30.
+- The **Liquidity Premium** is extra interest for waiting to be paid back. A car loan lasts a few years and a mortgage can last 30, so a mortgage has a higher liquidity premium than a car loan.
 
 Suppose the federal funds rate is 4%, the risk premium on a mortgage is 2.5%, and the liquidity premium is 1%.
 
