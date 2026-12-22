@@ -86,7 +86,7 @@ $$
 \text{Bond Price} = \frac{\$5{,}000}{1.07^4} = \$3{,}814.48
 $$
 
-The price fell, even though the bond is 2 years closer to maturity, because the interest rate rose. The price the buyer originally paid doesn't matter. If the interest rate had stayed at 4% instead, the price would have risen.
+The price fell, even though the bond is 2 years closer to maturity, because the interest rate rose. The price the buyer originally paid is irrelevant to the current price. If the interest rate had stayed at 4% instead, the price would have risen.
 
 $$
 \text{Bond Price} = \frac{\$5{,}000}{1.04^4} = \$4{,}274.02
