@@ -70,10 +70,10 @@ Banks suddenly have excess reserves without any new money. As with open market p
 | | Before | After |
 |:---|:---|:---|
 | Discount rate | 6% | 3% |
-| Federal funds rate | 4% | 3% or lower |
+| Federal funds rate | 4% | Less than 3% |
 {: .narrow}
 
-Before, the bank borrows from other banks at 4%. After the Fed lowers the discount rate to 3%, no bank will pay another bank more than 3%, since the discount rate is a ceiling on the federal funds rate. The federal funds rate falls, banks lend more aggressively, and the money supply increases a lot. In practice, banks seldom borrow from the Fed, since other banks are willing to lend to them for less than the Fed charges.
+Before, the bank borrows from other banks at 4%. After the Fed lowers the discount rate to 3%, no bank will pay another bank more than 3%, since the discount rate is a ceiling on the federal funds rate. The federal funds rate is now less than 3%, banks lend more aggressively, and the money supply increases a lot. In practice, banks seldom borrow from the Fed, since other banks are willing to lend to them for less than the Fed charges.
 
 Lowering the discount rate only works if it goes below the federal funds rate. If it falls from 6% to 5% while the federal funds rate is 4%, nothing changes. The ceiling doesn't bind, just as a legal limit of $100 on a movie ticket that costs $15 doesn't change anything.
 
