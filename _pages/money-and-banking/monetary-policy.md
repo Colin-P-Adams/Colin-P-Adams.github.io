@@ -49,7 +49,7 @@ The Fed has three ways to increase the money supply. Each one lowers the federal
 
 The new money increases the money supply and gives banks excess reserves. With excess reserves, banks are more willing to lend to each other, so the federal funds rate falls. Banks now face a lower penalty for running short of reserves, so they lend more aggressively, which increases the money supply even more.
 
-**Lowering the required reserve rate.** Suppose the Fed lowers the required reserve rate from 10% to 4%, and there is $200,000 in currency.
+**Lowering the required reserve rate.** From 1992 to 2020, the required reserve rate was 10%. In 2020, in response to COVID, the Fed lowered it to 0%, which had never happened before. As of 2027, it is still 0%. Suppose the Fed lowers the required reserve rate from 10% to 4%, and there is $200,000 in currency.
 
 $$
 \text{Money Multiplier} = \frac{1}{0.04} = 25 > 10
@@ -89,7 +89,7 @@ Destroying the money decreases the money supply and leaves banks with fewer exce
 
 Open market sales have a limit that purchases don't: the Fed can only sell what it has already bought.
 
-**Raising the required reserve rate.** This does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most other banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate many months or years in advance, so banks have time to build up their reserves.
+**Raising the required reserve rate.** This does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most other banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate many months or years in advance, so banks have time to build up their reserves. Because of this, it is easier and quicker for the Fed to increase the money supply than to decrease it.
 
 **Raising the interest on reserves above the federal funds rate.** This affects the money supply in two ways.
 
@@ -103,7 +103,7 @@ The second effect is much bigger, so the money supply decreases.
 | Tool | Increase the Money Supply | Decrease the Money Supply |
 |:---|:---|:---|
 | Open market operations | Buy bonds | Sell bonds, but only what the Fed owns |
-| Required reserve rate | Lower it | Raise it, announced years in advance |
+| Required reserve rate | Lower it | Raise it, announced months or years in advance |
 | Discount rate | Lower it below the FFR | Doesn't work |
 | Interest on reserves | Doesn't work | Raise it above the FFR |
 | Federal funds rate | Target a lower rate | Target a higher rate |
