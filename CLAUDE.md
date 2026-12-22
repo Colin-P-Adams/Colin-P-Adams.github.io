@@ -199,7 +199,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 - **Money and the Federal Reserve graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites
   `ch-money-supply.tikz` (M1, M2) and `ch-rates.tikz` (unemployment, CPI inflation, 30-year mortgage); then rebuild the figures
-  and update the "as of" months in footnotes 2 and 4 and the M1/M2 totals in the text.
+  and update the "as of" month in footnote 2 and the M1/M2 totals in the text. `ch-rates.svg` (built into the same images folder) is
+  for the Monetary Policy chapter, where Colin wants it (with a FRED source footnote); it is not used in Chapter 4.
 
 ## Still to do
 

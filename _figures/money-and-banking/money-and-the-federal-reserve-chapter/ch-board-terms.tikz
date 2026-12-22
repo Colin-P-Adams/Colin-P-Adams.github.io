@@ -1,4 +1,4 @@
-\begin{tikzpicture}[xscale=0.018, yscale=0.01]
+\begin{tikzpicture}[xscale=0.026, yscale=0.012]
 \draw[thick] (80,0) -- (532,0);
 \draw[thick] (80,0) -- (80,-10);
 \node[below] at (80,-10) {2026};
