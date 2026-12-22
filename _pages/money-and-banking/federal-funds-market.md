@@ -53,7 +53,7 @@ If all consumer lending suddenly became much more profitable, the shifts could b
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-increase.svg" alt="Increasing the money supply in the federal funds market. S shifts right to S prime and D shifts left to D prime. The federal funds rate falls from FFR star to FFR prime, still above the interest on reserves, and the quantity stays at Q star."></figure>
 
-**Lowering the discount rate below the federal funds rate.** The ceiling now binds, so the federal funds rate falls to the new discount rate and we are in a surplus. Banks want to borrow more than other banks want to lend ($$Q^D > Q^S$$), and the rest is borrowed from the Fed.
+**Lowering the discount rate below the federal funds rate.** The ceiling now binds, so the federal funds rate falls to the new discount rate and we are in a shortage. Banks want to borrow more than other banks want to lend ($$Q^D > Q^S$$), and the rest is borrowed from the Fed.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-lower-dr.svg" alt="Lowering the discount rate below the federal funds rate. The new discount rate DR prime is below FFR star, so the federal funds rate falls to DR prime. At that rate, quantity supplied Q S is less than quantity demanded Q D."></figure>
 
@@ -65,7 +65,7 @@ Either way, a lower federal funds rate makes banks lend more aggressively, and t
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-decrease.svg" alt="Open market sales in the federal funds market. S shifts left to S prime and D shifts right to D prime. The federal funds rate rises from 4 percent to 5 percent, below the 6 percent discount rate and above the 2 percent interest on reserves."></figure>
 
-**Raising the interest on reserves above the federal funds rate.** The floor now binds, so the federal funds rate rises to the new interest on reserves and we are in a shortage. Banks want to lend more than other banks want to borrow ($$Q^S > Q^D$$), and the rest is kept at the Fed.
+**Raising the interest on reserves above the federal funds rate.** The floor now binds, so the federal funds rate rises to the new interest on reserves and we are in a surplus. Banks want to lend more than other banks want to borrow ($$Q^S > Q^D$$), and the rest is kept at the Fed.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-raise-ior.svg" alt="Raising the interest on reserves above the federal funds rate. The new interest on reserves IOR prime is above FFR star, so the federal funds rate rises to IOR prime. At that rate, quantity demanded Q D is less than quantity supplied Q S."></figure>
 
