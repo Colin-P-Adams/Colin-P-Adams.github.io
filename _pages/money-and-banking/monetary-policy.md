@@ -9,21 +9,15 @@ Monetary policy can do the same job as fiscal policy without Congress passing a 
 
 ## Goal of Monetary Policy
 
-**Monetary Policy**, adjusting the money supply to speed up or slow down the economy, has the same goal as counter-cyclical fiscal policy from {% include money-and-banking/chapter page="keynesian-economics" %}: make the bad times better and the good times a little less good. People are risk averse, so they are happier when the economy grows steadily than when it swings between booms and busts. Like fiscal policy, monetary policy doesn't wait for the economy to fix itself. It takes the Keynesian view that the Fed should step in.
+**Monetary Policy**, adjusting the money supply to speed up or slow down the economy, has the same goal as counter-cyclical fiscal policy from {% include money-and-banking/chapter page="keynesian-economics" %}: make the bad times better at the expense of making the good times a little less good. People are risk averse, so they are happier when the economy grows steadily than when it swings between booms and busts. Like fiscal policy, monetary policy doesn't wait for the economy to fix itself. It takes the Keynesian view that the Fed should step in.
 
-**In a recessionary gap**, the Fed increases the money supply.
-
-- People have more money, on average, so they spend more on things like cars and houses, and more businesses start or stay open.
-- Interest rates fall, so borrowing is cheaper. People borrow more to spend and to start businesses.
+In a recessionary gap, the Fed chooses to increase the money supply resulting in people having more money, on average. Thus they spend more on things like cars and houses, and more businesses start or stay open. Additionally, interest rates fall, so borrowing is cheaper. People borrow more to spend and to start businesses.
 
 Both increase aggregate demand, which moves the economy toward full employment.
 
 <figure><img src="/images/money-and-banking/keynesian-economics/ch-recessionary-gap-fix.svg" alt="Increasing the money supply in a recessionary gap. AD shifts right to AD prime, and output rises from Y star to Y prime, which equals Y N. CPI does not change."></figure>
 
-**At full employment**, the Fed decreases the money supply.
-
-- People have less money, on average, so they spend less and fewer businesses open.
-- Interest rates rise, so borrowing is more expensive. People borrow less.
+At full employment, the Fed chooses to decrease the money supply. People then have less money, on average, so they spend less make fewer financial mistake that they will regret when a recessionary gap next occurs. Interest rates rise, so borrowing is more expensive. People borrow less and save more.
 
 Both decrease aggregate demand, which brings prices back down while the economy stays at full employment.
 
@@ -37,11 +31,11 @@ The graph below shows the unemployment rate, the inflation rate and the 30-year 
 
 The Fed decides how much money there should be, which is the hard part. It doesn't print money. The US Treasury, part of the federal government, prints it when the Fed tells it to, which is the easy part. The real problem is getting new money into the economy, or taking money out. The Fed has five tools for this.
 
-1. **Open Market Operations** are the Fed buying or selling things in the economy, usually government bonds that already exist. They are very fast, but intrusive: the Fed doesn't want to own large amounts of anything.
+1. **Open Market Operations** are the Fed buying or selling things in the economy, usually government bonds that already exist. They are very fast, but intrusive: the Fed generally doesn't want to be involved so heavily in the economy and as such they try not to own large amounts of anything.
 2. **The required reserve rate** from {% include money-and-banking/chapter page="money-and-the-federal-reserve" %} sets the money multiplier, and so the most money there can be.
-3. **The discount rate.** Banks that need reserves can borrow from two places. The **Discount Rate (DR)** is the interest rate they pay when they borrow from the Fed, and the **Federal Funds Rate (FFR)** is the interest rate they pay when they borrow from other banks. Like anyone, banks borrow wherever the rate is lowest. Banks can borrow as much as they want from the Fed, so they will never pay another bank more than the discount rate. This makes the discount rate a **Price Ceiling** on the federal funds rate, a maximum price.
-4. **Interest on Reserves (IOR)** is the interest rate the Fed pays banks on reserves they keep at the Fed. In {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}, excess reserves earned no interest. Reserves kept at the Fed do earn interest, just less than banks could earn by lending them out. Banks can keep money at the Fed with no risk and get it back at any time, so they will never lend to another bank for less than the interest on reserves. This makes the interest on reserves a **Price Floor** on the federal funds rate, a minimum price.
-5. **Federal Funds Rate Targeting.** Banks set the federal funds rate through supply and demand, so the Fed can't set it directly. But it can trap the federal funds rate between the ceiling and the floor, by setting the discount rate just above the rate it wants and the interest on reserves just below it. {% include money-and-banking/chapter page="federal-funds-market" title=true %} shows how this works.
+3. **The discount rate.** Banks that are below their required reserves can borrow from two places. The **Discount Rate (DR)** is the interest rate they pay when they borrow from the Fed, and the **Federal Funds Rate (FFR)** is the interest rate they pay when they borrow from other banks. Like anyone, banks borrow wherever the rate is lowest. Banks can borrow as much as they want from the Fed, so they will never pay another bank more than the discount rate. This makes the discount rate a **Price Ceiling** on the federal funds rate.
+4. **Interest on Reserves (IOR)** is the interest rate the Fed pays banks on reserves they keep at the Fed. In {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}, excess reserves earned no interest. Reserves kept at the Fed do earn interest, just less than banks could earn by lending them out. Banks can keep money at the Fed with no risk and get it back at any time, so they will never lend to another bank for less than the interest on reserves. This makes the interest on reserves a **Price Floor** on the federal funds rate.
+5. **Federal Funds Rate Targeting.** Banks set the federal funds rate through supply and demand, so the Fed can't set it directly. But it can trap the federal funds rate between the ceiling and the floor, by setting the discount rate just above the rate it wants and the interest on reserves just below it. We go into more detail on this in Chapter 6.
 
 The federal funds rate is the Fed's most important tool and the least intrusive. To see why, suppose a bank has $5 million in excess reserves. It can keep the money at the Fed and earn the interest on reserves, which creates no new money. Or it can lend the money to another bank or to customers, which increases the money supply through the money multiplier. A low federal funds rate makes it cheap for banks to borrow reserves if they run short, so they lend more aggressively and keep fewer excess reserves. A high federal funds rate makes banks skittish, so they lend less.
 
