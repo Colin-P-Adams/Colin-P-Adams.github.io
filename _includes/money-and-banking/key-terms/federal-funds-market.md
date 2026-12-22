@@ -6,10 +6,10 @@
 
 **Interest Rate Risk**: The risk that comes from changing interest rates
 
-**Law of Concurrent Shifts**: When both supply and demand shift, we can know what happens to either price (the interest rate) or quantity, but not both
+**Law of Concurrent Shifts**: When both supply and demand shift, we can know what happens to either price or quantity, but not both
 
 **Liquidity Premium**: Extra interest charged to compensate the lender for waiting to be paid back
 
-**Risk Premium**: Extra interest charged to offset inflation risk, interest rate risk and default risk
+**Risk Premium**: Extra interest charged to offset risk
 
 </div>
