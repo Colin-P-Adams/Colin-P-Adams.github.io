@@ -106,7 +106,7 @@ So why does the economy ever leave long-run equilibrium? The economy is like a r
 </div>
 <script src="/assets/js/time-chart.js"></script>
 
-Economists see the events that push the economy out of long-run equilibrium, into recessionary or inflationary gaps, as random. Use the buttons above the graph to compare a few years with several decades, and the slider below it to move through time. Over a few years, the path looks random. Over decades, it is clear where the economy is going. The growth rate view shows how fast RGDP grew each quarter, as a yearly rate. Growth bounces up and down from quarter to quarter with no pattern, even though the economy keeps climbing over time.
+Economists see the events that push the economy into recessionary or inflationary gaps as random. Over a few years, RGDP and its growth rate bounce up and down with no pattern. Over decades, it is clear where the economy is going.
 
 ## Assumptions of Classical Economics
 
