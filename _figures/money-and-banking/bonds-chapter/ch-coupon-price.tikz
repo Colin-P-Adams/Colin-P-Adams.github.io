@@ -1,4 +1,4 @@
-\begin{tikzpicture}[scale=0.01]
+\begin{tikzpicture}[xscale=0.016, yscale=0.012]
 \draw[thick,->] (0,0) -- (0,400) node[above] {Price (\$)};
 \draw[thick,->] (0,0) -- (550,0) node[right] {Time};
 \draw[dashed] (0,150) -- (520,150);

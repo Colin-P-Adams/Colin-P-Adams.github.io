@@ -116,7 +116,7 @@ $$
 
 The price of a coupon bond rises until each coupon is paid, then drops back down once the coupon has been paid, as long as the interest rate doesn't change.
 
-<figure><img src="/images/money-and-banking/bonds/ch-coupon-price.svg" alt="Price of the coupon bond over its 4 years. The price starts at $8,000, curves up to $8,480 just before the first coupon at 1 year, then drops back to $8,000 once the coupon is paid. The same pattern repeats at 2, 3 and 4 years, when the bond ends."></figure>
+<figure class="wide"><img src="/images/money-and-banking/bonds/ch-coupon-price.svg" alt="Price of the coupon bond over its 4 years. The price starts at $8,000, curves up to $8,480 just before the first coupon at 1 year, then drops back to $8,000 once the coupon is paid. The same pattern repeats at 2, 3 and 4 years, when the bond ends."></figure>
 
 ### Fixed Payment Bond
 
