@@ -123,7 +123,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Markets). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
   numbered sections, Origins of Money (only subsection: Functions of Money) and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics,
   3 Keynesian Economics (first draft finished Dec 21, 2026, reviewed by Colin; its figures are in
-  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 7 Time Value of Money (first draft finished Dec 21, 2026, approved by Colin as is; sections Future Value, Present Value,
+  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 4 Federal Reserve and Money Supply (first draft Dec 22, 2026, not yet reviewed by Colin; combines notes sections 5 and 6
+  in a new order Colin chose: Value of the Financial System, How Banks Create Money, What Is Money, Federal Reserve (subsection
+  Dual Mandate); keep most of the Value of the Financial System list; never mention the Phillips curve; figures in
+  `_figures/money-and-banking/federal-reserve-and-money-supply-chapter/`), 7 Time Value of Money (first draft finished Dec 21, 2026, approved by Colin as is; sections Future Value, Present Value,
   Fisher Equation (subsection Inflation and Interest Rates), Risk; figures in `_figures/money-and-banking/time-value-of-money-chapter/`), and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the

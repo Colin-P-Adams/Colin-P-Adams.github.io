@@ -1,0 +1,10 @@
+\begin{tikzpicture}[scale=0.02]
+\draw[thick,<->] (0,0) -- (540,0);
+\foreach \x/\t in {40/\$20 bill,160/Savings account,280/Stocks,390/Car,500/House} {
+  \draw[thick] (\x,-6) -- (\x,6);
+  \node[below] at (\x,-8) {\t};
+}
+\node[font=\bfseries] at (40,22) {Pure money};
+\node[font=\bfseries] at (500,22) {Not money};
+\node at (270,22) {Less liquid $\longrightarrow$};
+\end{tikzpicture}

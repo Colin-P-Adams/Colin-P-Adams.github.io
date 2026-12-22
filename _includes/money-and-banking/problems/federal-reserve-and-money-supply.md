@@ -13,7 +13,7 @@
 <div class="answer" markdown="1">
 
 1. The Fed was created to stop bank runs in 1913.
-2. The Federal Reserve is a private organization with ties to the federal government. A new member of the Board of Governors is appointed every two years by the president and confirmed by the Senate.
+2. The Federal Reserve is independent: its decisions don't need approval from the President or Congress. It is still tied to the government. Congress created it, and a new member of the Board of Governors is appointed every two years by the president and confirmed by the Senate.
 3. The Federal Reserve is led by the Board of Governors which has 7 members. Each governor is appointed by the president and serves a staggered 14 year term. The Federal Reserve also has the Federal Open Market Committee which sets monetary policy.
 4. As of 2027, Kevin Warsh, who was nominated by President Trump and confirmed by the Senate in May 2026.
 {: .parts}
@@ -30,7 +30,7 @@
 <summary><span class="when-closed">Show answer</span><span class="when-open">Hide answer</span></summary>
 <div class="answer" markdown="1">
 
-Their modern goals are to maximize employment and price stability. This is a difficult goal since they are theorized by the Phillips curve to be inversely related. The collective goal to maximize employment and keep prices stable is referred to as the dual mandate.
+Their modern goals are to maximize employment and price stability. The collective goal to maximize employment and keep prices stable is referred to as the dual mandate.
 
 </div>
 </details>

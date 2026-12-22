@@ -36,6 +36,9 @@ def postprocess(slug, md):
         md = md.replace(r"\textit{Profit of buying No}", r"\text{Profit of buying No}")
     if slug == "federal-reserve-and-money-supply":
         md = md.replace("4. Kevin Warsh,", "4. As of 2027, Kevin Warsh,")
+        # The Fed is independent, not private; the book leaves out the Phillips curve.
+        md = md.replace('2. The Federal Reserve is a private organization with ties to the federal government. A new member', "2. The Federal Reserve is independent: its decisions don't need approval from the President or Congress. It is still tied to the government. Congress created it, and a new member")
+        md = md.replace(' This is a difficult goal since they are theorized by the Phillips curve to be inversely related.', "")
     if slug == "keynesian-economics":
         md = md.replace("2. A budget deficit. The US federal government has had",
                         "2. A budget deficit. As of 2027, the US federal government has had")
