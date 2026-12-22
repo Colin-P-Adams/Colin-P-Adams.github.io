@@ -43,7 +43,7 @@ Each of the other four tools also changes the federal funds rate, and that effec
 
 ## Increasing the Money Supply
 
-The Fed has three ways to increase the money supply. Each one lowers the federal funds rate, which is where most of the effect comes from.
+The Fed has four ways to increase the money supply. Each one lowers the federal funds rate, which is where most of the effect comes from.
 
 **Open market purchases.** The Fed buys bonds with new money that didn't exist before. During COVID, the Fed bought nearly $5 trillion this way.
 
@@ -77,7 +77,7 @@ Before, the bank borrows from other banks at 4%. After the Fed lowers the discou
 
 Lowering the discount rate only works if it goes below the federal funds rate. If it falls from 6% to 5% while the federal funds rate is 4%, nothing changes. The ceiling doesn't bind, just as a legal limit of $100 on a movie ticket that costs $15 doesn't change anything.
 
-**What about interest on reserves?** Lowering the interest on reserves cannot be used to increase the money supply, as we will see in the next section.
+**Lowering the interest on reserves.** The interest on reserves is a floor on the federal funds rate. Lowering it lowers the floor, which lets the federal funds rate fall. Banks earn less by keeping money at the Fed, so they lend more, and the money supply increases.
 
 ## Decreasing the Money Supply
 
@@ -109,7 +109,7 @@ The second effect is much bigger, so the money supply decreases.
 | Open market operations | Buy bonds | Sell bonds, but only what the Fed owns |
 | Required reserve rate | Lower it | Raise it, announced years in advance |
 | Discount rate | Lower it below the FFR | Doesn't work |
-| Interest on reserves | Not used | Raise it above the FFR |
+| Interest on reserves | Lower it | Raise it above the FFR |
 | Federal funds rate | Target a lower rate | Target a higher rate |
 
 ## Monetary vs Fiscal Policy
