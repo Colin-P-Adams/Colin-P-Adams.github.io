@@ -197,6 +197,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   listed categories. Update the table, add the new year to the graph, update footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
 
+- **Federal Reserve and Money Supply graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites
+  `ch-money-supply.tikz` (M1, M2) and `ch-rates.tikz` (unemployment, CPI inflation, 30-year mortgage); then rebuild the figures
+  and update the "as of" months in footnotes 2 and 4 and the M1/M2 totals in the text.
+
 ## Still to do
 
 - Three Keynesian problem graphs (a6c, a7d, a8d) were corrected on the website Dec 21, 2026 so CPI' sits where AD' crosses AS.

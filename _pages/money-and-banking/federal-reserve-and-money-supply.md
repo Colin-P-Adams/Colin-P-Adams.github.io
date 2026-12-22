@@ -71,10 +71,12 @@ So what counts? Cash, a car and a house can all be traded for things you want, b
 
 The Federal Reserve measures the money supply in two ways.
 
-1. **M1** includes only the most liquid assets, the ones that are definitely money: currency (cash and coins), checking accounts and savings accounts. As of 2027, M1 is about $20 trillion.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
+1. **M1** includes only the most liquid assets, the ones that are definitely money: currency (cash and coins), checking accounts and savings accounts.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup> As of 2027, M1 is about $20 trillion.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
 2. **M2** is broader. It includes everything in M1 plus assets that are mostly like money: certificates of deposit (CDs) and money market mutual funds. As of 2027, M2 is about $23.5 trillion.
 
-These definitions change. Savings accounts were only in M2 until 2020, when they were moved into M1. There is no single answer to what money is. Some important things are not counted as money at all, including stocks, bonds and cryptocurrency.
+<figure class="wide"><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-money-supply.svg" alt="Line graph of M1 and M2 from 1959 to 2026, in trillions of dollars. Both grow slowly for decades. M2 rises from about 15 trillion dollars in early 2020 to about 21 trillion by 2022, then reaches about 23.5 trillion by 2026. M1 jumps from about 4 trillion to about 16 trillion in May 2020, then reaches about 20 trillion by 2022 and stays near there."></figure>
+
+These definitions change. Savings accounts were only in M2 until 2020, when they were moved into M1. That is why M1 jumps in 2020.<sup class="fn-ref" id="fnref-3"><a href="#fn-3" aria-label="Footnote 3">3</a></sup> There is no single answer to what money is. Some important things are not counted as money at all, including stocks, bonds and cryptocurrency.
 
 ## Federal Reserve
 
@@ -95,6 +97,8 @@ The Fed is led by the **Board of Governors**, which has 7 members.
 - Each serves a 14-year term, and a new term starts every 2 years. The long, staggered terms keep governors focused on the long run and separate from politics.
 - One governor serves as the Chair of the Fed, one of the most closely watched jobs in the world. Kevin Warsh became Chair in May 2026, replacing Jerome Powell.
 
+<figure><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-board-terms.svg" alt="Timeline of seven overlapping 14-year terms on the Board of Governors. Governor 1 serves from 2026 to 2040, and each of the next six governors starts 2 years after the one before, ending with Governor 7 from 2038 to 2052."></figure>
+
 The Fed is split into 12 districts, each with its own regional Federal Reserve Bank. Georgia is in the Atlanta district. The **Federal Open Market Committee (FOMC)** sets monetary policy. Its 12 members are the 7 governors, the president of the Federal Reserve Bank of New York, and 4 of the other 11 regional bank presidents, who take turns.
 
 ### Dual Mandate
@@ -103,6 +107,10 @@ Congress gave the Fed two goals, called the **Dual Mandate**.
 
 1. **Maximize employment**
 2. **Price stability**: low inflation and stable interest rates
+
+The graph below shows all three since 1971: the unemployment rate, the inflation rate and the 30-year mortgage rate. Notice how much they have moved around.<sup class="fn-ref" id="fnref-4"><a href="#fn-4" aria-label="Footnote 4">4</a></sup>
+
+<figure class="wide"><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-rates.svg" alt="Line graph of the 30-year mortgage rate, the unemployment rate and the inflation rate from 1971 to 2026. Mortgage rates peak above 18 percent in 1981, fall below 3 percent in late 2020, and rise to about 7 percent by 2026. Inflation peaks near 15 percent in 1980, falls below zero in 2009, and spikes to about 9 percent in 2022. Unemployment peaks near 11 percent in 1982, about 10 percent in 2009, and about 15 percent in April 2020."></figure>
 
 Why does price stability matter so much? Consider the three possibilities for inflation.
 
@@ -133,7 +141,10 @@ How does the Fed actually pursue these goals? That is the subject of {% include 
 ## Footnotes
 
 <ol class="footnotes-list">
-<li id="fn-1">M1 and M2 numbers are from FRED (<a href="https://fred.stlouisfed.org/series/M1SL">M1</a> and <a href="https://fred.stlouisfed.org/series/M2SL">M2</a>), as of October 2026. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-1">Officially, M1 also includes traveler's checks. They are now such a tiny share of M1 that the Fed stopped reporting them separately in 2019. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-2">M1 and M2 numbers and the graph are from FRED (<a href="https://fred.stlouisfed.org/series/M1SL">M1</a> and <a href="https://fred.stlouisfed.org/series/M2SL">M2</a>), as of October 2026. <a href="#fnref-2" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-3">Savings accounts moved from M2 to M1 in May 2020. That change doesn't affect M2, since everything in M1 is also in M2. M2 grew quickly from 2020 to 2022 because of the government's response to COVID: stimulus checks, business loans and the Fed's bond purchases all added money to bank accounts, and people saved more of their income. <a href="#fnref-3" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-4">Data are from FRED: <a href="https://fred.stlouisfed.org/series/UNRATE">unemployment rate</a>, <a href="https://fred.stlouisfed.org/series/CPIAUCSL">inflation rate</a> (percent change in CPI from a year earlier) and <a href="https://fred.stlouisfed.org/series/MORTGAGE30US">30-year mortgage rate</a>, through November 2026. <a href="#fnref-4" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
