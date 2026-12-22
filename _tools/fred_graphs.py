@@ -93,6 +93,9 @@ def rgdp():
     rows = [[f"{int(t)}-{round((t % 1) * 12) + 1:02d}", v] for t, v in gdp]
     import json
     open(out, "w").write(json.dumps(rows, separators=(",", ":")))
+    growth = fred("A191RL1Q225SBEA", "1947-01")
+    rows = [[f"{int(t)}-{round((t % 1) * 12) + 1:02d}", v] for t, v in growth]
+    open(out.replace("rgdp.json", "rgdp-growth.json"), "w").write(json.dumps(rows, separators=(",", ":")))
     # Static fallback graph (shown only if JavaScript is off)
     fx = lambda t: 60 + (t - 1947) * 480 / 80
     fy = lambda v: v / 1000 * 18

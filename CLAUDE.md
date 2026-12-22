@@ -142,7 +142,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
 - **Interactive charts:** `assets/js/time-chart.js` draws a line chart with 2/5/10/25-year/All buttons and a slider
   (`<div class="time-chart" data-src="...json" data-label="..." data-divide="1000" data-prefix="$">` with a static
   `<figure>` fallback inside, then `<script src="/assets/js/time-chart.js"></script>`). Styles in `_sass/_book.scss`.
-  Used for RGDP in Classical Economics (data `images/money-and-banking/classical-economics/rgdp.json` from `_tools/fred_graphs.py`).
+  An optional second series (`data-src2`, `data-label2`, `data-suffix2`, `data-name`/`data-name2`) adds toggle buttons.
+  Used for RGDP in Classical Economics: level (`rgdp.json`) and quarterly growth rate, annualized (`rgdp-growth.json`, FRED
+  A191RL1Q225SBEA), both in `images/money-and-banking/classical-economics/` from `_tools/fred_graphs.py`. RGDP is only quarterly.
 - **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is only as wide as its contents and centered.
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
   text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look

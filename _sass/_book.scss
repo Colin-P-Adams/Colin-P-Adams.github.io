@@ -491,6 +491,7 @@ details.collapsible-box[open] > summary::before {
   }
 
   .grid { stroke: #e5e5e5; stroke-width: 1; }
+  .zero { stroke: #999; stroke-width: 1; }
   .axis { stroke: $text-color; stroke-width: 1.5; }
   .series { fill: none; stroke: $primary-color; stroke-width: 2; }
 }

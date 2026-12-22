@@ -101,12 +101,12 @@ Whether the economy starts in a recessionary gap or an inflationary gap, SRAS sh
 
 So why does the economy ever leave long-run equilibrium? The economy is like a random walk, sometimes called a drunkard's walk: we know where it is going, but the path to get there looks almost random. Since 1947, RGDP has grown about 3% a year on average, but along the way, random events like financial crises, wars and pandemics push the economy into recessionary and inflationary gaps.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
-<div class="time-chart" data-src="/images/money-and-banking/classical-economics/rgdp.json" data-label="RGDP ($ trillions)" data-divide="1000" data-prefix="$" aria-label="Line graph of real GDP from 1947 to 2026, in trillions of dollars. RGDP rises from about 2 trillion dollars to about 25 trillion. Over a few years the path wanders up and down, with sharp drops in 2008 to 2009 and in 2020, but over decades it climbs steadily.">
+<div class="time-chart" data-src="/images/money-and-banking/classical-economics/rgdp.json" data-label="RGDP ($ trillions)" data-divide="1000" data-prefix="$" data-name="RGDP" data-src2="/images/money-and-banking/classical-economics/rgdp-growth.json" data-label2="RGDP growth rate (yearly rate)" data-suffix2="%" data-name2="RGDP growth rate" aria-label="Line graph of real GDP from 1947 to 2026, in trillions of dollars. RGDP rises from about 2 trillion dollars to about 25 trillion. Over a few years the path wanders up and down, with sharp drops in 2008 to 2009 and in 2020, but over decades it climbs steadily.">
 <figure class="wide"><img src="/images/money-and-banking/classical-economics/rgdp.svg" alt="Line graph of real GDP from 1947 to 2026, in trillions of dollars. RGDP rises from about 2 trillion dollars to about 25 trillion. Over a few years the path wanders up and down, with sharp drops in 2008 to 2009 and in 2020, but over decades it climbs steadily."></figure>
 </div>
 <script src="/assets/js/time-chart.js"></script>
 
-Economists see the events that push the economy out of long-run equilibrium, into recessionary or inflationary gaps, as random. Use the buttons above the graph to compare a few years with several decades, and the slider below it to move through time. Over a few years, the path looks random. Over decades, it is clear where the economy is going.
+Economists see the events that push the economy out of long-run equilibrium, into recessionary or inflationary gaps, as random. Use the buttons above the graph to compare a few years with several decades, and the slider below it to move through time. Over a few years, the path looks random. Over decades, it is clear where the economy is going. The growth rate view shows how fast RGDP grew each quarter, as a yearly rate. Growth bounces up and down from quarter to quarter with no pattern, even though the economy keeps climbing over time.
 
 ## Assumptions of Classical Economics
 

@@ -1,6 +1,8 @@
 /* Interactive time-series line chart for the Money and Banking book.
    Markup: <div class="time-chart" data-src="/path/data.json" data-label="RGDP ($ trillions)"
-             data-divide="1000" data-decimals="1" data-prefix="$"></div>
+             data-divide="1000" data-prefix="$" data-name="Level"
+             data-src2="/path/other.json" data-label2="..." data-suffix2="%" data-name2="Growth rate"></div>
+   The optional second series gets its own toggle button.
    data.json is a list of ["YYYY-MM", value] pairs. Buttons choose how many years to show,
    and a slider moves that window through time. The y-axis rescales to the window. */
 (function () {
@@ -27,15 +29,42 @@
     return "Q" + q + " " + y;
   }
 
-  function build(box, data) {
-    var label0 = box.getAttribute("data-label") || "";
-    var divide = parseFloat(box.getAttribute("data-divide") || "1");
-    var prefix = box.getAttribute("data-prefix") || "";
-    var pts = data.map(function (d) {
-      return [parseInt(d[0].slice(0, 4), 10) + (parseInt(d[0].slice(5, 7), 10) - 1) / 12, d[1] / divide];
-    });
+  function series(box, n, data) {
+    var a = function (k) { return box.getAttribute("data-" + k + n); };
+    var divide = parseFloat(a("divide") || "1");
+    return {
+      label: a("label") || "", prefix: a("prefix") || "", suffix: a("suffix") || "", name: a("name") || "",
+      pts: data.map(function (d) {
+        return [parseInt(d[0].slice(0, 4), 10) + (parseInt(d[0].slice(5, 7), 10) - 1) / 12, d[1] / divide];
+      })
+    };
+  }
+
+  function build(box, all) {
+    var list = all.map(function (d, i) { return series(box, i ? String(i + 1) : "", d); });
+    var cur = list[0];
+    var pts = cur.pts;
     var first = pts[0][0], last = pts[pts.length - 1][0];
     var state = { span: 0, end: last };
+
+    if (list.length > 1) {
+      var modes = document.createElement("div");
+      modes.className = "time-chart-controls";
+      var mbuttons = list.map(function (sr) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = sr.name;
+        b.addEventListener("click", function () {
+          cur = sr; pts = sr.pts; first = pts[0][0]; last = pts[pts.length - 1][0];
+          mbuttons.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          draw();
+        });
+        modes.appendChild(b);
+        return b;
+      });
+      mbuttons[0].setAttribute("aria-pressed", "true");
+      box.appendChild(modes);
+    }
 
     var controls = document.createElement("div");
     controls.className = "time-chart-controls";
@@ -53,7 +82,7 @@
     var narrow = box.clientWidth < 500;
     var W = narrow ? 420 : 700, H = narrow ? 300 : 380, L = 70, R = 20, T = 15, B = 45;
     var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img" }, box);
-    el("title", {}, svg).textContent = box.getAttribute("aria-label") || label0;
+    el("title", {}, svg).textContent = box.getAttribute("aria-label") || cur.label;
 
     var slideWrap = document.createElement("div");
     slideWrap.className = "time-chart-slider";
@@ -88,18 +117,19 @@
 
       var vmin = Math.min.apply(null, win.map(function (p) { return p[1]; }));
       var vmax = Math.max.apply(null, win.map(function (p) { return p[1]; }));
-      if (span === 0) vmin = 0;
+      if (span === 0 && vmin > 0) vmin = 0;
       var pad = (vmax - vmin) * 0.08 || 1;
       var step = niceStep(vmax - vmin + 2 * pad, 5);
-      var y0 = span === 0 ? 0 : Math.floor((vmin - pad) / step) * step;
+      var y0 = vmin === 0 ? 0 : Math.floor((vmin - pad) / step) * step;
       var y1 = Math.ceil((vmax + pad) / step) * step;
       var fx = function (t) { return L + (t - lo) / (hi - lo) * (W - L - R); };
       var fy = function (v) { return H - B - (v - y0) / (y1 - y0) * (H - T - B); };
       var dec = step < 1 ? (step < 0.1 ? 2 : 1) : 0;
 
       for (var v = y0; v <= y1 + 1e-9; v += step) {
-        el("line", { x1: L, x2: W - R, y1: fy(v), y2: fy(v), "class": "grid" }, svg);
-        el("text", { x: L - 8, y: fy(v) + 5, "text-anchor": "end" }, svg).textContent = prefix + v.toFixed(dec);
+        var vv = Math.abs(v) < 1e-9 ? 0 : v;
+        el("line", { x1: L, x2: W - R, y1: fy(vv), y2: fy(vv), "class": vv === 0 && y0 < 0 ? "zero" : "grid" }, svg);
+        el("text", { x: L - 8, y: fy(vv) + 5, "text-anchor": "end" }, svg).textContent = cur.prefix + vv.toFixed(dec) + cur.suffix;
       }
       var ystep = span === 0 ? 10 : span >= 25 ? 5 : span >= 10 ? 2 : 1;
       for (var yr = Math.ceil(lo); yr <= hi + 1e-9; yr++) {
@@ -111,7 +141,7 @@
       el("line", { x1: L, x2: W - R, y1: H - B, y2: H - B, "class": "axis" }, svg);
       var d = win.map(function (p, i) { return (i ? "L" : "M") + fx(p[0]).toFixed(1) + "," + fy(p[1]).toFixed(1); }).join("");
       el("path", { d: d, "class": "series" }, svg);
-      el("text", { x: 16, y: (T + H - B) / 2, "text-anchor": "middle", transform: "rotate(-90 16 " + (T + H - B) / 2 + ")" }, svg).textContent = label0;
+      el("text", { x: 16, y: (T + H - B) / 2, "text-anchor": "middle", transform: "rotate(-90 16 " + (T + H - B) / 2 + ")" }, svg).textContent = cur.label;
     }
     draw();
   }
@@ -119,10 +149,12 @@
   function init() {
     var boxes = document.querySelectorAll(".time-chart");
     Array.prototype.forEach.call(boxes, function (box) {
-      fetch(box.getAttribute("data-src")).then(function (r) { return r.json(); }).then(function (data) {
+      var srcs = [box.getAttribute("data-src")];
+      if (box.getAttribute("data-src2")) srcs.push(box.getAttribute("data-src2"));
+      Promise.all(srcs.map(function (u) { return fetch(u).then(function (r) { return r.json(); }); })).then(function (all) {
         var fallback = box.querySelector("figure");
         if (fallback) fallback.style.display = "none";
-        build(box, data);
+        build(box, all);
       });
     });
   }
