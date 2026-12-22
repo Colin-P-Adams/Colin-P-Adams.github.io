@@ -1,13 +1,13 @@
 """Download FRED data and write the TikZ line graphs for Federal Reserve and Money Supply.
 
 Usage: python3 _tools/fred_graphs.py
-Then:  cd _figures/money-and-banking/federal-reserve-and-money-supply-chapter &&
-       sh ../../build.sh ../../../images/money-and-banking/federal-reserve-and-money-supply
+Then:  cd _figures/money-and-banking/money-and-the-federal-reserve-chapter &&
+       sh ../../build.sh ../../../images/money-and-banking/money-and-the-federal-reserve
 """
 import csv, io, os, urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f"{REPO}/_figures/money-and-banking/federal-reserve-and-money-supply-chapter"
+OUT = f"{REPO}/_figures/money-and-banking/money-and-the-federal-reserve-chapter"
 BASE = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
 
 

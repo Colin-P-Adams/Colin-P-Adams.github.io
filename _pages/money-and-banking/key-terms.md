@@ -19,9 +19,9 @@ These are all of the key terms from the book, organized by chapter.
 
 {% include money-and-banking/key-terms/keynesian-economics.md %}
 
-## {% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true plain=true %}
+## {% include money-and-banking/chapter page="money-and-the-federal-reserve" title=true plain=true %}
 
-{% include money-and-banking/key-terms/federal-reserve-and-money-supply.md %}
+{% include money-and-banking/key-terms/money-and-the-federal-reserve.md %}
 
 ## {% include money-and-banking/chapter page="time-value-of-money" title=true plain=true %}
 

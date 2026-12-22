@@ -322,7 +322,7 @@ So what is the verdict? Research suggests large prediction markets are at least 
 
 ## Prediction Markets as a Public Good
 
-Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The forecasts produced by prediction markets are public goods too.
+Recall that a **Public Good** is both non-rivalrous and non-excludable. In {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}, we said the benefits of the Fed (employment, price stability, and a well-functioning financial system) are public goods. The forecasts produced by prediction markets are public goods too.
 
 Public goods are typically underprovided, since it is difficult to profit from them. Prediction markets provide forecasts that don't exist anywhere else.
 

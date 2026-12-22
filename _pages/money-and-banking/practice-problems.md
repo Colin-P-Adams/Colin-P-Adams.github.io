@@ -19,9 +19,9 @@ These are all of the practice problems from the book, organized by chapter. I re
 
 {% include money-and-banking/problems/keynesian-economics.md %}
 
-## {% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true plain=true %}
+## {% include money-and-banking/chapter page="money-and-the-federal-reserve" title=true plain=true %}
 
-{% include money-and-banking/problems/federal-reserve-and-money-supply.md %}
+{% include money-and-banking/problems/money-and-the-federal-reserve.md %}
 
 ## {% include money-and-banking/chapter page="monetary-policy" title=true plain=true %}
 

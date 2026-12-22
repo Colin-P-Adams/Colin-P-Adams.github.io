@@ -1,6 +1,7 @@
 ---
 title: "Money and the Federal Reserve"
-permalink: /money-and-banking/federal-reserve-and-money-supply/
+permalink: /money-and-banking/money-and-the-federal-reserve/
+redirect_from: /money-and-banking/federal-reserve-and-money-supply/
 ---
 
 {% include money-and-banking/toc %}
@@ -67,14 +68,14 @@ Think about all the money you have. Very little of it is probably cash. The mone
 
 So what counts? Cash, a car and a house can all be traded for things you want, but they differ in **Liquidity**, how quickly something can be turned into money and spent. A $20 bill is pure money. A house is valuable, but selling it to buy groceries takes months.
 
-<figure class="wide"><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-liquidity.svg" alt="Liquidity scale from pure money to not money: a 20 dollar bill, a savings account, stocks, a car, and a house, each less liquid than the one before."></figure>
+<figure class="wide"><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-liquidity.svg" alt="Liquidity scale from pure money to not money: a 20 dollar bill, a savings account, stocks, a car, and a house, each less liquid than the one before."></figure>
 
 The Federal Reserve measures the money supply in two ways.
 
 1. **M1** includes only the most liquid assets, the ones that are definitely money: currency (cash and coins), checking accounts and savings accounts.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup> As of 2027, M1 is about $20 trillion.<sup class="fn-ref" id="fnref-2"><a href="#fn-2" aria-label="Footnote 2">2</a></sup>
 2. **M2** is broader. It includes everything in M1 plus assets that are mostly like money: certificates of deposit (CDs) and money market mutual funds. As of 2027, M2 is about $23.5 trillion.
 
-<figure class="wide"><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-money-supply.svg" alt="Line graph of M1 and M2 from 1959 to 2026, in trillions of dollars. Both grow slowly for decades. M2 rises from about 15 trillion dollars in early 2020 to about 21 trillion by 2022, then reaches about 23.5 trillion by 2026. M1 jumps from about 4 trillion to about 16 trillion in May 2020, then reaches about 20 trillion by 2022 and stays near there."></figure>
+<figure class="wide"><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-money-supply.svg" alt="Line graph of M1 and M2 from 1959 to 2026, in trillions of dollars. Both grow slowly for decades. M2 rises from about 15 trillion dollars in early 2020 to about 21 trillion by 2022, then reaches about 23.5 trillion by 2026. M1 jumps from about 4 trillion to about 16 trillion in May 2020, then reaches about 20 trillion by 2022 and stays near there."></figure>
 
 These definitions change. Savings accounts were only in M2 until 2020, when they were moved into M1. That is why M1 jumps in 2020.<sup class="fn-ref" id="fnref-3"><a href="#fn-3" aria-label="Footnote 3">3</a></sup> There is no single answer to what money is. Some important things are not counted as money at all, including stocks, bonds and cryptocurrency.
 
@@ -97,7 +98,7 @@ The Fed is led by the **Board of Governors**, which has 7 members.
 - Each serves a 14-year term, and a new term starts every 2 years. The long, staggered terms keep governors focused on the long run and separate from politics.
 - One governor serves as the Chair of the Fed, one of the most closely watched jobs in the world. Kevin Warsh became Chair in May 2026, replacing Jerome Powell.
 
-<figure><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-board-terms.svg" alt="Timeline of seven overlapping 14-year terms on the Board of Governors. Governor 1 serves from 2026 to 2040, and each of the next six governors starts 2 years after the one before, ending with Governor 7 from 2038 to 2052."></figure>
+<figure><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-board-terms.svg" alt="Timeline of seven overlapping 14-year terms on the Board of Governors. Governor 1 serves from 2026 to 2040, and each of the next six governors starts 2 years after the one before, ending with Governor 7 from 2038 to 2052."></figure>
 
 The Fed is split into 12 districts, each with its own regional Federal Reserve Bank. Georgia is in the Atlanta district. The **Federal Open Market Committee (FOMC)** sets monetary policy. Its 12 members are the 7 governors, the president of the Federal Reserve Bank of New York, and 4 of the other 11 regional bank presidents, who take turns.
 
@@ -110,7 +111,7 @@ Congress gave the Fed two goals, called the **Dual Mandate**.
 
 The graph below shows all three since 1971: the unemployment rate, the inflation rate and the 30-year mortgage rate. Notice how much they have moved around.<sup class="fn-ref" id="fnref-4"><a href="#fn-4" aria-label="Footnote 4">4</a></sup>
 
-<figure class="wide"><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-rates.svg" alt="Line graph of the 30-year mortgage rate, the unemployment rate and the inflation rate from 1971 to 2026. Mortgage rates peak above 18 percent in 1981, fall below 3 percent in late 2020, and rise to about 7 percent by 2026. Inflation peaks near 15 percent in 1980, falls below zero in 2009, and spikes to about 9 percent in 2022. Unemployment peaks near 11 percent in 1982, about 10 percent in 2009, and about 15 percent in April 2020."></figure>
+<figure class="wide"><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-rates.svg" alt="Line graph of the 30-year mortgage rate, the unemployment rate and the inflation rate from 1971 to 2026. Mortgage rates peak above 18 percent in 1981, fall below 3 percent in late 2020, and rise to about 7 percent by 2026. Inflation peaks near 15 percent in 1980, falls below zero in 2009, and spikes to about 9 percent in 2022. Unemployment peaks near 11 percent in 1982, about 10 percent in 2009, and about 15 percent in April 2020."></figure>
 
 Why does price stability matter so much? Consider the three possibilities for inflation.
 
@@ -132,7 +133,7 @@ Why does price stability matter so much? Consider the three possibilities for in
 
    Deflation can turn into a deflation spiral. Spending falls, so demand falls and prices drop. People expect prices to keep falling, so they spend even less, and prices drop again.
 
-   <figure><img src="/images/money-and-banking/federal-reserve-and-money-supply/ch-deflation.svg" alt="Goods market during deflation. Demand shifts left from D to D prime, so the price falls from P star to P prime and the quantity falls from Q star to Q prime."></figure>
+   <figure><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-deflation.svg" alt="Goods market during deflation. Demand shifts left from D to D prime, so the price falls from P star to P prime and the quantity falls from Q star to Q prime."></figure>
 
 3. **Low inflation**: about 2% to 3% a year. This avoids hyperinflation and gives a buffer against deflation. Even 0% inflation would leave no buffer. Low inflation also encourages people to make purchases and lets banks make a profit. The Fed's official target is 2%.
 
@@ -149,8 +150,8 @@ How does the Fed actually pursue these goals? That is the subject of {% include 
 
 ## Key Terms
 
-{% include money-and-banking/key-terms/federal-reserve-and-money-supply.md %}
+{% include money-and-banking/key-terms/money-and-the-federal-reserve.md %}
 
 ## Practice Problems
 
-{% include money-and-banking/problems/federal-reserve-and-money-supply.md %}
+{% include money-and-banking/problems/money-and-the-federal-reserve.md %}

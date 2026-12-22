@@ -34,7 +34,7 @@ def postprocess(slug, md):
         # New selling problems (added Dec 2026) keep selling wording.
         md = md.replace(r"\textit{Profit of selling Yes}", r"\text{Profit of selling Yes}")
         md = md.replace(r"\textit{Profit of buying No}", r"\text{Profit of buying No}")
-    if slug == "federal-reserve-and-money-supply":
+    if slug == "money-and-the-federal-reserve":
         md = md.replace("4. Kevin Warsh,", "4. As of 2027, Kevin Warsh,")
         # The Fed is independent, not private; the book leaves out the Phillips curve.
         md = md.replace('2. The Federal Reserve is a private organization with ties to the federal government. A new member', "2. The Federal Reserve is independent: its decisions don't need approval from the President or Congress. It is still tied to the government. Congress created it, and a new member")
@@ -47,7 +47,7 @@ def postprocess(slug, md):
 
 SECTIONS = {
     "Keynesian Economics": "keynesian-economics",
-    "Federal Reserve and Money Supply": "federal-reserve-and-money-supply",
+    "Federal Reserve and Money Supply": "money-and-the-federal-reserve",
     "Monetary Policy": "monetary-policy",
     "Federal Funds Market": "federal-funds-market",
     "Time Value of Money": "time-value-of-money",

@@ -180,7 +180,7 @@ The biggest factor is whether Say's Law holds.
 
 Everything in macroeconomics hinges on financial markets, and financial markets depend on trust. This gives the government a second role: protecting that trust. If people don't trust the government or the banks, they won't save in the financial markets, and those markets will work poorly. A government that damages that trust will have to step in more often, which gives it more chances to make mistakes and damage trust again.
 
-We will come back to both views throughout this book. Next, we turn to the institution created to keep people's trust in banks, in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true %}.
+We will come back to both views throughout this book. Next, we turn to the institution created to keep people's trust in banks, in {% include money-and-banking/chapter page="money-and-the-federal-reserve" title=true %}.
 
 ## Footnotes
 

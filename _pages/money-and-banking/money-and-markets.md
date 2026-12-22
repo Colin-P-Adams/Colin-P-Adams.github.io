@@ -31,7 +31,7 @@ Gold coins became a common form of money across the West, but they came with a p
 
 People soon began paying each other with the IOUs, since paper is much easier to carry than gold. As long as people trusted the IOUs, few of them came back for their gold. Goldsmiths noticed, and they began writing IOUs for gold that no one had deposited. Suppose a goldsmith holds 1,000 ounces of gold but has written IOUs for 4,000 ounces. People can now spend 4,000 ounces worth of IOUs, even though only 1,000 ounces of gold exist in the vault. The goldsmith created the other 3,000 out of thin air.
 
-This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="federal-reserve-and-money-supply" %}.
+This was the beginning of **Fractional Reserve Banking**, where a bank keeps only part of its deposits on hand. In this example, the goldsmith keeps 25%. It works as long as everyone doesn't ask for their gold at once. Banks still create money this way today, as we will see in {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}.
 
 Early forms of money like grain, tea bricks, and gold coins are all **Commodity Money**, since the money itself is a commodity: it can be used and is worth something on its own. The goldsmiths' IOUs belong here too, because each one could be traded for gold.
 

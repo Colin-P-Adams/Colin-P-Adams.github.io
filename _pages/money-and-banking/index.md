@@ -12,7 +12,7 @@ permalink: /money-and-banking/
 - [{% include money-and-banking/chapter page="money-and-markets" title=true plain=true %}](/money-and-banking/money-and-markets/)
 - [{% include money-and-banking/chapter page="classical-economics" title=true plain=true %}](/money-and-banking/classical-economics/)
 - [{% include money-and-banking/chapter page="keynesian-economics" title=true plain=true %}](/money-and-banking/keynesian-economics/)
-- [{% include money-and-banking/chapter page="federal-reserve-and-money-supply" title=true plain=true %}](/money-and-banking/federal-reserve-and-money-supply/)
+- [{% include money-and-banking/chapter page="money-and-the-federal-reserve" title=true plain=true %}](/money-and-banking/money-and-the-federal-reserve/)
 - [{% include money-and-banking/chapter page="monetary-policy" title=true plain=true %}](/money-and-banking/monetary-policy/)
 - [{% include money-and-banking/chapter page="federal-funds-market" title=true plain=true %}](/money-and-banking/federal-funds-market/)
 
