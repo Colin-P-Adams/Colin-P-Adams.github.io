@@ -21,4 +21,6 @@
 \node[left] at (0,250) {$FFR^*$};
 \node[left] at (0,200) {$FFR'$};
 \node[below] at (250,0) {$Q^*$};
+\draw[dashed, thick] (250,250) -- (0,250);
+\draw[dashed, thick] (250,200) -- (0,200);
 \end{tikzpicture}

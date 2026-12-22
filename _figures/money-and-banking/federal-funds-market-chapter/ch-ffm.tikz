@@ -14,4 +14,5 @@
 \node[left] at (0,150) {$IOR$};
 \node[left] at (0,250) {$FFR^*$};
 \node[below] at (250,0) {$Q^*$};
+\draw[dashed, thick] (250,250) -- (0,250);
 \end{tikzpicture}
