@@ -35,8 +35,6 @@ Sometimes supply and demand don't cross between the floor and the ceiling.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-shortage.svg" alt="Shortage in the federal funds market. Demand starts far to the right, so it does not cross supply below the discount rate. The federal funds rate equals the DR, with quantity supplied Q S less than quantity demanded Q D."></figure>
 
-## Concurrent Shifts
-
 In the federal funds market, supply and demand almost always shift at the same time, since the same banks are on both sides. Suppose mortgages suddenly become much more profitable.
 
 - Banks want to use their excess reserves for mortgages instead of lending them to other banks, so supply decreases.

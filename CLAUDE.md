@@ -130,7 +130,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Dual Mandate); keep most of the Value of the Financial System list; never mention the Phillips curve; figures in
   `_figures/money-and-banking/money-and-the-federal-reserve-chapter/`), 5 Monetary Policy (first draft finished Dec 22, 2026, reviewed by Colin; follows the plan under Yearly updates; reuses Chapter 3's
   AD graphs, Chapter 1's loanable funds supply-increase graph and Chapter 4's `ch-rates.svg`; no figures of its own yet), 6 Federal Funds Market (first draft Dec 22, 2026, not yet reviewed by Colin; follows notes section 9 in order: Market Setup,
-  Surplus and Shortage, Concurrent Shifts, Increasing and Decreasing the Money Supply (graphs only, the words are in Chapter 5),
+  Surplus and Shortage (which also covers concurrent shifts; Colin didn't want its own section), Increasing and Decreasing the Money Supply (graphs only, the words are in Chapter 5),
   Federal Funds Rate Drives All Rates; figures in `_figures/money-and-banking/federal-funds-market-chapter/`), 7 Time Value of Money (first draft finished Dec 21, 2026, approved by Colin as is; sections Future Value, Present Value,
   Fisher Equation (subsection Inflation and Interest Rates), Risk; figures in `_figures/money-and-banking/time-value-of-money-chapter/`), and
   12 Prediction Markets; the rest say "coming soon" but already
