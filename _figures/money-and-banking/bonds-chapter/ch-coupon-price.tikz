@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.01]
+\draw[thick,->] (0,0) -- (0,400) node[above] {Price (\$)};
+\draw[thick,->] (0,0) -- (550,0) node[right] {Time};
+\draw[dashed] (0,150) -- (520,150);
+\draw[dashed] (0,270) -- (520,270);
+\node[left] at (0,150) {\$8,000};
+\node[left] at (0,270) {\$8,480};
+\foreach \x/\l in {100/1, 200/2, 300/3, 400/4} {
+  \draw[dashed] (\x,0) -- (\x,350);
+  \node[below] at (\x,0) {\l\ yr};
+}
+\foreach \s in {0,100,200,300} {
+  \draw[thick, domain=0:100, samples=40, smooth, variable=\t] plot ({\s+\t},{150+120*(exp(\t/100)-1)/(exp(1)-1)});
+}
+\end{tikzpicture}

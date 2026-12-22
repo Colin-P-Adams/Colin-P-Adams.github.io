@@ -116,6 +116,8 @@ $$
 
 The price of a coupon bond rises until each coupon is paid, then drops back down once the coupon has been paid, as long as the interest rate doesn't change.
 
+<figure><img src="/images/money-and-banking/bonds/ch-coupon-price.svg" alt="Price of the coupon bond over its 4 years. The price starts at $8,000, curves up to $8,480 just before the first coupon at 1 year, then drops back to $8,000 once the coupon is paid. The same pattern repeats at 2, 3 and 4 years, when the bond ends."></figure>
+
 ### Fixed Payment Bond
 
 A **Fixed Payment Bond** makes payments of the same size for a set number of years, with no large payment at the end. Mortgages, car loans and home equity lines of credit work this way.
@@ -136,13 +138,33 @@ The price of a bond is very sensitive to when its payments are made.
 
 ### Consol
 
-A **Consol**, also called a perpetuity, pays the same amount every year forever. It is like a fixed payment bond that never ends, and it is the least common type of bond. Its present value has a simple formula.
+A **Consol**, also called a perpetuity, pays the same amount every year forever. It is like a fixed payment bond that never ends, and it is the least common type of bond.
+
+How can payments that never end have a price? Suppose a consol pays $150 a year and the interest rate is 6%. Its price is the present value of every payment.
+
+$$
+\text{Present Value} = \frac{\$150}{1.06} + \frac{\$150}{1.06^2} + \frac{\$150}{1.06^3} + \dots
+$$
+
+Each payment is worth less than the one before it, and payments far in the future are worth almost nothing today. The table shows the present value of single payments and the total present value of all payments up to that year.
+
+| Year | Present Value of That Payment | Total Present Value So Far |
+|:---:|---:|---:|
+| 1 | $141.51 | $141.51 |
+| 10 | $83.76 | $1,104.01 |
+| 25 | $34.95 | $1,917.50 |
+| 50 | $8.14 | $2,364.28 |
+| 100 | $0.44 | $2,492.63 |
+| 200 | $0.00 | $2,499.98 |
+{: .narrow}
+
+Adding more payments raises the total by less and less, so the price approaches a limit. That limit has a simple formula.
 
 $$
 \text{Present Value} = \frac{\text{Payment}}{\text{Interest Rate}}
 $$
 
-If a consol pays $150 a year and the interest rate is 6%, it is worth $$\$150 / 0.06 = \$2{,}500$$.
+This consol is worth $$\$150 / 0.06 = \$2{,}500$$, the number the table approaches.
 
 No one can actually owe someone payments forever, so why learn consols? They are very useful for retirement planning. Suppose you want to live off $90,000 a year in retirement and expect to earn a 6% return. How much do you need when you retire?
 
