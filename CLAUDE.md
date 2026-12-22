@@ -123,7 +123,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Markets). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
   numbered sections, Origins of Money (only subsection: Functions of Money) and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics,
   3 Keynesian Economics (first draft finished Dec 21, 2026, reviewed by Colin; its figures are in
-  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 4 Federal Reserve and Money Supply (first draft Dec 22, 2026, not yet reviewed by Colin; combines notes sections 5 and 6
+  `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 4 Money and the Federal Reserve (slug `federal-reserve-and-money-supply`; first draft Dec 22, 2026, not yet reviewed by Colin; combines notes sections 5 and 6
   in a new order Colin chose: Value of the Financial System, How Banks Create Money, What Is Money, Federal Reserve (subsection
   Dual Mandate); keep most of the Value of the Financial System list; never mention the Phillips curve; figures in
   `_figures/money-and-banking/federal-reserve-and-money-supply-chapter/`), 7 Time Value of Money (first draft finished Dec 21, 2026, approved by Colin as is; sections Future Value, Present Value,
@@ -197,7 +197,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   listed categories. Update the table, add the new year to the graph, update footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
 
-- **Federal Reserve and Money Supply graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites
+- **Money and the Federal Reserve graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites
   `ch-money-supply.tikz` (M1, M2) and `ch-rates.tikz` (unemployment, CPI inflation, 30-year mortgage); then rebuild the figures
   and update the "as of" months in footnotes 2 and 4 and the M1/M2 totals in the text.
 

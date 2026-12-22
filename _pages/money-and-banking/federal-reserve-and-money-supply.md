@@ -1,5 +1,5 @@
 ---
-title: "Federal Reserve and Money Supply"
+title: "Money and the Federal Reserve"
 permalink: /money-and-banking/federal-reserve-and-money-supply/
 ---
 
