@@ -5,7 +5,7 @@ permalink: /money-and-banking/monetary-policy/
 
 {% include money-and-banking/toc %}
 
-The Federal Reserve can't hire workers or set prices, but it can change how much money there is. This chapter covers how the Fed uses the money supply to steady the economy, the tools it uses to increase or decrease the money supply, and how this compares to fiscal policy.
+Monetary policy can do the same job as fiscal policy without Congress passing a single law. This chapter covers how it works, using the tools the Fed has developed over more than 100 years.
 
 ## Goal of Monetary Policy
 
