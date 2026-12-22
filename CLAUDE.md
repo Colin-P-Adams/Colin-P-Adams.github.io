@@ -26,7 +26,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   and tell Colin.
 - **The book is shorter than the lecture notes.** The notes hold everything Colin might say in class. In the book,
   keep the 2 or 3 best examples in any list, not all of them.
-- **Use different numbers than the lecture notes** in every worked example, so students see a second example.
+- **Use different numbers than the lecture notes and the practice problems** in every worked example (dollar amounts, rates and years, including ones that give the same answer), so students see a new example.
   Real-world facts and rules stay as they are (e.g., Kalshi's 0.07 fee, Polymarket's $750 bond, real cases).
 - **Future-proof.** Prefer generic wording ("the next presidential election", "the Chair of the Fed"). A fact that
   can change gets "as of 2027", written in the present tense ("As of 2027, 39 states allow…"). Historical events keep their real dates (e.g., "confirmed in May 2026").

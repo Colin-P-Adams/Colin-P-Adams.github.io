@@ -5,34 +5,34 @@ permalink: /money-and-banking/bonds/
 
 {% include money-and-banking/toc %}
 
-Bonds are one of the main ways governments and businesses borrow money, and they are where the present value tools from {% include money-and-banking/chapter page="time-value-of-money" %} pay off. This chapter covers what a bond is, how to price one, the four types of bonds, and the market where bonds are bought and sold.
+Bonds are one of the main ways governments and businesses borrow money. This chapter covers how bonds work, the main types of bonds, and the market where they are bought and sold, giving us the tools to understand why bonds matter so much to the economy.
 
 ## Characteristics
 
 A **Bond** is a promise of future payments. It works like an IOU: the borrower receives money today and promises to pay it back, with interest, later. Bonds are generally seen as fairly safe. They trade in two markets. New bonds are issued in the **Primary Market**, where the borrower receives money today in exchange for the promise of future payments. Existing bonds are sold by whoever holds them in the **Secondary Market**, where the buyer receives all of the bond's remaining payments. This is the market we focus on.
 
-What is a bond worth? Its fair price is the present value of all of its payments. Suppose a bond pays $500 a year for the next two years and the interest rate is 4%.
+What is a bond worth? Its fair price is the present value of all of its payments. Suppose a bond pays $800 a year for the next two years and the interest rate is 5%.
 
 $$
 \begin{aligned}
-\text{Fair Price} &= \frac{\$500}{1.04} + \frac{\$500}{1.04^2}\\
-    &= \$480.77 + \$462.28\\
-    &= \$943.05
+\text{Fair Price} &= \frac{\$800}{1.05} + \frac{\$800}{1.05^2}\\
+    &= \$761.90 + \$725.62\\
+    &= \$1{,}487.53
 \end{aligned}
 $$
 
-If this bond sells for less than $943.05, it's a good deal, and people will buy it. If it sells for much more, no one will buy it. Trading pushes its price toward $943.05.
+If this bond sells for less than $1,487.53, it's a good deal, and people will buy it. If it sells for much more, no one will buy it. Trading pushes its price toward $1,487.53.
 
 A few terms describe every bond.
 
 - **Face Value**, also called par value, is the amount borrowed when the bond is issued. Most bonds have a $1,000 face value.
-- The **Coupon Rate** is the yearly interest paid on the face value. A bond with a $1,000 face value and a 6% coupon rate pays a $60 coupon payment every year until maturity.
+- The **Coupon Rate** is the yearly interest paid on the face value. A bond with a $1,000 face value and an 8% coupon rate pays an $80 coupon payment every year until maturity.
 
   $$
   \text{Coupon Payment} = \text{Coupon Rate} \times \text{Face Value}
   $$
 
-- **Maturity** is the date when the face value is repaid and the bond ends. It can be a few weeks away or 30 years away. At maturity, the borrower pays the last coupon and the face value, so the bond above pays $1,060 in its final year.
+- **Maturity** is the date when the face value is repaid and the bond ends. It can be a few weeks away or 30 years away. At maturity, the borrower pays the last coupon and the face value, so the bond above pays $1,080 in its final year.
 - The **Bond Price** is what the bond is actually worth today: the present value of its coupons and face value.
 - The **Discount Rate** is the return an investor could earn on another investment with similar risk, also called the prevailing interest rate. This is a different discount rate from the one the Fed charges banks in {% include money-and-banking/chapter page="monetary-policy" %}.
 
@@ -44,25 +44,25 @@ Comparing the coupon rate to the discount rate tells you how the bond's price co
 
 This means that when the discount rate increases, the price of every existing bond decreases. Interest rates and bond prices move in opposite directions.
 
-Suppose a bond has a $1,000 face value, 3 years to maturity, a 6% coupon rate, and a 4% discount rate. It pays a $60 coupon each year, plus the $1,000 face value at maturity.
+Suppose a bond has a $2,000 face value, 4 years to maturity, a 5% coupon rate, and a 3% discount rate. It pays a $100 coupon each year, plus the $2,000 face value at maturity.
 
 $$
 \begin{aligned}
-\text{Bond Price} &= \frac{\$60}{1.04} + \frac{\$60}{1.04^2} + \frac{\$1{,}060}{1.04^3}\\
-    &= \$57.69 + \$55.47 + \$942.34\\
-    &= \$1{,}055.50
+\text{Bond Price} &= \frac{\$100}{1.03} + \frac{\$100}{1.03^2} + \frac{\$100}{1.03^3} + \frac{\$2{,}100}{1.03^4}\\
+    &= \$97.09 + \$94.26 + \$91.51 + \$1{,}865.82\\
+    &= \$2{,}148.68
 \end{aligned}
 $$
 
-The price is above the $1,000 face value, since the coupon rate is greater than the discount rate.
+The price is above the $2,000 face value, since the coupon rate is greater than the discount rate.
 
-Now suppose a bond has a $1,000 face value, 12 years to maturity, a 0% coupon rate, and a 6% discount rate. Should you buy it for $480?
+Now suppose a bond has a $1,000 face value, 20 years to maturity, a 0% coupon rate, and a 4% discount rate. Should you buy it for $470?
 
 $$
-\text{Bond Price} = \frac{\$1{,}000}{1.06^{12}} = \$496.97
+\text{Bond Price} = \frac{\$1{,}000}{1.04^{20}} = \$456.39
 $$
 
-Yes. The bond is worth $496.97, more than its $480 price.
+No. The bond is worth $456.39, less than its $470 price.
 
 ## Types
 
@@ -72,22 +72,22 @@ There are four types of bonds.
 
 A **Zero Coupon Bond** makes one payment at maturity and no coupon payments along the way. It is the simplest type of bond. US government savings bonds and loans to friends and family work this way.
 
-Suppose you will pay a lender $1,000 in 8 years and the discount rate is 4%. How much can you sell this bond for today?
+Suppose you will pay a lender $5,000 in 6 years and the discount rate is 4%. How much can you sell this bond for today?
 
 $$
-\text{Bond Price} = \frac{\$1{,}000}{1.04^8} = \$730.69
+\text{Bond Price} = \frac{\$5{,}000}{1.04^6} = \$3{,}951.57
 $$
 
-To get $730.69 today, you have to pay back $1,000 in 8 years. Now suppose someone buys this bond for $730.69, and 2 years later the interest rate is 7%.
+To get $3,951.57 today, you have to pay back $5,000 in 6 years. Now suppose someone buys this bond for $3,951.57, and 2 years later the interest rate is 7%.
 
 $$
-\text{Bond Price} = \frac{\$1{,}000}{1.07^6} = \$666.34
+\text{Bond Price} = \frac{\$5{,}000}{1.07^4} = \$3{,}814.48
 $$
 
 The price fell, even though the bond is 2 years closer to maturity, because the interest rate rose. The price the buyer originally paid doesn't matter. If the interest rate had stayed at 4% instead, the price would have risen.
 
 $$
-\text{Bond Price} = \frac{\$1{,}000}{1.04^6} = \$790.31
+\text{Bond Price} = \frac{\$5{,}000}{1.04^4} = \$4{,}274.02
 $$
 
 As long as the interest rate doesn't change, a bond's price rises as it gets closer to maturity, since you are closer to getting your money back.
@@ -96,19 +96,19 @@ As long as the interest rate doesn't change, a bond's price rises as it gets clo
 
 A **Coupon Bond** pays coupons every year based on the coupon rate when it was issued, then repays the face value at maturity. Corporate bonds and some government bonds work this way. When a coupon bond is issued, the coupon rate is the discount rate, so its price equals its face value.
 
-Suppose you borrow $5,000 today at a 5% coupon rate for 3 years. You pay $250 at the end of each of the first two years and $5,250 at the end of the third.
+Suppose you borrow $8,000 today at a 6% coupon rate for 4 years. You pay $480 at the end of each of the first three years and $8,480 at the end of the fourth.
 
 $$
-\text{Bond Price} = \frac{\$250}{1.05} + \frac{\$250}{1.05^2} + \frac{\$5{,}250}{1.05^3} = \$5{,}000
+\text{Bond Price} = \frac{\$480}{1.06} + \frac{\$480}{1.06^2} + \frac{\$480}{1.06^3} + \frac{\$8{,}480}{1.06^4} = \$8{,}000
 $$
 
-If the price were anything other than $5,000, one side would be getting a bad deal. Now the bond moves to the secondary market. What is it worth 6 months later, if the discount rate stays at 5%? Every payment is now 6 months closer.
+If the price were anything other than $8,000, one side would be getting a bad deal. Now the bond moves to the secondary market. What is it worth 3 months later, if the discount rate stays at 6%? Every payment is now 3 months closer.
 
 $$
 \begin{aligned}
-\text{Bond Price} &= \frac{\$250}{1.05^{0.5}} + \frac{\$250}{1.05^{1.5}} + \frac{\$5{,}250}{1.05^{2.5}}\\
-    &= \$243.98 + \$232.36 + \$4{,}647.14\\
-    &= \$5{,}123.48
+\text{Bond Price} &= \frac{\$480}{1.06^{0.75}} + \frac{\$480}{1.06^{1.75}} + \frac{\$480}{1.06^{2.75}} + \frac{\$8{,}480}{1.06^{3.75}}\\
+    &= \$459.47 + \$433.47 + \$408.93 + \$6{,}815.52\\
+    &= \$8{,}117.39
 \end{aligned}
 $$
 
@@ -118,16 +118,16 @@ The price of a coupon bond rises until each coupon is paid, then drops back down
 
 A **Fixed Payment Bond** makes payments of the same size for a set number of years, with no large payment at the end. Mortgages, car loans and home equity lines of credit work this way.
 
-Suppose you will pay $5,000 a year for 4 years, starting one year from today, at a 5% discount rate. How much will you receive today?
+Suppose you will pay $3,000 a year for 6 years, starting one year from today, at a 4% discount rate. How much will you receive today?
 
 $$
-\text{Loan Today} = \frac{\$5{,}000}{1.05} + \frac{\$5{,}000}{1.05^2} + \frac{\$5{,}000}{1.05^3} + \frac{\$5{,}000}{1.05^4} = \$17{,}729.75
+\text{Loan Today} = \frac{\$3{,}000}{1.04} + \frac{\$3{,}000}{1.04^2} + \dots + \frac{\$3{,}000}{1.04^6} = \$15{,}726.41
 $$
 
-You would receive $17,729.75 today and repay $20,000 over 4 years, just like a car loan. Now suppose someone buys this same loan one day before the first payment, about a year from now. Every payment is a year closer, and the first one is paid right away.
+You would receive $15,726.41 today and repay $18,000 over 6 years, just like a car loan. Now suppose someone buys this same loan one day before the first payment, about a year from now. Every payment is a year closer, and the first one is paid right away.
 
 $$
-\text{Bond Price} = \$5{,}000 + \frac{\$5{,}000}{1.05} + \frac{\$5{,}000}{1.05^2} + \frac{\$5{,}000}{1.05^3} = \$18{,}616.24
+\text{Bond Price} = \$3{,}000 + \frac{\$3{,}000}{1.04} + \dots + \frac{\$3{,}000}{1.04^5} = \$16{,}355.47
 $$
 
 The price of a bond is very sensitive to when its payments are made.
@@ -140,18 +140,18 @@ $$
 \text{Present Value} = \frac{\text{Payment}}{\text{Interest Rate}}
 $$
 
-If a consol pays $200 a year and the interest rate is 4%, it is worth $$\$200 / 0.04 = \$5{,}000$$.
+If a consol pays $150 a year and the interest rate is 6%, it is worth $$\$150 / 0.06 = \$2{,}500$$.
 
-No one can actually owe someone payments forever, so why learn consols? They are very useful for retirement planning. Suppose you want to live off $80,000 a year in retirement and expect to earn a 4% return. How much do you need when you retire?
-
-$$
-\text{Present Value} = \frac{\$80{,}000}{0.04} = \$2{,}000{,}000
-$$
-
-If you treated retirement as a 50-year fixed payment bond instead, you would need $1,718,574.77. You don't know how long you will live in retirement, so planning for payments forever is safer, and it's much easier to calculate. If you are 25 and plan to retire at 60, how much do you need to invest today?
+No one can actually owe someone payments forever, so why learn consols? They are very useful for retirement planning. Suppose you want to live off $90,000 a year in retirement and expect to earn a 6% return. How much do you need when you retire?
 
 $$
-\text{Present Value} = \frac{\$2{,}000{,}000}{1.04^{35}} = \$506{,}830.94
+\text{Present Value} = \frac{\$90{,}000}{0.06} = \$1{,}500{,}000
+$$
+
+If you treated retirement as a 40-year fixed payment bond instead, you would need $1,354,166.72. You don't know how long you will live in retirement, so planning for payments forever is safer, and it's much easier to calculate. If you are 30 and plan to retire at 65, how much do you need to invest today?
+
+$$
+\text{Present Value} = \frac{\$1{,}500{,}000}{1.06^{35}} = \$195{,}157.83
 $$
 
 ## Bond Market
@@ -174,7 +174,7 @@ There are two ways to draw the bond market. They look different, but they show t
 
 Only two things change between the versions, and both come from what a bond is.
 
-1. **Savers and borrowers switch sides.** Buying a bond is lending money, and selling a bond is borrowing money. A saver who supplies $1,000 of loanable funds is the same person as a saver who demands one $1,000 bond.
+1. **Savers and borrowers switch sides.** Buying a bond is lending money, and selling a bond is borrowing money. A saver who supplies $2,000 of loanable funds is the same person as a saver who demands one $2,000 bond.
 2. **The vertical axis flips.** Interest rates and bond prices move in opposite directions, so a higher interest rate in one version is a lower bond price in the other.
 
 Because of this, every change shows up in both versions as a mirror image. Suppose the government borrows more by issuing more bonds. In the loanable funds version, borrowers want more money, so demand increases and the interest rate rises. In the goods market version, borrowers sell more bonds, so supply increases and the price of bonds falls. A lower bond price is a higher interest rate, so both versions say the same thing. The quantity increases in both, since more money is borrowed through more bonds.
