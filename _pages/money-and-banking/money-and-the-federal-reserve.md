@@ -6,7 +6,7 @@ redirect_from: /money-and-banking/federal-reserve-and-money-supply/
 
 {% include money-and-banking/toc %}
 
-Money and banks can't be separated. Most of the money in the economy is created by banks, not printed by the government, and the system that creates it only works when people trust it. This chapter covers why the financial system matters, how banks create money, what counts as money, and the institution created to keep the whole system stable: the Federal Reserve.
+Money and banks are linked and cannot be separated. Most of the money in the economy is created by banks, not printed by the government. The US uses fiat money, which only works as long as people trust it, and keeping that trust is the job of the Federal Reserve.
 
 ## Value of the Financial System
 
