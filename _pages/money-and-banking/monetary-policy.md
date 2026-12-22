@@ -47,7 +47,7 @@ The Fed has three ways to increase the money supply. Each one lowers the federal
 
 **Open market purchases.** The Fed buys bonds with new money that didn't exist before. During COVID, the Fed bought nearly $5 trillion this way.
 
-The new money increases the money supply giving banks excess reserves. Banks, now with excess reserves, are more willing to lend to each other, so the federal funds rate falls. Banks now have a lower penalty for running short on reserves, so they lend more aggressively, increasing the money supply a lot more. 
+The new money increases the money supply and gives banks excess reserves. With excess reserves, banks are more willing to lend to each other, so the federal funds rate falls. Banks now face a lower penalty for running short of reserves, so they lend more aggressively, which increases the money supply even more.
 
 **Lowering the required reserve rate.** Suppose the Fed lowers the required reserve rate from 10% to 4%, and there is $200,000 in currency.
 
@@ -65,13 +65,19 @@ $$
 
 Banks suddenly have excess reserves without any new money. As with open market purchases, the federal funds rate falls, banks lend more aggressively, and the money supply increases a lot. This tool is very quick for the Federal Reserve to implement since it only gives banks more flexibility.
 
-**Lowering the discount rate below the federal funds rate.** Suppose a bank has $300 million in deposits and $28 million in reserves, and the required reserve rate is 10%. It needs $2 million more in reserves. The discount rate is 6% and the federal funds rate is 4%, so the bank borrows from other banks at 4%. Now suppose the Fed lowers the discount rate to 3%. Banks now borrow from the Fed, the federal funds rate falls, banks lend more aggressively, and the money supply increases a lot.
+**Lowering the discount rate below the federal funds rate.** Suppose a bank is $2 million short of its required reserves. It will borrow wherever the rate is lowest.
 
-Lowering the discount rate only works if it goes below the federal funds rate. If the discount rate falls from 6% to 5% while the federal funds rate is 4%, banks still borrow from each other and nothing changes. The ceiling doesn't bind, just as a legal limit of $100 on a movie ticket that costs $15 doesn't change anything.
+| | Before | After |
+|:---|:---|:---|
+| Discount rate | 6% | 3% |
+| Federal funds rate | 4% | 3% or lower |
+{: .narrow}
 
-Additionally, banks will now be willing to lend to other banks at a lower amount, less than 3%. This lowers the federal funds rate below the new discount rate since the discount rate is a price ceiling for the FFR. In practice banks seldomly borrow from the Fed since banks are always willing to loan to each other at a lower interest rate than the Fed will charge them. 
+Before, the bank borrows from other banks at 4%. After the Fed lowers the discount rate to 3%, no bank will pay another bank more than 3%, since the discount rate is a ceiling on the federal funds rate. The federal funds rate falls, banks lend more aggressively, and the money supply increases a lot. In practice, banks seldom borrow from the Fed, since other banks are willing to lend to them for less than the Fed charges.
 
-**What about interest on reserves?** Lowering the interest on reserves cannot be used to increase the money supply as we will see in the following section.
+Lowering the discount rate only works if it goes below the federal funds rate. If it falls from 6% to 5% while the federal funds rate is 4%, nothing changes. The ceiling doesn't bind, just as a legal limit of $100 on a movie ticket that costs $15 doesn't change anything.
+
+**What about interest on reserves?** Lowering the interest on reserves cannot be used to increase the money supply, as we will see in the next section.
 
 ## Decreasing the Money Supply
 
