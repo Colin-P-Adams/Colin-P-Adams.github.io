@@ -10,9 +10,9 @@ Money and banks are linked and cannot be separated. Most of the money in the eco
 
 ## Value of the Financial System
 
-I believe money and a functioning financial system to be the most important invention in human history. Without it, starting a business, improving technology, buying a home and all other activities would be much harder. Here is what it does for us.
+I believe money and a functioning financial system are together the most important invention in human history. Without them, starting a business, improving technology, buying a home and almost everything else would be much harder. Here is what it does for us.
 
-1. **It reduces responcibilies of the government** When the financial system works, saving turns into spending, Say's Law holds and the economy fixes itself, just as classical economics says.
+1. **It reduces the government's responsibilities.** When the financial system works, saving turns into spending, Say's Law holds and the economy fixes itself, just as classical economics says.
 2. **It makes borrowing possible.** Money is borrowed for the most important things people do:
    - Starting a business, which creates jobs and new products
    - Buying a home, the "American dream"
@@ -26,9 +26,31 @@ I believe money and a functioning financial system to be the most important inve
 
 When you think of money, you should think of banks. Fifty years ago, many people were paid in cash and kept it at home. Today, most paychecks are direct deposited and purchases are made with debit or credit cards, so almost all money sits in a bank. Money moves from bank to bank, and people rarely touch it.
 
-Banks make money by lending out deposits and charging interest, so they wish to lend out as much as possible. The **Required Reserve Rate** is the share of deposits a bank must keep on hand instead of lending out. It makes banks less likely to run out of money when depositors want it back. Any reserves above the required amount are **Excess Reserves**. The required reserve rate was 10% from 1992 to 2020. As of 2027, it is 0%.
+Banks make money by lending out deposits and charging interest, so they want to lend out as much as possible. The **Required Reserve Rate** is the share of deposits a bank must keep on hand instead of lending out. It makes banks less likely to run out of money when depositors want it back. Any reserves above the required amount are **Excess Reserves**. The required reserve rate was 10% from 1992 to 2020. As of 2027, it is 0%.
 
-Suppose there is $400,000 in currency in the economy and the required reserve rate is 20%. Here is what happens as the money moves through banks.
+Suppose a bank has $100,000 in deposits and the required reserve rate is 20%. The bank must keep $20,000 in reserves.
+
+$$
+\begin{aligned}
+\text{Required Reserves} &= \text{Deposits} \times \text{Required Reserve Rate}\\
+    &= \$100{,}000 \times 0.20\\
+    &= \$20{,}000
+\end{aligned}
+$$
+
+If the bank keeps $25,000 in reserves, it has $5,000 in excess reserves.
+
+$$
+\begin{aligned}
+\text{Excess Reserves} &= \text{Reserves} - \text{Required Reserves}\\
+    &= \$25{,}000 - \$20{,}000\\
+    &= \$5{,}000
+\end{aligned}
+$$
+
+The bank earns no interest on this $5,000, so banks generally try to keep as little in excess reserves as possible.
+
+Now suppose there is $400,000 in currency in the whole economy and the required reserve rate is still 20%. Here is what happens as the money moves through banks.
 
 1. All $400,000 is eventually deposited in banks. The banks keep 20% ($80,000) and lend out the other $320,000.
 2. The borrowers spend the $320,000, and the stores that receive it deposit it in their banks. Those banks keep $64,000 and lend out $256,000.
