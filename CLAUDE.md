@@ -214,8 +214,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
 
 - **Monetary Policy chapter plan (agreed Dec 22, 2026):** combines notes sections 7 and 8. Sections: Goal of Monetary Policy
   (same goal as counter-cyclical fiscal policy, refer to Chapter 3; AD graphs for increasing and decreasing the money supply;
-  the rates graph `ch-rates.svg`); Changing the Money Supply (the Fed decides, the Treasury prints; the five tools, each with
-  both directions and which direction it works well in; a summary table); Monetary vs Fiscal Policy (the five criticisms from
+  the rates graph `ch-rates.svg`); Fed's Tools (the Fed decides, the Treasury prints; what each of the five tools is, no
+  directions); Increasing the Money Supply and Decreasing the Money Supply (the tools that work in that direction, each step by
+  step, ending with why the remaining tool doesn't work; the summary table ends Decreasing); Monetary vs Fiscal Policy (the five criticisms from
   Chapter 3 in order). Say "full employment", never "inflationary gap" (Keynesian view). Keep the federal funds rate short;
   ceiling, floor and targeting go in Federal Funds Market.
 

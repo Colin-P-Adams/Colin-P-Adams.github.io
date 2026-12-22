@@ -5,7 +5,7 @@ permalink: /money-and-banking/monetary-policy/
 
 {% include money-and-banking/toc %}
 
-The Federal Reserve can't hire workers or set prices, but it can change how much money there is. This chapter covers how the Fed uses the money supply to steady the economy, the five tools it uses to change the money supply, and how this compares to fiscal policy.
+The Federal Reserve can't hire workers or set prices, but it can change how much money there is. This chapter covers how the Fed uses the money supply to steady the economy, the tools it uses to increase or decrease the money supply, and how this compares to fiscal policy.
 
 ## Goal of Monetary Policy
 
@@ -33,24 +33,33 @@ The graph below shows the unemployment rate, the inflation rate and the 30-year 
 
 <figure class="wide"><img src="/images/money-and-banking/money-and-the-federal-reserve/ch-rates.svg" alt="Line graph of the 30-year mortgage rate, the unemployment rate and the inflation rate from 1971 to 2026. Mortgage rates peak above 18 percent in 1981, fall below 3 percent in late 2020, and rise to about 7 percent by 2026. Inflation peaks near 15 percent in 1980, falls below zero in 2009, and spikes to about 9 percent in 2022. Unemployment peaks near 11 percent in 1982, about 10 percent in 2009, and about 15 percent in April 2020."></figure>
 
-## Changing the Money Supply
+## Fed's Tools
 
 The Fed decides how much money there should be, which is the hard part. It doesn't print money. The US Treasury, part of the federal government, prints it when the Fed tells it to, which is the easy part. The real problem is getting new money into the economy, or taking money out. The Fed has five tools for this.
 
-### Open Market Operations
+1. **Open Market Operations** are the Fed buying or selling things in the economy, usually government bonds that already exist. They are very fast, but intrusive: the Fed doesn't want to own large amounts of anything.
+2. **The required reserve rate** from {% include money-and-banking/chapter page="money-and-the-federal-reserve" %} sets the money multiplier, and so the most money there can be.
+3. **The discount rate.** Banks that need reserves can borrow from two places. The **Discount Rate (DR)** is the interest rate they pay when they borrow from the Fed, and the **Federal Funds Rate (FFR)** is the interest rate they pay when they borrow from other banks. Like anyone, banks borrow wherever the rate is lowest. Banks can borrow as much as they want from the Fed, so they will never pay another bank more than the discount rate. This makes the discount rate a **Price Ceiling** on the federal funds rate, a maximum price.
+4. **Interest on Reserves (IOR)** is the interest rate the Fed pays banks on reserves they keep at the Fed. In {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}, excess reserves earned no interest. Reserves kept at the Fed do earn interest, just less than banks could earn by lending them out. Banks can keep money at the Fed with no risk and get it back at any time, so they will never lend to another bank for less than the interest on reserves. This makes the interest on reserves a **Price Floor** on the federal funds rate, a minimum price.
+5. **Federal Funds Rate Targeting.** Banks set the federal funds rate through supply and demand, so the Fed can't set it directly. But it can trap the federal funds rate between the ceiling and the floor, by setting the discount rate just above the rate it wants and the interest on reserves just below it. {% include money-and-banking/chapter page="federal-funds-market" title=true %} shows how this works.
 
-**Open Market Operations** are the Fed buying or selling things in the economy, usually government bonds that already exist.
+The federal funds rate is the Fed's most important tool and the least intrusive. To see why, suppose a bank has $5 million in excess reserves. It can keep the money at the Fed and earn the interest on reserves, which creates no new money. Or it can lend the money to another bank or to customers, which increases the money supply through the money multiplier. A low federal funds rate makes it cheap for banks to borrow reserves if they run short, so they lend more aggressively and keep fewer excess reserves. A high federal funds rate makes banks skittish, so they lend less.
 
-- **Open market purchases** increase the money supply. The Fed pays with new money that didn't exist before. During COVID, the Fed bought nearly $5 trillion this way.
-- **Open market sales** decrease the money supply. The Fed sells bonds it already owns and deletes the money it receives.
+Each of the other four tools also changes the federal funds rate, and that effect is much bigger than the tool's direct effect.
 
-Both are very fast. Their downside is that they are intrusive: the Fed doesn't want to own large amounts of anything. Open market sales have a second limit: the Fed can only sell what it has already bought.
+## Increasing the Money Supply
 
-### Required Reserve Rate
+The Fed has three ways to increase the money supply. Each one lowers the federal funds rate, which is where most of the increase comes from.
 
-The required reserve rate from {% include money-and-banking/chapter page="money-and-the-federal-reserve" %} sets the money multiplier, and so the most money there can be.
+**Open market purchases.** The Fed buys bonds with new money that didn't exist before. During COVID, the Fed bought nearly $5 trillion this way.
 
-**Lowering the required reserve rate** quickly increases the money supply. Suppose the Fed lowers it to 4%, and there is $200,000 in currency.
+1. The new money increases the money supply.
+2. Banks now have excess reserves.
+3. Banks are more willing to lend to each other, so the federal funds rate falls.
+4. With a lower penalty for running short of reserves, banks lend more aggressively.
+5. The money supply increases a lot.
+
+**Lowering the required reserve rate.** Suppose the Fed lowers the required reserve rate to 4%, and there is $200,000 in currency.
 
 $$
 \text{Money Multiplier} = \frac{1}{0.04} = 25
@@ -64,48 +73,38 @@ $$
 \end{aligned}
 $$
 
-**Raising the required reserve rate** does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate years in advance, so banks have time to build up their reserves.
+Banks suddenly have excess reserves without any new money. As with open market purchases, the federal funds rate falls, banks lend more aggressively, and the money supply increases a lot. This is very quick and easy.
 
-### Discount Rate
+**Lowering the discount rate below the federal funds rate.** Suppose a bank has $300 million in deposits and $28 million in reserves, and the required reserve rate is 10%. It needs $2 million more in reserves. The discount rate is 6% and the federal funds rate is 4%, so the bank borrows from other banks at 4%. Now suppose the Fed lowers the discount rate to 3%. Banks now borrow from the Fed, the federal funds rate falls, banks lend more aggressively, and the money supply increases a lot.
 
-Banks can borrow reserves from two places, and each has its own interest rate.
+Lowering the discount rate only works if it goes below the federal funds rate. If the discount rate falls from 6% to 5% while the federal funds rate is 4%, banks still borrow from each other and nothing changes. The ceiling doesn't bind, just as a legal limit of $100 on a movie ticket that costs $15 doesn't change anything.
 
-- The **Discount Rate (DR)** is the interest rate banks pay when they borrow from the Fed.
-- The **Federal Funds Rate (FFR)** is the interest rate banks pay when they borrow from other banks.
+**What about interest on reserves?** Lowering the interest on reserves isn't used to increase the money supply.
 
-Suppose a bank has $300 million in deposits and $28 million in reserves, and the required reserve rate is 10%. It needs $2 million more in reserves. The discount rate is 6% and the federal funds rate is 4%. Like anyone, the bank borrows wherever the rate is lowest, so it borrows from other banks at 4%. Now suppose the Fed lowers the discount rate to 3%. Banks now borrow from the Fed, and that loan is new money.
+## Decreasing the Money Supply
 
-The discount rate works as a **Price Ceiling** on the federal funds rate, a maximum price. Banks can borrow as much as they want from the Fed, so they will never pay another bank more than the discount rate. If the discount rate is above the federal funds rate, the ceiling doesn't bind, and lowering it does nothing, as long as it stays above the federal funds rate. A legal limit of $100 on a movie ticket that costs $15 doesn't change anything. This means:
+The Fed has three ways to decrease the money supply. Each one raises the federal funds rate, which is where most of the decrease comes from.
 
-- Lowering the discount rate increases the money supply only if it goes below the federal funds rate.
-- Raising the discount rate never decreases the money supply. Raising a ceiling that already doesn't bind does nothing.
+**Open market sales.** The Fed sells bonds it already owns and deletes the money it receives.
 
-### Interest on Reserves
+1. Money is destroyed, which decreases the money supply.
+2. Banks have fewer excess reserves, or none.
+3. Banks worry about running short of reserves, so they are less willing to lend to each other, and the federal funds rate rises.
+4. With a harsher penalty for running short, banks get skittish and lend less.
+5. The money supply decreases a lot.
 
-**Interest on Reserves (IOR)** is the interest rate the Fed pays banks on reserves they keep at the Fed. In {% include money-and-banking/chapter page="money-and-the-federal-reserve" %}, excess reserves earned no interest. Reserves kept at the Fed do earn interest, just less than banks could earn by lending them out.
+Open market sales have a limit that purchases don't: the Fed can only sell what it has already bought.
 
-Raising the interest on reserves affects the money supply in two ways.
+**Raising the required reserve rate.** This does not easily decrease the money supply. Suppose a bank has $200 billion in deposits and $21 billion in reserves, and the Fed raises the required reserve rate from 10% to 12%. The bank now needs $24 billion in reserves, so it must borrow $3 billion. Normally it would borrow from other banks, but most banks are now short of reserves too, so there isn't enough to go around. Banks have to borrow from the Fed, and that loan is new money, which increases the money supply. To actually decrease the money supply, the Fed has to announce a higher required reserve rate years in advance, so banks have time to build up their reserves.
+
+**Raising the interest on reserves above the federal funds rate.** This affects the money supply in two ways.
 
 1. The interest is paid with new money, which increases the money supply.
-2. Banks keep more money at the Fed instead of lending it out, which decreases the money supply.
+2. Since the interest on reserves is a floor, the federal funds rate rises above it. Banks get skittish, keep more money at the Fed and lend less, which decreases the money supply.
 
-The interest on reserves also works as a **Price Floor** on the federal funds rate, a minimum price. Banks can keep money at the Fed with no risk and get it back at any time, so they will never lend to another bank for less than the interest on reserves. Raising the interest on reserves above the federal funds rate pushes the federal funds rate up and decreases the money supply. This second effect is much bigger than the first.
+The second effect is much bigger, so the money supply decreases.
 
-### Federal Funds Rate Targeting
-
-The federal funds rate is the Fed's most important tool and the least intrusive. To see why, suppose a bank has $5 million in excess reserves. It has three options.
-
-1. Keep it at the Fed and earn the interest on reserves. This creates no new money.
-2. Lend it to another bank at the federal funds rate.
-3. Lend it to customers.
-
-Options 2 and 3 both increase the money supply through the money multiplier. A low federal funds rate makes it cheap for banks to borrow reserves if they run short, so they lend more aggressively and keep fewer excess reserves. This brings the economy closer to the maximum money supply. A high federal funds rate makes banks skittish, so they lend less.
-
-Banks set the federal funds rate through supply and demand. The Fed can't set it directly, but **Federal Funds Rate Targeting** lets the Fed choose it anyway. Because the discount rate is a ceiling and the interest on reserves is a floor, the Fed sets the discount rate just above its target and the interest on reserves just below it, which traps the federal funds rate in between. {% include money-and-banking/chapter page="federal-funds-market" title=true %} shows how this works.
-
-Each of the first four tools also changes the federal funds rate, and that effect is much bigger than the tool's direct effect. When the federal funds rate falls, banks get more aggressive with loans, and the money supply increases a lot. When it rises, banks get skittish, and the money supply decreases a lot.
-
-### Summary
+**What about the discount rate?** Raising the discount rate never decreases the money supply. It is a ceiling that is already above the federal funds rate, and raising a ceiling that doesn't bind does nothing.
 
 | Tool | Increase the Money Supply | Decrease the Money Supply |
 |:---|:---|:---|
