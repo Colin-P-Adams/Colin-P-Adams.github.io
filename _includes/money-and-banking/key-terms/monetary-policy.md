@@ -1,5 +1,7 @@
 <div class="key-terms" markdown="1">
 
+**Crowding In**: When monetary policy makes it easier for others to borrow by increasing the supply of loanable funds and lowering interest rates
+
 **Discount Rate (DR)**: The interest rate banks are charged when they borrow from the Federal Reserve
 
 **Federal Funds Rate (FFR)**: The interest rate banks are charged when they borrow from or lend to other banks
