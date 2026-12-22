@@ -88,18 +88,15 @@ def money():
 
 def rgdp():
     gdp = fred("GDPC1", "1947-01")
-    rec = fred("USREC", "1947-01")
+    # Data for the interactive chart (assets/js/time-chart.js)
+    out = f"{REPO}/images/money-and-banking/classical-economics/rgdp.json"
+    rows = [[f"{int(t)}-{round((t % 1) * 12) + 1:02d}", v] for t, v in gdp]
+    import json
+    open(out, "w").write(json.dumps(rows, separators=(",", ":")))
+    # Static fallback graph (shown only if JavaScript is off)
     fx = lambda t: 60 + (t - 1947) * 480 / 80
     fy = lambda v: v / 1000 * 18
     L = [r"\begin{tikzpicture}[xscale=0.022, yscale=0.012]"]
-    # Recessions shaded
-    start = None
-    for t, v in rec + [(rec[-1][0] + 1, 0)]:
-        if v == 1 and start is None:
-            start = t
-        if v == 0 and start is not None:
-            L.append(rf"\fill[gray!25] ({fx(start):.1f},0) rectangle ({fx(t):.1f},500);")
-            start = None
     for g in range(0, 30, 5):
         L.append(rf"\draw[very thin, gray!40] (60,{fy(g*1000):.0f}) -- (540,{fy(g*1000):.0f});")
         L.append(rf"\node[left] at (60,{fy(g*1000):.0f}) {{\${g}}};")
@@ -108,11 +105,9 @@ def rgdp():
     for y in range(1950, 2030, 10):
         L.append(rf"\draw[thick] ({fx(y):.0f},0) -- ({fx(y):.0f},-12) node[below] {{{y}}};")
     L.append(r"\draw[thick, color={rgb,255:red,59;green,96;blue,100}] " + path(gdp, fx, fy) + ";")
-    L.append(r"\fill[gray!25] (60,525) rectangle (85,550); \node[anchor=west] at (88,538) {Recession};")
     L.append(r"\node[rotate=90] at (-15,250) {RGDP (\$ trillions)};")
     L.append(r"\end{tikzpicture}")
-    out = f"{REPO}/_figures/money-and-banking/classical-economics"
-    open(f"{out}/rgdp.tikz", "w").write("\n".join(L) + "\n")
+    open(f"{REPO}/_figures/money-and-banking/classical-economics/rgdp.tikz", "w").write("\n".join(L) + "\n")
     t = gdp[-1][0]
     return f"Q{round((t % 1) * 4) + 1} {int(t)}"
 

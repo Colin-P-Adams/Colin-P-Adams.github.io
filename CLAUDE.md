@@ -139,6 +139,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   `<figure><img src="/images/money-and-banking/<chapter>/<name>.svg" alt="..."></figure>` (`class="keyed"` for a graph with a key beside it, sized so its text matches the 440px market graphs;
   `class="wide"` for full text width, `class="map"` for wider
   figures).
+- **Interactive charts:** `assets/js/time-chart.js` draws a line chart with 2/5/10/25-year/All buttons and a slider
+  (`<div class="time-chart" data-src="...json" data-label="..." data-divide="1000" data-prefix="$">` with a static
+  `<figure>` fallback inside, then `<script src="/assets/js/time-chart.js"></script>`). Styles in `_sass/_book.scss`.
+  Used for RGDP in Classical Economics (data `images/money-and-banking/classical-economics/rgdp.json` from `_tools/fred_graphs.py`).
 - **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is only as wide as its contents and centered.
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
   text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look

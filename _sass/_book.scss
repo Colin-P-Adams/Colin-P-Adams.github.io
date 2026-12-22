@@ -474,3 +474,57 @@ details.collapsible-box[open] > summary::before {
   &:visited { color: $primary-color; }
   &:hover { color: mix(#000, $primary-color, 25%); }
 }
+
+/* Interactive time-series chart (assets/js/time-chart.js). */
+.book .time-chart {
+  margin: 1.5em 0;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  svg text {
+    font-size: 15px;
+    fill: $text-color;
+  }
+
+  .grid { stroke: #e5e5e5; stroke-width: 1; }
+  .axis { stroke: $text-color; stroke-width: 1.5; }
+  .series { fill: none; stroke: $primary-color; stroke-width: 2; }
+}
+
+.book .time-chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4em;
+  margin-bottom: 0.5em;
+
+  button {
+    font: inherit;
+    font-size: 0.8em;
+    padding: 0.2em 0.8em;
+    border: 1px solid $primary-color;
+    border-radius: 4px;
+    background: #fff;
+    color: $primary-color;
+    cursor: pointer;
+  }
+
+  button[aria-pressed="true"] {
+    background: $primary-color;
+    color: #fff;
+  }
+}
+
+.book .time-chart-slider {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 0.8em;
+
+  input { flex: 1; accent-color: $primary-color; }
+  span { white-space: nowrap; }
+}
