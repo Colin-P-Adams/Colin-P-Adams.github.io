@@ -114,14 +114,14 @@ How does monetary policy hold up against the five criticisms of fiscal policy fr
 
 1. **Overcooked economy**: still a problem. Increasing the money supply at full employment only creates inflation.
 2. **Perverse incentives**: still a problem. Banks take more risks when interest rates are low.
-3. **Crowding out**: monetary policy does the opposite. Increasing the money supply increases the supply of loanable funds and lowers interest rates, so it is easier for everyone else to borrow. This is sometimes called "crowding in."
+3. **Crowding out**: monetary policy does the opposite. Increasing the money supply increases the supply of loanable funds and lowers interest rates, so it is easier for everyone else to borrow. This negative crowding out is called **Crowding In**
 
    <figure><img src="/images/money-and-banking/money-and-markets/loanable-funds-supply-increase.svg" alt="Loanable funds market when the money supply increases. Supply shifts right to S prime, so the interest rate falls from I star to I prime and the quantity of loanable funds rises from Q star to Q prime."></figure>
 
 4. **Time lags**: mostly solved. The recognition lag is still there, since the Fed sees the same data as everyone else. But there is no legislative lag, because the Fed doesn't pass laws, and no implementation lag, because it can act immediately.
-5. **Debt**: monetary policy decreases government debt instead of increasing it. Creating money earns seigniorage, and the Fed normally gives its profits back to the federal government each year.
+5. **Debt**: monetary policy decreases government debt instead of increasing it. Creating money earns seigniorage, and the Fed gives these profits back to the federal government each year to pay down the national debt.
 
-Monetary policy fixes the economy faster than waiting for it to fix itself, as classical economics would, and it avoids most of the problems with fiscal policy. Since the federal funds rate is at the center of it all, {% include money-and-banking/chapter page="federal-funds-market" title=true %} looks at the market where that rate is set.
+Monetary policy fixes the economy faster than waiting for it to fix itself, as classical economics would, and it avoids many of the problems with fiscal policy. Due to this, monetary policy has become more and more popular over time. Since the federal funds rate is at the center of it all, {% include money-and-banking/chapter page="federal-funds-market" title=true %} looks at the market where that rate is set.
 
 ## Footnotes
 
