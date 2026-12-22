@@ -9,7 +9,9 @@ Bonds are one of the main ways governments and businesses borrow money. This cha
 
 ## Characteristics
 
-A **Bond** is a promise of future payments. It works like an IOU: the borrower receives money today and promises to pay it back, with interest, later. Bonds are generally seen as fairly safe. They trade in two markets. New bonds are issued in the **Primary Market**, where the borrower receives money today in exchange for the promise of future payments. Existing bonds are sold by whoever holds them in the **Secondary Market**, where the buyer receives all of the bond's remaining payments. This is the market we focus on.
+A **Bond** is a promise of future payments. It works like an IOU: the borrower receives money today and promises to pay it back, with interest, later. 
+
+Bonds are generally seen as fairly safe and trade in two markets. New bonds are issued in the **Primary Market**, where the borrower receives money today in exchange for the promise of future payments. Existing bonds are sold by whoever holds them in the **Secondary Market**, where the buyer receives all of the bond's remaining payments.
 
 What is a bond worth? Its fair price is the present value of all of its payments. Suppose a bond pays $800 a year for the next two years and the interest rate is 5%.
 
@@ -21,7 +23,7 @@ $$
 \end{aligned}
 $$
 
-If this bond sells for less than $1,487.53, it's a good deal, and people will buy it. If it sells for much more, no one will buy it. Trading pushes its price toward $1,487.53.
+If this bond sells for less than $1,487.53, it's a good deal, and people will buy it. If one tries to sell it for more, no one will buy it. Thus trading pushes its price toward its equilibrium price of $1,487.53.
 
 A few terms describe every bond.
 
@@ -32,17 +34,17 @@ A few terms describe every bond.
   \text{Coupon Payment} = \text{Coupon Rate} \times \text{Face Value}
   $$
 
-- **Maturity** is the date when the face value is repaid and the bond ends. It can be a few weeks away or 30 years away. At maturity, the borrower pays the last coupon and the face value, so the bond above pays $1,080 in its final year.
+- **Maturity** is the date when the face value is repaid and the bond ends. It can be a few weeks away or 30 years away. At maturity, the borrower pays the last coupon payment and the face value, so the bond above pays $1,080 in its final year.
 - The **Bond Price** is what the bond is actually worth today: the present value of its coupons and face value.
 - The **Discount Rate** is the return an investor could earn on another investment with similar risk, also called the prevailing interest rate. This is a different discount rate from the one the Fed charges banks in {% include money-and-banking/chapter page="monetary-policy" %}.
 
 Comparing the coupon rate to the discount rate tells you how the bond's price compares to its face value.
 
 1. When the coupon rate equals the discount rate, the price equals the face value. The bond pays the prevailing interest rate, which is why a new bond sells for its face value.
-2. When the coupon rate is greater than the discount rate, the price is greater than the face value. The bond pays more than you could get elsewhere.
-3. When the coupon rate is less than the discount rate, the price is less than the face value. You could buy a new bond with a higher coupon rate for its face value instead.
+2. When the coupon rate is greater than the discount rate, the price is greater than the face value. The bond pays more than you could get elsewhere and sells at a premium.
+3. When the coupon rate is less than the discount rate, the price is less than the face value. You could buy a new bond with a higher coupon rate for its face value instead so the bond sells at a discount.
 
-This means that when the discount rate increases, the price of every existing bond decreases. Interest rates and bond prices move in opposite directions.
+This means that when the discount rate increases, the price of every existing bond decreases. Resulting in a negative relationship between interest rates and bond prices.
 
 Suppose a bond has a $2,000 face value, 4 years to maturity, a 5% coupon rate, and a 3% discount rate. It pays a $100 coupon each year, plus the $2,000 face value at maturity.
 
