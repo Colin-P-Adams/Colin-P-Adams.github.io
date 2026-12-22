@@ -80,8 +80,10 @@ notes and his practice problems. This file is excluded from the site build (`_co
   his lecture notes to a finished chapter, without asking him.
 - **Section names:** the Classical and Keynesian chapters both open with a section called Model Setup, with a subsection for
   each curve. Keynesian sections: Model Setup, Recessionary Gaps, Full Employment, Criticisms, Classical vs Keynesian Economics.
-- **Shared examples and terms:** the coin flip bets appear in both Monetary Policy (risk aversion) and Time Value of Money (risk);
-  keep both, with different numbers. Systematic and idiosyncratic risk are defined only in Time Value of Money; Active vs
+- **Shared examples and terms:** the coin flip bets appear in Keynesian Economics (risk aversion, why counter-cyclical policy
+  smooths the economy; added Dec 22, 2026) and Time Value of Money (risk), with different numbers. Monetary Policy refers back to
+  Chapter 3 instead of repeating them. Classical Economics' Long-Run Equilibrium section has the random walk and the RGDP graph
+  (`rgdp.tikz`, from `_tools/fred_graphs.py`). Systematic and idiosyncratic risk are defined only in Time Value of Money; Active vs
   Passive Investing uses them without redefining them (not bold, no key terms).
 - **Classical Economics SRAS/AD/LRAS style** is approved: an h3 heading, then the bold full name and definition.
 
@@ -197,10 +199,18 @@ notes and his practice problems. This file is excluded from the site build (`_co
   listed categories. Update the table, add the new year to the graph, update footnote 2 and its link, and
   "As of 2027, the last surplus was in 2001". Military is DoD only.
 
-- **Money and the Federal Reserve graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites
+- **FRED graphs:** `python3 _tools/fred_graphs.py` downloads FRED data and rewrites Classical Economics' `rgdp.tikz`
+  (update its footnote 1) and
   `ch-money-supply.tikz` (M1, M2) and `ch-rates.tikz` (unemployment, CPI inflation, 30-year mortgage); then rebuild the figures
   and update the "as of" month in footnote 2 and the M1/M2 totals in the text. `ch-rates.svg` (built into the same images folder) is
   for the Monetary Policy chapter, where Colin wants it (with a FRED source footnote); it is not used in Chapter 4.
+
+- **Monetary Policy chapter plan (agreed Dec 22, 2026):** combines notes sections 7 and 8. Sections: Goal of Monetary Policy
+  (same goal as counter-cyclical fiscal policy, refer to Chapter 3; AD graphs for increasing and decreasing the money supply;
+  the rates graph `ch-rates.svg`); Changing the Money Supply (the Fed decides, the Treasury prints; the five tools, each with
+  both directions and which direction it works well in; a summary table); Monetary vs Fiscal Policy (the five criticisms from
+  Chapter 3 in order). Say "full employment", never "inflationary gap" (Keynesian view). Keep the federal funds rate short;
+  ceiling, floor and targeting go in Federal Funds Market.
 
 ## Still to do
 

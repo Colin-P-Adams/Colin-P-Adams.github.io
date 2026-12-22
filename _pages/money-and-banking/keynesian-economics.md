@@ -92,6 +92,15 @@ Prices come back down, and the economy stays at full employment. The government 
 
 Together, these two policies make up **Counter-Cyclical Fiscal Policy**, where the government pushes against whatever the economy is doing. It spends more in bad times to help people now, and it saves in good times to pay for it.
 
+Why would anyone want the government to make the good times less good? Because people are **Risk Averse**: they prefer a sure thing over a gamble. Suppose I offer you a choice between two coin flips, played for real.
+
+1. **Bet 1**: heads, you win $600,000; tails, you win $400,000.
+2. **Bet 2**: heads, you win $900,000; tails, you win $100,000.
+
+Both bets have the same expected outcome, $500,000, but most people choose bet 1. Imagine choosing bet 2 and getting tails. You still won $100,000, but you would probably be upset, since bet 1 would have paid you $300,000 more on the same flip. The best bet of all pays $500,000 on heads or tails. People don't always avoid risk (think of sports betting), but when it comes to large amounts of money and their real lives, they are very risk averse.
+
+The economy works the same way. As we saw in {% include money-and-banking/chapter page="classical-economics" %}, RGDP has grown about 3% a year on average, but not in a straight line. People are happier when the economy grows steadily every year than when it swings between booms and busts with the same average. Counter-cyclical fiscal policy tries to make the economy more like the sure bet: it makes the bad times better and the good times a little less good, smoothing out growth.
+
 ## Criticisms
 
 The expansionary fiscal policy Keynes promoted has five main problems.

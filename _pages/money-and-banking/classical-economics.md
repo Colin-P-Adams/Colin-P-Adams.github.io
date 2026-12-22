@@ -99,6 +99,12 @@ Whether the economy starts in a recessionary gap or an inflationary gap, SRAS sh
 
 <figure><img src="/images/money-and-banking/classical-economics/long-run-equilibrium.svg" alt="Long-run equilibrium. SRAS, AD, and the vertical LRAS curve all cross at the same point, at CPI star and Y N."></figure>
 
+So why does the economy ever leave long-run equilibrium? The economy is like a random walk, sometimes called a drunkard's walk: we know where it is going, but the path to get there looks almost random. Since 1947, RGDP has grown about 3% a year on average, but along the way, random events like financial crises, wars and pandemics push the economy into recessionary and inflationary gaps.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
+
+<figure class="wide"><img src="/images/money-and-banking/classical-economics/rgdp.svg" alt="Line graph of real GDP from 1947 to 2026, in trillions of dollars, with recessions shaded. RGDP rises from about 2 trillion dollars to about 25 trillion. It dips briefly during each recession, most sharply in 2008 to 2009 and in 2020, then returns to its upward path."></figure>
+
+Classical economists see these events as random and temporary. Each recession in the graph is a dip in a long upward path, and each time, the economy worked its way back.
+
 ## Assumptions of Classical Economics
 
 The economy only fixes itself if four things are true.
@@ -152,6 +158,12 @@ Financial markets don't operate perfectly all the time, and some money we save i
 <figure><img src="/images/money-and-banking/classical-economics/loanable-funds-reserves.svg" alt="Loanable funds market in a surplus. At the interest rate I star, the quantity demanded Q D is less than the quantity supplied Q S, and the gap between them is labeled reserves."></figure>
 
 When these assumptions fail, the economy may not fix itself, or may take a very long time to. That is the starting point for the second mainstream view of macroeconomics in {% include money-and-banking/chapter page="keynesian-economics" title=true %}.
+
+## Footnotes
+
+<ol class="footnotes-list">
+<li id="fn-1">RGDP and recession dates are from FRED (<a href="https://fred.stlouisfed.org/series/GDPC1">RGDP</a> and <a href="https://fred.stlouisfed.org/series/USREC">recessions</a>), through the third quarter of 2026. RGDP is measured in 2017 dollars. <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+</ol>
 
 ## Key Terms
 

@@ -36,4 +36,6 @@
 
 **Recognition Lag**: The time it takes to realize a recession is occurring
 
+**Risk Averse**: Preferring a sure thing over a risky one with the same expected outcome
+
 </div>
