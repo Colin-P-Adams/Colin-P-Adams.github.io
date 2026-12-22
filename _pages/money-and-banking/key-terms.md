@@ -27,6 +27,10 @@ These are all of the key terms from the book, organized by chapter.
 
 {% include money-and-banking/key-terms/monetary-policy.md %}
 
+## {% include money-and-banking/chapter page="federal-funds-market" title=true plain=true %}
+
+{% include money-and-banking/key-terms/federal-funds-market.md %}
+
 ## {% include money-and-banking/chapter page="time-value-of-money" title=true plain=true %}
 
 {% include money-and-banking/key-terms/time-value-of-money.md %}

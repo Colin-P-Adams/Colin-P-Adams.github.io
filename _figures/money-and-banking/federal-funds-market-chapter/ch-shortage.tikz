@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.01]
+\node[font=\bfseries] at (340,540) {Federal Funds Market};
+\draw[thick,->] (0,0) -- (0,500) node[above] {FFR (\%)};
+\draw[thick,->] (0,0) -- (550,0) node[right] {$Q^{LF}$};
+\draw[thick] (150,150) -- (450,450);
+\node[font=\bfseries, anchor=west] at (455, 450) {S};
+\draw[thick] (430,350) -- (540,240);
+\node[font=\bfseries, anchor=west] at (545, 240) {D};
+\draw[dashed, thick] (0,350) -- (520,350);
+\draw[dashed, thick] (0,150) -- (520,150);
+\filldraw[black] (350,350) circle (6pt);
+\draw[dashed, thick] (350,350) -- (350,0);
+\filldraw[black] (430,350) circle (6pt);
+\draw[dashed, thick] (430,350) -- (430,0);
+\node[left] at (0,350) {$FFR^* = DR$};
+\node[left] at (0,150) {$IOR$};
+\node[below] at (350,0) {$Q^S$};
+\node[below] at (430,0) {$Q^D$};
+\end{tikzpicture}
