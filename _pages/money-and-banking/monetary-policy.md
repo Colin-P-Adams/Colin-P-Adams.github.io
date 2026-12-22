@@ -85,11 +85,7 @@ The Fed has three ways to decrease the money supply. Each one raises the federal
 
 **Open market sales.** The Fed sells bonds it already owns and deletes the money it receives.
 
-1. Money is destroyed, which decreases the money supply.
-2. Banks have fewer excess reserves, or none.
-3. Banks worry about running short of reserves, so they are less willing to lend to each other, and the federal funds rate rises.
-4. With a harsher penalty for running short, banks get skittish and lend less.
-5. The money supply decreases a lot.
+Destroying the money decreases the money supply and leaves banks with fewer excess reserves, or none. Banks now worry about running short of reserves, so they are less willing to lend to each other, and the federal funds rate rises. Banks now face a harsher penalty for running short of reserves, so they get skittish and lend less, which decreases the money supply even more.
 
 Open market sales have a limit that purchases don't: the Fed can only sell what it has already bought.
 
