@@ -9,13 +9,14 @@ The federal funds rate is at the center of monetary policy. This chapter uses su
 
 ## Setup
 
-The federal funds market is where banks lend reserves to each other overnight. It looks like the loanable funds market, with one unusual feature: banks are on both sides. Supply comes from savers, the banks with excess reserves that they are willing to lend to other banks. Demand comes from borrowers, the banks that need reserves or want to borrow so they can lend more to their customers.
+The federal funds market is where banks lend reserves to each other overnight. It looks like the loanable funds market, with one unusual feature: banks are on both sides.
 
-The Fed doesn't choose the federal funds rate, but it sets both a price ceiling and a price floor, which gives it a lot of control over it. In both cases, the Fed offers banks a deal that is at least as flexible as dealing with another bank, so no bank will accept a worse rate from another bank.
+- **Supply** comes from savers: banks with excess reserves that they are willing to lend to other banks.
+- **Demand** comes from borrowers: banks that need reserves, or that want to borrow so they can lend more to their customers.
 
-The discount rate is the price ceiling. Banks can borrow as much as they want from the Fed, whenever they want, at the discount rate. A bank would never pay another bank more than that, so banks borrow nothing from other banks when the federal funds rate is above the discount rate. The demand curve starts at the discount rate.
+The Fed doesn't choose the federal funds rate, but it sets both a price ceiling and a price floor, which gives it a lot of control over it. The discount rate is a price ceiling. Banks will borrow nothing from other banks if the federal funds rate is above the discount rate, since they can borrow from the Fed at a lower rate instead, as much as they want and whenever they want. The demand curve starts at the discount rate.
 
-The interest on reserves is the price floor. Banks can keep as much as they want at the Fed, earn the interest on reserves with no risk, and withdraw it whenever they want. A bank would never lend to another bank for less than that, so banks lend nothing to other banks when the federal funds rate is below the interest on reserves. The supply curve starts at the interest on reserves.
+The interest on reserves is a price floor. Banks will lend nothing to other banks if the federal funds rate is below the interest on reserves, since they can earn a higher rate at the Fed instead, with no risk, and withdraw that money whenever they want. The supply curve starts at the interest on reserves.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-ffm.svg" alt="Federal funds market. Demand starts at the discount rate and slopes down. Supply starts at the interest on reserves and slopes up. They cross at FFR star and Q star, between the DR and IOR lines."></figure>
 
@@ -33,7 +34,12 @@ Sometimes supply and demand don't cross between the floor and the ceiling, so ei
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-shortage.svg" alt="Shortage in the federal funds market. Demand starts far to the right, so it does not cross supply below the discount rate. The federal funds rate equals the DR, with quantity supplied Q S less than quantity demanded Q D."></figure>
 
-In the federal funds market, supply and demand almost always shift at the same time, since the same banks are on both sides. Suppose mortgages suddenly become much more profitable. Banks want to use their excess reserves for mortgages instead of lending them to other banks, so supply decreases. Banks also want to borrow more from other banks so they can make more mortgages, so demand increases. The federal funds rate rises. The quantity could go up, go down or stay the same. This is the **Law of Concurrent Shifts**: when supply and demand both shift, we can know what happens to either the price (here, the interest rate) or the quantity, but not both.
+In the federal funds market, supply and demand almost always shift at the same time, since the same banks are on both sides. Suppose mortgages suddenly become much more profitable.
+
+- Banks want to use their excess reserves for mortgages instead of lending them to other banks, so supply decreases.
+- Banks want to borrow more from other banks so they can make more mortgages, so demand increases.
+
+The federal funds rate rises. The quantity could go up, go down or stay the same. This is the **Law of Concurrent Shifts**: when supply and demand both shift, we can know what happens to either the price (here, the interest rate) or the quantity, but not both.
 
 <figure><img src="/images/money-and-banking/federal-funds-market/ch-concurrent.svg" alt="Supply decreases and demand increases in the federal funds market. S shifts left to S prime and D shifts right to D prime. The federal funds rate rises from FFR star to FFR prime, still below the discount rate, and the quantity stays at Q star."></figure>
 
