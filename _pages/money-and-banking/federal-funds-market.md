@@ -7,7 +7,7 @@ permalink: /money-and-banking/federal-funds-market/
 
 The federal funds rate is at the center of monetary policy. This chapter uses supply and demand to show how it is set, how the Fed moves it, and why it affects every other interest rate in the economy.
 
-## Market Setup
+## Setup
 
 The federal funds market is where banks lend reserves to each other overnight. It looks like the loanable funds market, with one unusual feature: banks are on both sides.
 
