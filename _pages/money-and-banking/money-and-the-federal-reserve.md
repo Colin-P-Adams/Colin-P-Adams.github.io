@@ -10,27 +10,27 @@ Money and banks are linked and cannot be separated. Most of the money in the eco
 
 ## Value of the Financial System
 
-The financial system may be the most important invention in human history. Without it, starting a business, improving technology, buying a home and moving up in life would all be much harder. Here is what it does for us.
+I believe money and a functioning financial system to be the most important invention in human history. Without it, starting a business, improving technology, buying a home and all other activities would be much harder. Here is what it does for us.
 
-1. **It lets the government stay out of the way.** When the financial system works, saving turns into spending, Say's Law holds and the economy fixes itself, just as classical economics says ({% include money-and-banking/chapter page="classical-economics" %}). The government needs to step in less often.
+1. **It reduces responcibilies of the government** When the financial system works, saving turns into spending, Say's Law holds and the economy fixes itself, just as classical economics says.
 2. **It makes borrowing possible.** Money is borrowed for the most important things people do:
    - Starting a business, which creates jobs and new products
    - Buying a home, the "American dream"
    - Buying a car, so people can get to work
    - Going to college, which builds the skills that make us all better off
-3. **It moves money to where it is needed most.** You save money because you don't need it right now. Whoever is willing to pay the most interest to borrow it needs it the most. No one has to tell banks or savers to do this.
-4. **It lets people build wealth.** Money that isn't saved or invested earns nothing, and inflation makes it lose value every year.
+3. **It moves money to where it is needed most.** You save money because you don't need it right now. Whoever is willing to pay the most interest to borrow it needs it the most. A functioning financial system does this automatically.
+4. **It lets people build wealth.** Money that isn't saved or invested earns nothing, and inflation makes it lose value every year. The ability to safely store money and earn interest makes it possible to build wealth.
 5. **It creates money.** Remember the goldsmiths from {% include money-and-banking/chapter page="money-and-markets" %}, who wrote more IOUs than they had gold. Banks still do this today.
 
 ## How Banks Create Money
 
-When you think of money, you should think of banks. Fifty years ago, many people were paid in cash and kept it at home. Today, paychecks are direct deposited and purchases are made with debit cards, so almost all money sits in a bank. Money moves from bank to bank, and people rarely touch it.
+When you think of money, you should think of banks. Fifty years ago, many people were paid in cash and kept it at home. Today, most paychecks are direct deposited and purchases are made with debit or credit cards, so almost all money sits in a bank. Money moves from bank to bank, and people rarely touch it.
 
-Banks make money by lending out deposits and charging interest, so they lend out as much as they are allowed to. The **Required Reserve Rate** is the share of deposits a bank must keep on hand instead of lending out. It makes banks less likely to run out of money when depositors want it back. Any reserves above the required amount are **Excess Reserves**. The required reserve rate was 10% from 1992 to 2020. As of 2027, it is 0%.
+Banks make money by lending out deposits and charging interest, so they wish to lend out as much as possible. The **Required Reserve Rate** is the share of deposits a bank must keep on hand instead of lending out. It makes banks less likely to run out of money when depositors want it back. Any reserves above the required amount are **Excess Reserves**. The required reserve rate was 10% from 1992 to 2020. As of 2027, it is 0%.
 
 Suppose there is $400,000 in currency in the economy and the required reserve rate is 20%. Here is what happens as the money moves through banks.
 
-1. All $400,000 is deposited in banks. The banks keep 20% ($80,000) and lend out the other $320,000.
+1. All $400,000 is eventually deposited in banks. The banks keep 20% ($80,000) and lend out the other $320,000.
 2. The borrowers spend the $320,000, and the stores that receive it deposit it in their banks. Those banks keep $64,000 and lend out $256,000.
 3. That $256,000 is spent and deposited again. Those banks keep $51,200 and lend out $204,800.
 
@@ -59,7 +59,7 @@ $$
 
 Two groups create money in the US.
 
-1. **The Federal Reserve** changes the money supply on purpose. Its decisions are made with that goal in mind. {% include money-and-banking/chapter page="monetary-policy" %} covers how.
+1. **The Federal Reserve** changes the money supply on purpose. Its decisions are made with that goal in mind. We cover this in {% include money-and-banking/chapter page="monetary-policy" %}.
 2. **Banks** create most of the money, through the money multiplier. They don't do it on purpose. They are trying to make a profit while managing their risk, and any effect on the money supply is a side effect.
 
 ## What Is Money
