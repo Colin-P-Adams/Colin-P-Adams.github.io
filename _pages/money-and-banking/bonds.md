@@ -9,7 +9,7 @@ Bonds are one of the main ways governments and businesses borrow money. This cha
 
 ## Characteristics
 
-A **Bond** is a promise of future payments. It works like an IOU: the borrower receives money today and promises to pay it back, with interest, later. 
+A **Bond** is a promise of future payments. It works like an IOU: the borrower receives money today and promises to pay it back, with interest, later.
 
 Bonds are generally seen as fairly safe and trade in two markets. New bonds are issued in the **Primary Market**, where the borrower receives money today in exchange for the promise of future payments. Existing bonds are sold by whoever holds them in the **Secondary Market**, where the buyer receives all of the bond's remaining payments.
 
@@ -23,7 +23,7 @@ $$
 \end{aligned}
 $$
 
-If this bond sells for less than $1,487.53, it's a good deal, and people will buy it. If one tries to sell it for more, no one will buy it. Thus trading pushes its price toward its equilibrium price of $1,487.53.
+If this bond sells for less than $1,487.53, it's a good deal, and people will buy it. If someone tries to sell it for more, no one will buy it. Trading pushes its price toward its equilibrium price of $1,487.53.
 
 A few terms describe every bond.
 
@@ -42,9 +42,9 @@ Comparing the coupon rate to the discount rate tells you how the bond's price co
 
 1. When the coupon rate equals the discount rate, the price equals the face value. The bond pays the prevailing interest rate, which is why a new bond sells for its face value.
 2. When the coupon rate is greater than the discount rate, the price is greater than the face value. The bond pays more than you could get elsewhere and sells at a premium.
-3. When the coupon rate is less than the discount rate, the price is less than the face value. You could buy a new bond with a higher coupon rate for its face value instead so the bond sells at a discount.
+3. When the coupon rate is less than the discount rate, the price is less than the face value. You could buy a new bond with a higher coupon rate for its face value instead, so the bond sells at a discount.
 
-This means that when the discount rate increases, the price of every existing bond decreases. Resulting in a negative relationship between interest rates and bond prices.
+This means that when the discount rate increases, the price of every existing bond decreases, so interest rates and bond prices have a negative relationship.
 
 Suppose a bond has a $2,000 face value, 4 years to maturity, a 5% coupon rate, and a 3% discount rate. It pays a $100 coupon each year, plus the $2,000 face value at maturity.
 
