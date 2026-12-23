@@ -85,13 +85,13 @@ The expectations hypothesis says $$i_{3,t} = 3\%$$, but in reality a 3-year bond
 
 ## Term-Structure Premiums
 
-Long-term bonds almost always pay higher interest rates than short-term bonds because they carry more of three risks from {% include money-and-banking/chapter page="federal-funds-market" %}.
+Long-term bonds almost always pay higher interest rates than short-term bonds because they carry more of each of the three risks from {% include money-and-banking/chapter page="federal-funds-market" %}.
 
 1. **Default risk.** Any bad event that makes repayment less likely, from a war to a bankruptcy, is more likely to happen over 30 years than over 1 year.
 2. **Inflation risk.** Higher inflation is good for the borrower and bad for the lender, who is paid back in money that is worth less. No one knows what inflation will be decades from now, and people are risk averse, so lenders must be paid for that uncertainty. Short-term bonds are more volatile, but long-term bonds are exposed to more risk.
 3. **Interest rate risk.** If interest rates rise, the lender is stuck earning the old, lower rate when it could have earned more. If interest rates fall, the lender comes out ahead. Since people are risk averse, they care more about the bad outcome than the good one, and they must be paid for the uncertainty.
 
-The extra interest on long-term bonds is often called a liquidity premium, for waiting longer to be paid back. But waiting is only costly because of these risks, so the liquidity premium is really a risk premium.
+The extra interest on long-term bonds is often called a liquidity premium, for waiting longer to be paid back. But waiting is only costly because of these risks, so the liquidity premium is really a risk premium that is tied to the term structure.
 
 ## Yield Curve
 
@@ -99,16 +99,15 @@ A **Yield Curve** graphs the interest rates on bonds against their time to matur
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc.svg" alt="An upward sloping yield curve. The yield is 2.5% on a bond with 1 year to maturity and rises, flattening out, to 4.5% on a bond with 30 years to maturity."></figure>
 
-A few things to note:
+The x-axis is the time to maturity, not the original length of the bond. A 30-year bond with 1 year left is equivalent to a 1-year bond for an investor or borrower. 
 
-- The x-axis is the time to maturity, not the original length of the bond. A 30-year bond with 1 year left is a 1-year bond.
-- The whole curve shows interest rates today. Here you can buy a bond with 1 year to maturity that yields 2.5%, or a bond with 30 years to maturity that yields 4.5%. It does not mean 1-year bonds will yield 4.5% in 30 years.
+The whole curve shows interest rates today. Here you can buy a bond with 1 year to maturity that yields 2.5%, or a bond with 30 years to maturity that yields 4.5%. It does not mean 1-year bonds will yield 4.5% in 30 years.
 
 ### Yield Curve and Expectations
 
-The yield curve combines two things: what people expect interest rates to be in the future, and the risk premium. We draw the expectations as a dashed line. It shows what each bond would yield with no risk premium, based only on where people expect interest rates to go. The gap between the yield curve and the expectations line is the risk premium. There are three possibilities.
+The yield curve combines two things: what people expect interest rates to be in the future, and the risk premium. We draw the expectations as a dashed line. It shows the expected yield on a one-year bond so many years in the future. According to the expectations hypothesis, the average of these one year bonds is the same as what we should expect a bond issued today to yield if it has no risk. Thus the gap between the yield curve and the expectations line is the risk premium. There are three possibilities for the relationship between the yield curve and the expectations curve.
 
-**People expect interest rates to stay the same.** No one knows what interest rates will be, so a reasonable guess is that they stay where they are. If $$i_{1,t} = 3.5\%$$, people expect 1-year bonds to keep yielding 3.5%. The expectations hypothesis then says every bond should yield 3.5%, but the risk premium makes the yield curve slope upward, since risk grows with time to maturity.
+1. **People expect interest rates to stay the same.** No one knows what interest rates will be, so a reasonable guess is that they stay about where they are. If $$i_{1,t} = 3.5\%$$, people expect 1-year bonds to keep yielding 3.5%. The expectations hypothesis then says every bond should yield 3.5%, but the risk premium makes the yield curve slope upward, since risk grows with time to maturity.
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-constant.svg" alt="A yield curve that rises from 3.5% at 1 year to 5.5% at 30 years, above a flat dashed expectations line at 3.5%. An arrow between them at the long end is labeled risk premium."></figure>
 
@@ -116,19 +115,19 @@ The risk premium can change. If the Fed announces that it will keep interest rat
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-premium.svg" alt="The flat expectations line stays at 3.5%. The yield curve YC rises to 5.5% at 30 years, and the new yield curve YC prime, with a smaller risk premium, rises only to 4.5%."></figure>
 
-**People expect interest rates to rise.** If people expect 1-year bonds to yield more each year, the expectations line slopes upward, and the risk premium makes the yield curve slope upward even more.
+2. **People expect interest rates to rise.** If people expect 1-year bonds to yield more each year, the expectations line slopes upward, and the risk premium makes the yield curve slope upward even more.
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-rising.svg" alt="The dashed expectations line rises from 3.5% at 1 year to 5.0% at 30 years. The yield curve rises from 3.5% to 6.5%, above the expectations line."></figure>
 
-**People expect interest rates to fall.** This is common. When people expect interest rates to fall only a little, the risk premium keeps the yield curve flat or upward sloping, so it is hard to tell from the yield curve alone whether people expect interest rates to fall or the risk premium is just small.
+3. **People expect interest rates to fall.** This is common. When people expect interest rates to fall only a little, the risk premium keeps the yield curve flat or upward sloping, so it is hard to tell from the yield curve alone whether people expect interest rates to fall or the risk premium is just small.
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-falling.svg" alt="The dashed expectations line falls from 3.5% at 1 year to 2.5% at 30 years. The yield curve stays flat at 3.5%, since the risk premium offsets the expected fall in interest rates."></figure>
 
-This is why the yield curve slopes upward most of the time: people expect interest rates to rise or stay the same, and even when they expect interest rates to fall, the risk premium usually keeps the yield curve sloping upward. The yield curve can only slope downward when people expect interest rates to fall a lot.
+This is why the yield curve slopes upward most of the time: people expect interest rates to rise or stay the same, and even when they expect interest rates to fall, the risk premium typically keeps the yield curve sloping upward. The yield curve can only slope downward when people expect interest rates to fall a lot.
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-inverted.svg" alt="The dashed expectations line falls steeply from 4.5% at 1 year to 2.0% at 30 years. The yield curve slopes downward from 4.5% at 1 year to 3.5% at 30 years."></figure>
 
-A downward sloping, or inverted, yield curve is the case people care about most. Here a 1-year bond yields 4.5% and a 30-year bond yields only 3.5%, even though the 30-year bond is riskier. Investors want long-term bonds anyway, to lock in today's high interest rates before they fall. If you expect 1-year bonds to yield 1.5% in five years, you want as many long-term bonds at 3.5% to 4.5% as you can get today. Why would people expect interest rates to fall that much? Because they expect a recession, and they expect the Fed to lower the federal funds rate to increase the money supply.
+A downward sloping, or inverted, yield curve is the case people care about most and when people care the most about the yield curve. Here a 1-year bond yields 4.5% and a 30-year bond yields only 3.5%, even though the 30-year bond is riskier. Investors want long-term bonds anyway, to lock in today's high interest rates before they fall. If you expect 1-year bonds to yield 1.5% in five years, you want as many long-term bonds at 3.5% to 4.5% as you can get today. Why would people expect interest rates to fall that much? Because they expect a recession, and they expect the Fed to lower the federal funds rate to increase the money supply.
 
 ### Yield Curve as an Economic Indicator
 
