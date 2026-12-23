@@ -42,7 +42,7 @@ Everyone would choose option 2. Demand for 1-year bonds increases, so their pric
 
 <figure class="wide"><img src="/images/money-and-banking/yield-curve/ch-expectations-markets.svg" alt="Two bond markets. In the 1-year bond market, demand shifts right to D prime, so the price rises from P star to P prime and quantity rises from Q star to Q prime. In the 2-year bond market, demand shifts left to D prime, so the price falls from P star to P prime and quantity falls from Q star to Q prime."></figure>
 
-This continues until neither option is better. The market might end up here.
+This continues until neither option is better resulting in the situation below.
 
 $$
 i_{1,t} = 4\% \qquad i_{1,t+1} = 6\% \qquad i_{2,t} = 5\%
@@ -70,7 +70,7 @@ $$
 i_{1,t} = 3\% \qquad i_{1,t+1} = 3\% \qquad i_{1,t+2} = 3\%
 $$
 
-The expectations hypothesis says $$i_{3,t} = 3\%$$, but in reality a 3-year bond pays more, maybe 4%. For some reason, investors prefer short-term bonds and must be paid extra to hold long-term ones.
+The expectations hypothesis says $$i_{3,t} = 3\%$$, but in reality a 3-year bond pays more, maybe 4%. For reasons we explore next, investors prefer short-term bonds and must be paid extra to hold long-term ones.
 
 ## Term-Structure Premiums
 
