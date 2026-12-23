@@ -148,10 +148,10 @@ The formula only works when $$i^*$$ is greater than $$g$$, which is normally tru
 Up to this point in the chapter, we have ignored risk. Every price we calculated assumed people are risk neutral, so it is really the most anyone would ever be willing to pay for these stocks. In reality, people are risk averse, and stocks are risky. Shareholders are residual claimants, so there may be no profits left over for them. Investors must be paid for taking on this risk, so they pay less than the prices we found. We add a risk premium to the dividend discount model.
 
 $$
-P_0 = \frac{D_0(1+g)}{i^* + rp - g}
+P_0 = \frac{D_0(1+g)}{i^* + r - g}
 $$
 
-Here $$i^*$$ is the risk-free interest rate, which we can find from government bonds, and $$rp$$ is the risk premium, the extra return investors require for the risk of this stock. If $$i^* = 5\%$$ and an investor wants a 9% return, the risk premium is 4%.
+Here $$i^*$$ is the risk-free interest rate, which we can find from government bonds, and $$r$$ is the risk premium, the extra return investors require for the risk of this stock. If $$i^* = 5\%$$ and an investor wants a 9% return, the risk premium is 4%.
 
 Go back to the company from the last section, with a $1.50 dividend today, 3% dividend growth and a 5% risk-free interest rate. Now investors require a 4% risk premium.
 
@@ -159,9 +159,7 @@ $$
 P_0 = \frac{\$1.50 \times 1.03}{0.05 + 0.04 - 0.03} = \frac{\$1.545}{0.06} = \$25.75
 $$
 
-Ignoring risk, the stock was worth $77.25. Once investors are paid for risk, it is worth $25.75, about a third as much. Risk is a big part of what a stock is worth.
-
-All of this is an estimate. There is no perfect way to value an asset, and every method relies on assumptions. But since a stock's value comes from all of its future dividends, a few reasonable assumptions give us a reasonable price.
+Ignoring risk, the stock was worth $77.25. Once investors are paid for risk, it is worth $25.75, about a third as much. Risk greatly affects what people are willing to pay for a stock. All of this is an estimate. There is no perfect way to value an asset, and every method relies on assumptions. But since a stock's value comes from all of its future dividends, a few reasonable assumptions give us a reasonable price.
 
 ## Footnotes
 
