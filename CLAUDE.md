@@ -148,7 +148,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   i* is the risk-free rate; Stocks and Risk says every earlier price assumed risk neutrality, so it is the most anyone would pay,
   and reuses the Dividend Discount Model example with a risk premium; index example uses hypothetical Companies A and B; reviewed by Colin;
   Dow footnote cites John Prestbo (CBS News, NPR Planet Money) since no Dow or Jones quote exists), 11 Active vs Passive Investing (first draft Dec 23, 2026,
-  not yet reviewed by Colin; from notes section 14; sections Is It Possible to Beat the Market?, Why Active Investors Struggle,
+  not yet reviewed by Colin; from notes section 14; an untitled part on active vs passive investing, then sections Why Active Investors Struggle (ends with arrogance and diversification paragraphs),
   Efficient Market Hypothesis; intro links chapters 5-7 of Brent Evans's freefinancebook.com, which much of it is based on; SPIVA footnote;
   figures from `_figures/money-and-banking/active-vs-passive-investing-chapter/make.py`), and
   12 Prediction Markets; the rest say "coming soon" but already

@@ -7,15 +7,7 @@ permalink: /money-and-banking/active-vs-passive-investing/
 
 Should you pick stocks yourself, pay a professional to pick them, or simply buy the whole market? This chapter explains why trying to beat the market rarely works. For more detail, see chapters 5 to 7 of [freefinancebook.com](https://www.freefinancebook.com/), which much of this chapter is based on.
 
-## Is It Possible to Beat the Market?
-
-Over the past 100 years, the US stock market has returned about 10% a year on average, counting both price increases and dividends. Adjusted for inflation, that is about 7% a year. **Passive Investing** means simply owning the market, usually through index funds, and earning its return. **Active Investing** means picking stocks to try to earn higher than the market's average. Beating the market is possible, but anyone who tries should keep two things in mind.
-
-1. **Arrogance.** Every time you buy a stock, someone is selling it to you. You are betting the stock will do well, and the seller is betting it will do poorly. The stock's price is the market equilibrium, the price that balances the people who think it will rise and buy against the people who think it will fall and sell. When you think a stock is underpriced or overpriced, you are saying you know more than millions of other investors.
-
-2. **You can't be fully diversified.** The only way to be completely diversified is to own every stock in the market, which you can do with a total stock market index fund. That earns the market's return, about 10% a year on average, and no more. To beat the market, you have to own something different from the market, so you must be less diversified. Recall from {% include money-and-banking/chapter page="time-value-of-money" %} that systematic risk is the risk needed to earn a return, while idiosyncratic risk earns nothing extra. A total stock market index fund has only systematic risk. Every other strategy adds idiosyncratic risk, so picking stocks always means taking on more risk.
-
-<figure><img src="/images/money-and-banking/active-vs-passive-investing/ch-diversification.svg" alt="Risk against the number of stocks owned. Total risk starts high and falls as more stocks are added, flattening out at a dashed line. The gap between total risk and the dashed line is idiosyncratic risk, which shrinks with more stocks. The height of the dashed line is systematic risk, which never goes away."></figure>
+Over the past 100 years, the US stock market has returned about 10% a year on average, counting both price increases and dividends. Adjusted for inflation, that is about 7% a year. **Passive Investing** means simply owning the market, usually through index funds, and earning its return. **Active Investing** means picking stocks to try to earn higher than the market's average.
 
 ## Why Active Investors Struggle
 
@@ -32,6 +24,14 @@ Four things work against active investors.
 <figure class="wide"><img src="/images/money-and-banking/active-vs-passive-investing/ch-fund-manager.svg" alt="A fund manager's two choices. Tracking the market returns 10%, and money flows out of the fund. Gambling returns 16% half the time, and money pours in, or 2% half the time, and money flows out even faster."></figure>
 
 Tracking the market guarantees that money flows out, since investors could get the same return themselves for less. Gambling gives the manager a 50% chance of beating the market and attracting more money. So managers take on idiosyncratic risk, even though the gamble averages only 9% a year, less than the market. The managers who beat the market were often just taking excessive risks and got lucky. Over the long run, this strategy does worse than the market.
+
+Two more things are worth thinking about before trying to beat the market, even though they don't make active investors do worse.
+
+Picking stocks takes a certain arrogance. Every time you buy a stock, someone is selling it to you. You are betting the stock will do well, and the seller is betting it will do poorly. The stock's price is the market equilibrium, the price that balances the people who think it will rise and buy against the people who think it will fall and sell. When you think a stock is underpriced or overpriced, you are saying you know more than millions of other investors.
+
+Picking stocks also means giving up diversification. The only way to be completely diversified is to own every stock in the market, which you can do with a total stock market index fund. That earns the market's return, about 10% a year on average, and no more. To beat the market, you have to own something different from the market, so you must be less diversified. Recall from {% include money-and-banking/chapter page="time-value-of-money" %} that systematic risk is the risk needed to earn a return, while idiosyncratic risk earns nothing extra. A total stock market index fund has only systematic risk. Every other strategy adds idiosyncratic risk, so picking stocks always means taking on more risk.
+
+<figure><img src="/images/money-and-banking/active-vs-passive-investing/ch-diversification.svg" alt="Risk against the number of stocks owned. Total risk starts high and falls as more stocks are added, flattening out at a dashed line. The gap between total risk and the dashed line is idiosyncratic risk, which shrinks with more stocks. The height of the dashed line is systematic risk, which never goes away."></figure>
 
 ## Efficient Market Hypothesis
 
