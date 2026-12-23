@@ -99,13 +99,13 @@ A **Yield Curve** graphs the interest rates on bonds against their time to matur
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc.svg" alt="An upward sloping yield curve. The yield is 2.5% on a bond with 1 year to maturity and rises, flattening out, to 4.5% on a bond with 30 years to maturity."></figure>
 
-The x-axis is the time to maturity, not the original length of the bond. A 30-year bond with 1 year left is equivalent to a 1-year bond for an investor or borrower. 
+The x-axis is the time to maturity, not the original length of the bond. A 30-year bond with 1 year left is equivalent to a 1-year bond for an investor or borrower.
 
 The whole curve shows interest rates today. Here you can buy a bond with 1 year to maturity that yields 2.5%, or a bond with 30 years to maturity that yields 4.5%. It does not mean 1-year bonds will yield 4.5% in 30 years.
 
 ### Yield Curve and Expectations
 
-The yield curve combines two things: what people expect interest rates to be in the future, and the risk premium. We draw the expectations as a dashed line. It shows the expected yield on a one-year bond so many years in the future. According to the expectations hypothesis, the average of these one year bonds is the same as what we should expect a bond issued today to yield if it has no risk. Thus the gap between the yield curve and the expectations line is the risk premium. There are three possibilities for the relationship between the yield curve and the expectations curve.
+The yield curve combines two things: what people expect interest rates to be in the future, and the risk premium. We draw the expectations as a dashed line. For each time to maturity, it shows the average of the yields people expect on 1-year bonds over that many years. According to the expectations hypothesis, this average is what a bond issued today would yield if it had no risk. Thus the gap between the yield curve and the expectations line is the risk premium. There are three possibilities for the relationship between the yield curve and the expectations line.
 
 1. **People expect interest rates to stay the same.** No one knows what interest rates will be, so a reasonable guess is that they stay about where they are. If $$i_{1,t} = 3.5\%$$, people expect 1-year bonds to keep yielding 3.5%. The expectations hypothesis then says every bond should yield 3.5%, but the risk premium makes the yield curve slope upward, since risk grows with time to maturity.
 
@@ -116,10 +116,12 @@ The risk premium can change. If the Fed announces that it will keep interest rat
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-premium.svg" alt="The flat expectations line stays at 3.5%. The yield curve YC rises to 5.5% at 30 years, and the new yield curve YC prime, with a smaller risk premium, rises only to 4.5%."></figure>
 
 2. **People expect interest rates to rise.** If people expect 1-year bonds to yield more each year, the expectations line slopes upward, and the risk premium makes the yield curve slope upward even more.
+{: start="2"}
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-rising.svg" alt="The dashed expectations line rises from 3.5% at 1 year to 5.0% at 30 years. The yield curve rises from 3.5% to 6.5%, above the expectations line."></figure>
 
 3. **People expect interest rates to fall.** This is common. When people expect interest rates to fall only a little, the risk premium keeps the yield curve flat or upward sloping, so it is hard to tell from the yield curve alone whether people expect interest rates to fall or the risk premium is just small.
+{: start="3"}
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-falling.svg" alt="The dashed expectations line falls from 3.5% at 1 year to 2.5% at 30 years. The yield curve stays flat at 3.5%, since the risk premium offsets the expected fall in interest rates."></figure>
 
@@ -127,7 +129,7 @@ This is why the yield curve slopes upward most of the time: people expect intere
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-yc-inverted.svg" alt="The dashed expectations line falls steeply from 4.5% at 1 year to 2.0% at 30 years. The yield curve slopes downward from 4.5% at 1 year to 3.5% at 30 years."></figure>
 
-A downward sloping, or inverted, yield curve is the case people care about most and when people care the most about the yield curve. Here a 1-year bond yields 4.5% and a 30-year bond yields only 3.5%, even though the 30-year bond is riskier. Investors want long-term bonds anyway, to lock in today's high interest rates before they fall. If you expect 1-year bonds to yield 1.5% in five years, you want as many long-term bonds at 3.5% to 4.5% as you can get today. Why would people expect interest rates to fall that much? Because they expect a recession, and they expect the Fed to lower the federal funds rate to increase the money supply.
+A downward sloping, or inverted, yield curve is the case people care about most. Here a 1-year bond yields 4.5% and a 30-year bond yields only 3.5%, even though the 30-year bond is riskier. Investors want long-term bonds anyway, to lock in today's high interest rates before they fall. If you expect 1-year bonds to yield 1.5% in five years, you want as many long-term bonds at 3.5% to 4.5% as you can get today. Why would people expect interest rates to fall that much? Because they expect a recession, and they expect the Fed to lower the federal funds rate to increase the money supply.
 
 ### Yield Curve as an Economic Indicator
 

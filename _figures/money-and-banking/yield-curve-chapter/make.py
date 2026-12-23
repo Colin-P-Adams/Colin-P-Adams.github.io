@@ -72,8 +72,8 @@ def premium(x, lo, hi):
 def ycf(a,b,k=0.006): return a+(b-a)*(1-math.exp(-k*(400-X0)))/(1-math.exp(-k*(X1-X0)))
 
 write("ch-yc",[yc(0,"Yield Curve",[curve(2.5,4.5,"thick","YC")],[(2.5,X0),(4.5,X1)])])
-write("ch-yc-constant",[yc(0,"Yield Curve",[curve(3.5,5.5,"thick","YC"),curve(3.5,3.5,EXP,"Expectations",labdy=-15)],[(3.5,X0),(5.5,X1)],premium(400,3.5,ycf(3.5,5.5)))])
-write("ch-yc-premium",[yc(0,"Yield Curve",[curve(3.5,5.5,"thick","YC"),curve(3.5,4.5,"thick","YC$'$"),curve(3.5,3.5,EXP,"Expectations",labdy=-15)],[(3.5,X0),(4.5,X1),(5.5,X1)])])
+write("ch-yc-constant",[yc(0,"Yield Curve",[curve(3.5,5.5,"thick","YC"),curve(3.5,3.5,EXP,"Expectations")],[(3.5,X0),(5.5,X1)],premium(400,3.5,ycf(3.5,5.5)))])
+write("ch-yc-premium",[yc(0,"Yield Curve",[curve(3.5,5.5,"thick","YC"),curve(3.5,4.5,"thick","YC$'$"),curve(3.5,3.5,EXP,"Expectations")],[(3.5,X0),(4.5,X1),(5.5,X1)])])
 write("ch-yc-rising",[yc(0,"Yield Curve",[curve(3.5,6.5,"thick","YC"),curve(3.5,5.0,EXP,"Expectations")],[(3.5,X0),(5.0,X1),(6.5,X1)])])
 write("ch-yc-falling",[yc(0,"Yield Curve",[curve(3.5,3.5,"thick","YC"),curve(3.5,2.5,EXP,"Expectations")],[(2.5,X1),(3.5,X0)])])
 write("ch-yc-inverted",[yc(0,"Yield Curve",[curve(4.5,3.5,"thick","YC"),curve(4.5,2.0,EXP,"Expectations")],[(2.0,X1),(3.5,X1),(4.5,X0)])])
