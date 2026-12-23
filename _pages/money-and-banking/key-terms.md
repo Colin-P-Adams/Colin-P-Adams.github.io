@@ -47,6 +47,10 @@ These are all of the key terms from the book, organized by chapter.
 
 {% include money-and-banking/key-terms/stocks.md %}
 
+## {% include money-and-banking/chapter page="active-vs-passive-investing" title=true plain=true %}
+
+{% include money-and-banking/key-terms/active-vs-passive-investing.md %}
+
 ## {% include money-and-banking/chapter page="prediction-markets" title=true plain=true %}
 
 {% include money-and-banking/key-terms/prediction-markets.md %}

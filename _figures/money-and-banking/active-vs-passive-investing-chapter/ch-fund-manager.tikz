@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.02, every node/.style={align=center}]
+\node[draw, thick, rounded corners, inner sep=6pt] (m) at (0,125) {Fund\\Manager};
+\node[draw, thick, rounded corners, inner sep=6pt] (t) at (150,210) {Track the market\\10\%: money flows out};
+\node[draw, thick, rounded corners, inner sep=6pt] (g) at (150,65) {Gamble};
+\node[draw, thick, rounded corners, inner sep=6pt] (h) at (310,115) {16\%: money\\pours in};
+\node[draw, thick, rounded corners, inner sep=6pt] (l) at (310,15) {2\%: money flows\\out even faster};
+\draw[thick,->] (m) -- (t);
+\draw[thick,->] (m) -- (g);
+\draw[thick,->] (g) -- node[above left] {50\%} (h);
+\draw[thick,->] (g) -- node[below left] {50\%} (l);
+\end{tikzpicture}
