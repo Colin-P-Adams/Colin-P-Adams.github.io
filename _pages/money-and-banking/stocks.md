@@ -5,16 +5,16 @@ permalink: /money-and-banking/stocks/
 
 {% include money-and-banking/toc %}
 
-Stocks are the other main way businesses raise money, and like bonds, their value comes from future payments. This chapter covers how we track the stock market as a whole and how to value a single stock.
+Stocks are the other main way businesses raise money, and like bonds, their value comes from future payments. This chapter covers how to value a single stock and how we track the stock market as a whole.
 
-A **Stock** is ownership in a company. If a company has 100 shares and you own 1, you own 1% of the company and get 1% of its profits. If the company earns $50,000 in profit this year, your share is $500. Shareholders are **Residual Claimants**, so they are paid only after everyone else, including employees, lenders and the government, so they get a share of the profits, not the sales. Shareholders also have **Limited Liability**, meaning the most they can lose is what they paid for the stock. If the company is sued or can't pay its debts, no one can come after your house or savings.
+A **Stock** is ownership in a company. If a company has 100 shares and you own 1, you own 1% of the company and get 1% of its profits. If the company earns $50,000 in profit this year, you receive $500. Shareholders are **Residual Claimants**, so they are paid only after everyone else, including employees, lenders and the government, so they get a share of the profits, not the sales. Shareholders also have **Limited Liability**, meaning the most they can lose is what they paid for the stock. If the company is sued or can't pay its debts, no one can come after your house or savings.
 
-Not every company sells stock. Small businesses downtown don't, but large companies do. The first time a company sells shares to the public is its **Initial Public Offering (IPO)**. Companies sell stock to raise money to invest in the business, and they have two ways to raise money:
+Not every company sells stock. Small businesses typically don't, but large companies do. The first time a company sells shares to the public is its **Initial Public Offering (IPO)**. Companies sell stock to raise money to invest in the business, and they have two ways to raise money:
 
 - **Debt Financing**: the company issues bonds and pays the money back later.
 - **Equity Financing**: the company sells pieces of itself as stock and gives up a share of its future profits.
 
-After the IPO, shares trade on the secondary market, just like bonds. The company receives no money when its shares are bought and sold there.
+After the IPO, shares trade on the secondary market, just like bonds. The company receives no money when its shares are bought and sold there which is where almost all trading of stocks occurs since a company can only IPO once.
 
 ## Stock Market Indexes
 
@@ -22,7 +22,7 @@ A stock market index tracks a group of stocks to measure how the stock market is
 
 ### Price-Weighted
 
-The Dow Jones Industrial Average (the Dow) tracks 30 of the largest corporations in the US, chosen to represent the major sectors of the economy. Companies can be added or dropped. The Dow is a **Price-Weighted Index**, so each company's share of the index depends on its share price.
+The **Dow Jones Industrial Average (Dow)** tracks 30 of the largest corporations in the US, chosen to represent the major sectors of the economy. Companies can be added or dropped. The Dow is a **Price-Weighted Index**, so each company's share of the index depends on its share price.
 
 $$
 \text{Share of Price-Weighted Index} = \frac{\text{Share Price}}{\text{Sum of All Share Prices in the Index}}
@@ -43,7 +43,7 @@ This matters when share prices change. A price-weighted index treats a 10% gain 
 
 ### Value-Weighted
 
-The Standard & Poor's 500 (the S&P 500) tracks the 500 largest companies in the US, measured by their total value. It is the most common index in the US, and companies come in and out as their values change. As of 2027, these 500 companies make up about 80% of the total value of the US stock market. The S&P 500 is a **Value-Weighted Index**, so each company's share of the index depends on its **Market Capitalization**, the total value of all its shares.
+The **Standard & Poor's 500 (S&P 500)** tracks the 500 largest companies in the US, measured by their total value. It is the most common index in the US, and companies come in and out as their values change. As of 2027, these 500 companies make up about 80% of the total value of the US stock market. The S&P 500 is a **Value-Weighted Index**, so each company's share of the index depends on its **Market Capitalization**, the total value of all its shares.
 
 $$
 \text{Market Cap} = \text{Share Price} \times \text{Shares Outstanding}
