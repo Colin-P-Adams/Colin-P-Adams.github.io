@@ -13,7 +13,7 @@ Three things drive the interest rate, or yield, on a bond.
 
 1. **Default risk.** The less likely a borrower is to pay back the bond, the higher the interest rate they must pay.
 2. **Tax status.** Municipal bonds can pay lower interest rates because their interest isn't taxed. With a 20% income tax, a 2.4% municipal bond is worth the same to an investor as a 3% corporate bond.
-3. **Term structure.** The Term Structure of a bond is how long it has until it matures. A 30-year bond has 30 years until maturity, and a 1-year bond has 1 year.
+3. **Term structure.** The term structure of a bond is how long it has until it matures. A 30-year bond has 30 years until maturity, and a 1-year bond has 1 year.
 
 The rest of this chapter is about term structure. We know three things about it.
 
@@ -42,7 +42,7 @@ Everyone would choose option 2. Demand for 1-year bonds increases, so their pric
 
 <figure class="wide"><img src="/images/money-and-banking/yield-curve/ch-expectations-markets.svg" alt="Two bond markets. In the 1-year bond market, demand shifts right to D prime, so the price rises from P star to P prime and quantity rises from Q star to Q prime. In the 2-year bond market, demand shifts left to D prime, so the price falls from P star to P prime and quantity falls from Q star to Q prime."></figure>
 
-This continues until neither option is better resulting in the situation below.
+This continues until neither option is better, resulting in the situation below.
 
 $$
 i_{1,t} = 4\% \qquad i_{1,t+1} = 6\% \qquad i_{2,t} = 5\%
@@ -56,13 +56,25 @@ $$
 i_{1,t} = 6\% \qquad i_{1,t+1} = 4\% \qquad i_{1,t+2} = 2\%
 $$
 
-Then 2-year bonds must pay the average of the two 1-year bonds they cover.
+Then 2-year bonds must pay the average of the two 1-year bonds they cover. A 2-year bond bought this year covers this year and next year, and a 2-year bond bought next year covers next year and the year after.
 
 $$
-i_{2,t} = 5\% \qquad i_{2,t+1} = 3\%
+\begin{aligned}
+i_{2,t} &= \frac{i_{1,t} + i_{1,t+1}}{2} = \frac{6\% + 4\%}{2} = 5\%\\[1ex]
+i_{2,t+1} &= \frac{i_{1,t+1} + i_{1,t+2}}{2} = \frac{4\% + 2\%}{2} = 3\%
+\end{aligned}
 $$
 
-Turn this around. If today we see $$i_{1,t} = 6\%$$ and $$i_{2,t} = 5\%$$, the market must expect $$i_{1,t+1} = 4\%$$, since the average of 6% and 4% is 5%.
+Turn this around. If today we see $$i_{1,t} = 6\%$$ and $$i_{2,t} = 5\%$$, we can solve for the interest rate the market expects on 1-year bonds next year.
+
+$$
+\begin{aligned}
+i_{2,t} &= \frac{i_{1,t} + i_{1,t+1}}{2}\\[1ex]
+5\% &= \frac{6\% + i_{1,t+1}}{2}\\[1ex]
+10\% &= 6\% + i_{1,t+1}\\[1ex]
+i_{1,t+1} &= 4\%
+\end{aligned}
+$$
 
 In reality, long-term bonds usually pay more than the expectations hypothesis predicts. Suppose 1-year interest rates are expected to stay at 3%.
 
