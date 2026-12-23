@@ -11,17 +11,17 @@ Everything in this chapter builds to the yield curve, one of the most important 
 
 Three things drive the interest rate, or yield, on a bond.
 
-1. **Default risk.** The less likely a borrower is to pay back the bond, the higher the interest rate it must pay.
-2. **Tax status.** Municipal bonds can pay lower interest rates because their interest isn't taxed. With a 20% income tax, a 2.4% municipal bond is worth the same to an investor as a 3% corporate bond, since 3% minus 20% in taxes leaves 2.4%.
-3. **Term structure.** The **Term Structure** of a bond is how long it has until it matures. A 30-year bond has 30 years until maturity, and a 1-year bond has 1 year.
+1. **Default risk.** The less likely a borrower is to pay back the bond, the higher the interest rate they must pay.
+2. **Tax status.** Municipal bonds can pay lower interest rates because their interest isn't taxed. With a 20% income tax, a 2.4% municipal bond is worth the same to an investor as a 3% corporate bond.
+3. **Term structure.** The Term Structure of a bond is how long it has until it matures. A 30-year bond has 30 years until maturity, and a 1-year bond has 1 year.
 
 The rest of this chapter is about term structure. We know three things about it.
 
-**Interest rates on bonds of different lengths move together.** If a 10-year bond pays 4%, a 30-year bond probably pays something close, like 4.5%. The 30-year bond covers the same 10 years as the 10-year bond, and inflation and interest rate risk affect both. If 10-year bonds become riskier, a third of the 30-year bond's life became riskier too.
+1. **Interest rates on bonds of different lengths move together.** If a 10-year bond pays 4%, a 30-year bond probably pays something close, such as 4.5%. The 30-year bond covers the same 10 years as the 10-year bond, and inflation and interest rate risk affect both. If 10-year bonds become riskier, a third of the 30-year bond's life became riskier too.
 
-**Yields on short-term bonds are more volatile.** Usually volatility and risk mean the same thing, but not here. A 30-year bond can be very risky, yet its price rarely changes much. Short-term bond prices change a lot. Suppose you buy a 1-year bond and a 10-year bond, and then inflation jumps for 6 months before going back to normal. Both prices fall, since future payments are now worth less. The 1-year bond is hit much harder, because higher inflation covers half of its life but only a twentieth of the 10-year bond's life. The longer the bond, the more time unexpected events have to wash out. A war, a pandemic, an election or a recession that starts today will likely affect a 1-year bond's entire life, but will likely be long gone 30 years from now. When a recession hits and the Fed lowers interest rates, all bond prices rise, but short-term bond prices rise much more.
+2. **Yields on short-term bonds are more volatile.** Usually volatility and risk mean the same thing, but not here. A 30-year bond can be very risky, yet its price rarely changes much. Short-term bond prices change a lot. Suppose you buy a 1-year bond and a 10-year bond, and then inflation jumps for 6 months before going back to normal. Both prices fall, since future payments are now worth less. The 1-year bond is hit much harder, because higher inflation covers half of its life but only a twentieth of the 10-year bond's life. The longer the bond, the more time unexpected events have to wash out. A war, a pandemic, an election or a recession that starts today will likely affect a 1-year bond's entire life, but will likely be long gone 30 years from now. For example, when a recession hits and the Fed lowers interest rates, all bond prices rise, but short-term bond prices rise much more.
 
-**Long-term bonds tend to pay higher yields.** The next two sections explain why.
+3. **Long-term bonds tend to pay higher yields.** The next two sections explain why.
 
 ## Expectations Hypothesis
 
