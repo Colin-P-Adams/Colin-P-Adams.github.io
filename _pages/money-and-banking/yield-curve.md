@@ -5,7 +5,7 @@ permalink: /money-and-banking/yield-curve/
 
 {% include money-and-banking/toc %}
 
-Everything in this chapter builds to the yield curve, one of the most important graphs in finance. It shows how interest rates change with the length of a bond, and it reveals where people expect interest rates to go. It has also come before every recession in decades, which makes it a closely watched potential warning sign of the next one. To understand it, we first need to know what drives interest rates, why long-term bonds usually pay more, and how expectations shape today's rates. We end with how the Fed uses long-term bonds to push interest rates down.
+Everything in this chapter builds to the yield curve, one of the most important graphs in finance. It shows where people expect interest rates to go, and it has come before every recession in decades, making it a potential warning sign of the next one.
 
 ## Interest Rate Drivers
 
