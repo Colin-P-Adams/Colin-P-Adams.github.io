@@ -494,6 +494,7 @@ details.collapsible-box[open] > summary::before {
   .zero { stroke: #999; stroke-width: 1; }
   .axis { stroke: $text-color; stroke-width: 1.5; }
   .series { fill: none; stroke: $primary-color; stroke-width: 2; }
+  .shade { fill: #e3e3e3; }
 }
 
 .book .time-chart-controls {

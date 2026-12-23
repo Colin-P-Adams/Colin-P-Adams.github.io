@@ -136,7 +136,13 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Characteristics, Types (one subsection per bond type), Bond Market (subsections Supply Shifters and Demand Shifters); the notes'
   Bond Market Practice is left out since it is in the practice problems; the Bond Market section shows the loanable funds and goods
   market versions side by side, with a translation table, then uses the goods version; "discount rate" for bonds is the prevailing
-  interest rate, flagged in the text as different from the Fed's discount rate; figures from `_figures/money-and-banking/bonds-chapter/make.py`, except `ch-coupon-price.tikz` (coupon bond price over time), written by hand; Consol shows a table of present values approaching the limit before the formula), and
+  interest rate, flagged in the text as different from the Fed's discount rate; figures from `_figures/money-and-banking/bonds-chapter/make.py`, except `ch-coupon-price.tikz` (coupon bond price over time), written by hand; Consol shows a table of present values approaching the limit before the formula), 9 Yield Curve (first draft Dec 23, 2026, not yet reviewed by Colin; from notes section 12; sections
+  Interest Rate Drivers, Expectations Hypothesis, Term-Structure Premiums, Yield Curve (subsections Yield Curve and Expectations,
+  Yield Curve as an Economic Indicator), Quantitative Easing; notation $$i_{n,t}$$, $$i_{1,t+1}$$ (future-proof, no years; the practice
+  problems still use 2100, 2101...); Colin's track record numbers stay: last 8 recessions preceded by an inversion, 3 false positives
+  (2022 to 2024 is one); 2020 (COVID) is the correlation-not-causation example; no random-dates probability (Colin says his 3% is
+  inflated), but keep the point that the link could be chance that gained power once people believed it; bank runs/SVB/FDIC left out;
+  graphs from `_figures/money-and-banking/yield-curve-chapter/make.py`; the spread chart is interactive with recession shading), and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
   navigation and Table of Contents).
@@ -150,6 +156,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   (`<div class="time-chart" data-src="...json" data-label="..." data-divide="1000" data-prefix="$">` with a static
   `<figure>` fallback inside, then `<script src="/assets/js/time-chart.js"></script>`). Styles in `_sass/_book.scss`.
   An optional second series (`data-src2`, `data-label2`, `data-suffix2`, `data-name`/`data-name2`) adds toggle buttons.
+  `data-shade` (JSON list of ["YYYY-MM", "YYYY-MM"]) draws gray recession bands; `data-period="month"` labels the slider by month.
+  Used for the 10-year minus 3-month spread in Yield Curve (`spread.json`, `recessions.json` in `images/money-and-banking/yield-curve/`).
   Used for RGDP in Classical Economics: level (`rgdp.json`) and quarterly growth rate, annualized (`rgdp-growth.json`, FRED
   A191RL1Q225SBEA), both in `images/money-and-banking/classical-economics/` from `_tools/fred_graphs.py`. RGDP is only quarterly.
 - **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is only as wide as its contents and centered.
@@ -217,6 +225,8 @@ notes and his practice problems. This file is excluded from the site build (`_co
   `ch-money-supply.tikz` (M1, M2) and `ch-rates.tikz` (unemployment, CPI inflation, 30-year mortgage); then rebuild the figures
   and update the "as of" month in footnote 2 and the M1/M2 totals in the text. `ch-rates.svg` (built into the same images folder) is
   for the Monetary Policy chapter, where Colin wants it (with a FRED source footnote); it is not used in Chapter 4.
+  It also writes Yield Curve's `spread.json`, `recessions.json` and static fallback `ch-spread.tikz` (T10Y3MM from 1982, GS10 minus
+  TB3MS before; USREC); rebuild that folder and update footnote 1's month. Update "As of 2027, no recession has followed" (2022 inversion).
 
 - **Monetary Policy chapter plan (agreed Dec 22, 2026):** combines notes sections 7 and 8. Sections: Goal of Monetary Policy
   (same goal as counter-cyclical fiscal policy, refer to Chapter 3; AD graphs for increasing and decreasing the money supply;
