@@ -5,7 +5,7 @@ permalink: /money-and-banking/yield-curve/
 
 {% include money-and-banking/toc %}
 
-Bonds that are otherwise alike can pay very different interest rates. This chapter explains why, starting with how the length of a bond affects its interest rate. That leads to the yield curve, one of the most watched graphs in finance, which shows where people expect interest rates to go and has come before every recession in decades. We end with how the Fed uses long-term bonds to push interest rates down.
+Everything in this chapter builds to the yield curve, one of the most important graphs in finance. It shows how interest rates change with the length of a bond, and it reveals where people expect interest rates to go. It has also come before every recession in decades, which makes it a closely watched potential warning sign of the next one. To understand it, we first need to know what drives interest rates, why long-term bonds usually pay more, and how expectations shape today's rates. We end with how the Fed uses long-term bonds to push interest rates down.
 
 ## Interest Rate Drivers
 
