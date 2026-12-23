@@ -132,7 +132,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   AD graphs, Chapter 1's loanable funds supply-increase graph and Chapter 4's `ch-rates.svg`; no figures of its own yet), 6 Federal Funds Market (first draft finished Dec 22, 2026, reviewed by Colin, who may revise it later; follows notes section 9 in order: Setup,
   Surplus and Shortage (which also covers concurrent shifts; Colin didn't want its own section), Increasing and Decreasing the Money Supply (graphs only, the words are in Chapter 5),
   Federal Funds Rate Drives All Rates; figures in `_figures/money-and-banking/federal-funds-market-chapter/`), 7 Time Value of Money (first draft finished Dec 21, 2026, approved by Colin as is; sections Future Value, Present Value,
-  Fisher Equation (subsection Inflation and Interest Rates), Risk; figures in `_figures/money-and-banking/time-value-of-money-chapter/`), 8 Bonds (first draft Dec 22, 2026; Colin reviewed 8.1 and 8.2 and picks up at 8.3 Bond Market next; sections
+  Fisher Equation (subsection Inflation and Interest Rates), Risk; figures in `_figures/money-and-banking/time-value-of-money-chapter/`), 8 Bonds (first draft Dec 22, 2026; reviewed by Colin; sections
   Characteristics, Types (one subsection per bond type), Bond Market (subsections Supply Shifters and Demand Shifters); the notes'
   Bond Market Practice is left out since it is in the practice problems; the Bond Market section shows the loanable funds and goods
   market versions side by side, with a translation table, then uses the goods version; "discount rate" for bonds is the prevailing

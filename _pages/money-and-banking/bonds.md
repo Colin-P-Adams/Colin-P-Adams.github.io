@@ -212,7 +212,7 @@ So why use the goods market version? Because bonds are bought and sold like good
 Four things shift the supply of bonds.
 
 1. **Government borrowing.** The federal government is the only borrower big enough to move the entire bond market on its own, with tens of trillions of dollars in bonds. When it issues more bonds, supply increases. The price of bonds falls, interest rates rise, and the quantity increases, as in the graph above.
-2. **Business conditions.** When the economy is good, or people think it is improving, businesses borrow more to grow, so they issue more bonds and supply increases. This can become a self-fulfilling prophecy since it stimulates the economy.
+2. **Business conditions.** When the economy is good, or people think it is improving, businesses borrow more to grow, so they issue more bonds and supply increases. This can become a self-fulfilling prophecy, since the extra borrowing and spending stimulates the economy.
 3. **Anticipated inflation.** When borrowers expect higher inflation, the money they pay back in the future will be worth less, so borrowing today looks cheaper. Businesses issue more bonds, and supply increases. The longer the bond, the more its value depends on inflation.
 4. **Expected interest rates.** If borrowers expect interest rates to rise, they want to borrow now before it gets more expensive, so supply increases. This is also a self-fulfilling prophecy, since the extra borrowing pushes interest rates up.
 
@@ -231,7 +231,7 @@ Five things shift the demand for bonds.
 
    <figure><img src="/images/money-and-banking/bonds/ch-inflation-increase.svg" alt="Bond market when expected inflation rises. Supply shifts right to S prime and demand shifts left to D prime. The price falls from P star to P prime, and the quantity stays at Q star."></figure>
 
-3. **Returns relative to other investments.** If savers expect interest rates to fall, bond prices are expected to rise, so they buy bonds now. Demand increases since they now look relatively more attractive to an investor than other investment options. Other investments matter too: if stocks, real estate or even foreign stock markets are expected to earn more, bonds look worse by comparison, and demand decreases.
+3. **Returns relative to other investments.** If savers expect interest rates to fall, bond prices are expected to rise, so they buy bonds now. Demand increases, since bonds now look more attractive than other investments. Other investments matter too: if stocks, real estate or even foreign stock markets are expected to earn more, bonds look worse by comparison, and demand decreases.
 4. **Risk relative to other investments.** People are risk averse. When bonds become riskier, or people think they will, demand decreases. When other investments become riskier, bonds look safer, and demand increases. During COVID, stocks became much more volatile, so the demand for bonds increased.
 5. **Liquidity relative to other investments.** People prefer assets they can sell quickly. If the stock market closed on Fridays, stocks would be less liquid, bonds would look more liquid by comparison, and the demand for bonds would increase. This is probably the least important factor.
 
