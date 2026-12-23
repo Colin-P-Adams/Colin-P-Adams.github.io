@@ -7,14 +7,14 @@ permalink: /money-and-banking/stocks/
 
 Stocks are the other main way businesses raise money, and like bonds, their value comes from future payments. This chapter covers how to value a single stock and how we track the stock market as a whole.
 
-A **Stock** is ownership in a company. If a company has 100 shares and you own 1, you own 1% of the company and get 1% of its profits. If the company earns $50,000 in profit this year, you receive $500. Shareholders are **Residual Claimants**, so they are paid only after everyone else, including employees, lenders and the government, so they get a share of the profits, not the sales. Shareholders also have **Limited Liability**, meaning the most they can lose is what they paid for the stock. If the company is sued or can't pay its debts, no one can come after your house or savings.
+A **Stock** is ownership in a company. If a company has 100 shares and you own 1, you own 1% of the company and get 1% of its profits. If the company earns $50,000 in profit this year, you receive $500. Shareholders are **Residual Claimants**, paid only after everyone else, including employees, lenders and the government, so they get a share of the profits, not the sales. Shareholders also have **Limited Liability**, meaning the most they can lose is what they paid for the stock. If the company is sued or can't pay its debts, no one can come after your house or savings.
 
 Not every company sells stock. Small businesses typically don't, but large companies do. The first time a company sells shares to the public is its **Initial Public Offering (IPO)**. Companies sell stock to raise money to invest in the business, and they have two ways to raise money:
 
 - **Debt Financing**: the company issues bonds and pays the money back later.
 - **Equity Financing**: the company sells pieces of itself as stock and gives up a share of its future profits.
 
-After the IPO, shares trade on the secondary market, just like bonds. The company receives no money when its shares are bought and sold there which is where almost all trading of stocks occurs since a company can only IPO once.
+After the IPO, shares trade on the secondary market, just like bonds. A company can only have one IPO, so almost all stock trading happens on the secondary market, and the company receives no money from it.
 
 ## Stock Market Indexes
 
@@ -25,21 +25,21 @@ A stock market index tracks a group of stocks to measure how the stock market is
 The **Dow Jones Industrial Average (Dow)** tracks 30 of the largest corporations in the US, chosen to represent the major sectors of the economy. Companies can be added or dropped. The Dow is a **Price-Weighted Index**, so each company's share of the index depends on its share price.
 
 $$
-\text{Share of Price-Weighted Index} = \frac{\text{Share Price}}{\text{Sum of All Share Prices in the Index}}
+\text{Share of Index} = \frac{\text{Share Price}}{\text{Sum of All Share Prices}}
 $$
 
 Suppose an index has only two companies. Company A's stock is $40 a share and Company B's stock is $160 a share.
 
 $$
 \begin{aligned}
-\text{Share of Company A} &= \frac{\$40}{\$40 + \$160} = 20\%\\[1ex]
-\text{Share of Company B} &= \frac{\$160}{\$40 + \$160} = 80\%
+\text{Company A} &= \frac{\$40}{\$40 + \$160} = 20\%\\[1ex]
+\text{Company B} &= \frac{\$160}{\$40 + \$160} = 80\%
 \end{aligned}
 $$
 
 Company B makes up four times as much of the index as Company A, only because its share price is higher. But a share price alone says nothing about how big a company is. A company can have any number of shares, and the more shares it has, the lower its share price. Think of a pizza: cutting it into 8 small slices or 4 large ones doesn't change how much pizza there is. Suppose Company A has 2 billion shares and Company B has 400 million shares. Company A is worth $80 billion and Company B is worth $64 billion, so the bigger company counts for less of the index.
 
-This matters when share prices change. A price-weighted index treats a 10% gain for a small company with a high share price as a bigger deal than a 10% gain for a huge company with a low share price. When the Dow rises 1%, you can't tell whether the stock market did well or one company with a high share price had a good day. This makes the Dow nearly useless as a measure of the stock market.
+This matters when share prices change. A price-weighted index treats a 10% gain for a small company with a high share price as a bigger deal than a 10% gain for a huge company with a low share price. When the Dow rises 1%, you can't tell whether the stock market did well or one company with a high share price had a good day. This makes the Dow nearly useless as a measure of the stock market.<sup class="fn-ref" id="fnref-1"><a href="#fn-1" aria-label="Footnote 1">1</a></sup>
 
 ### Value-Weighted
 
@@ -50,15 +50,15 @@ $$
 $$
 
 $$
-\text{Share of Value-Weighted Index} = \frac{\text{Market Cap}}{\text{Sum of All Market Caps in the Index}}
+\text{Share of Index} = \frac{\text{Market Cap}}{\text{Sum of All Market Caps}}
 $$
 
 Using the same two companies:
 
 $$
 \begin{aligned}
-\text{Share of Company A} &= \frac{\$80 \text{ billion}}{\$80 \text{ billion} + \$64 \text{ billion}} = 55.6\%\\[1ex]
-\text{Share of Company B} &= \frac{\$64 \text{ billion}}{\$80 \text{ billion} + \$64 \text{ billion}} = 44.4\%
+\text{Company A} &= \frac{\$80 \text{ billion}}{\$80 \text{ billion} + \$64 \text{ billion}} = 55.6\%\\[1ex]
+\text{Company B} &= \frac{\$64 \text{ billion}}{\$80 \text{ billion} + \$64 \text{ billion}} = 44.4\%
 \end{aligned}
 $$
 
@@ -109,7 +109,7 @@ $$
 If you plan to sell the stock in $$n$$ years, its value is the present value of the dividends until then, plus the present value of the price you sell it for.
 
 $$
-P_0 = \frac{D_1}{1+i} + \frac{D_2}{(1+i)^2} + \dots + \frac{D_n}{(1+i)^n} + \frac{P_n}{(1+i)^n}
+P_0 = \frac{D_1}{1+i} + \dots + \frac{D_n}{(1+i)^n} + \frac{P_n}{(1+i)^n}
 $$
 
 Either way, the value of a stock today depends entirely on expected future dividends and prices. We say the stock market is forward looking. This is why a company that isn't profitable yet can have a high share price, and why the stock market is not a measure of the economy today but of what people expect in the future.
@@ -167,6 +167,12 @@ $$
 Ignoring risk, the stock was worth $77.25. Once investors are paid for risk, it is worth $25.75, about a third as much. Risk is a big part of what a stock is worth.
 
 All of this is an estimate. There is no perfect way to value an asset, and every method relies on assumptions. But since a stock's value comes from all of its future dividends, a few reasonable assumptions give us a reasonable price.
+
+## Footnotes
+
+<ol class="footnotes-list">
+<li id="fn-1">Economists John Shoven and Clemens Sialm open their study of the Dow, <a href="https://faculty.mccombs.utexas.edu/Clemens.Sialm/DJIA.pdf">"The Dow Jones Industrial Average: The Impact of Fixing Its Flaws,"</a> with "The Dow Jones Industrial Average is a flawed index." <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+</ol>
 
 ## Key Terms
 

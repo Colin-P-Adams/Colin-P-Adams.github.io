@@ -6,6 +6,8 @@
 
 **Dividends**: Profits paid to shareholders
 
+**Dow Jones Industrial Average (Dow)**: A price-weighted index of 30 of the largest corporations in the US
+
 **Equity Financing**: When a company raises money by selling pieces of itself as stock, giving up a share of future profits
 
 **Index Fund**: A collection of stocks chosen by fixed rules rather than by a person picking stocks
@@ -19,6 +21,8 @@
 **Price-Weighted Index**: A stock market index where each company's share is based on its share price
 
 **Residual Claimants**: People who are paid only after all costs, debts and other claims have been paid
+
+**Standard & Poor's 500 (S&P 500)**: A value-weighted index of the 500 largest companies in the US
 
 **Stock**: Ownership in a company
 
