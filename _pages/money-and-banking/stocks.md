@@ -70,8 +70,8 @@ An **Index Fund** is a collection of stocks chosen by fixed rules rather than by
 
 Stocks provide value in two ways.
 
-1. **Price increases.** The share price changes with demand and supply. Demand changes when people believe the company will become more or less profitable in the future. Supply changes when a company buys back its own stock, which raises the price of the remaining shares, or splits its stock, giving shareholders more shares for each one they had and lowering the share price. Neither changes the total value of the company, only the price of a share.
-2. **Dividends** are profits paid out to shareholders, and they are often underrated. A company can do three things with its profits. It can reinvest them in the business, hopefully making it more profitable and raising the share price. It can buy back shares, raising the price of the remaining shares, which is becoming more common and can be taxed more favorably than dividends. Or it can pay them out as dividends, which established companies almost always do.
+1. **Price increases.** The share price changes with demand and supply. Demand changes when people expect the company to become more or less profitable. Supply changes when a company buys back its own stock, raising the price of the remaining shares, or splits it, giving shareholders more shares and lowering the share price. Neither changes the company's total value, only the price of a share.
+2. **Dividends** are profits paid out to shareholders, and they are often underrated. A company can reinvest its profits, hopefully becoming more profitable and raising its share price. It can buy back shares, raising the price of the remaining shares, which is increasingly common and can be taxed more favorably than dividends. Or it can pay dividends, which established companies almost always do.
 
 The value of a stock combines both. Its price today is the present value of next year's dividend plus the present value of its price next year.
 
