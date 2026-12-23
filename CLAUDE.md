@@ -168,6 +168,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Used for the 10-year minus 3-month spread in Yield Curve (`spread.json`, `recessions.json` in `images/money-and-banking/yield-curve/`).
   Used for RGDP in Classical Economics: level (`rgdp.json`) and quarterly growth rate, annualized (`rgdp-growth.json`, FRED
   A191RL1Q225SBEA), both in `images/money-and-banking/classical-economics/` from `_tools/fred_graphs.py`. RGDP is only quarterly.
+- **Numbered lists** in chapter text sit flush with the paragraphs (no indent, `list-style-position: inside`) with paragraph
+  spacing between items (`_sass/_book.scss`, approved Dec 23, 2026). Practice problem parts and footnotes keep their own layout.
+  Write them as `1. **Label.** text`, never `**1. Label.**`.
 - **Small tables:** add `{: .narrow}` on the line right after a two-column table with short entries, so it is only as wide as its contents and centered.
 - **Font rendering:** the theme puts the left sidebar on its own layer (`transform: translate3d`), which makes its
   text look thinner on Windows. The "On This Page" box and hover panel get the same transform so both sidebars look

@@ -530,3 +530,14 @@ details.collapsible-box[open] > summary::before {
   input { flex: 1; accent-color: $primary-color; }
   span { white-space: nowrap; }
 }
+
+/* Numbered lists in the book text sit flush with the paragraphs, with paragraph spacing between items.
+   Practice problem parts and footnotes keep their own layout. */
+.book ol:not(.parts):not(.footnotes-list) {
+  margin-left: 0;
+  padding-left: 0;
+  list-style-position: inside;
+
+  > li { margin-bottom: 1em; }
+  > li > p:first-child { display: inline; }
+}
