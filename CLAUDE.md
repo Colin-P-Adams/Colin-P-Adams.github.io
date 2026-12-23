@@ -121,8 +121,9 @@ notes and his practice problems. This file is excluded from the site build (`_co
   list. Right sidebar = "On This Page" box (sticky; highlights the section on screen and opens only its
   subsections). Hovering a section shows its subsections in a pop-out panel to the right of the box (left of it on
   screens under about 1,700px). On screens 1,400px and wider the middle column shifts right 1.5em.
-- **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III New Topics (12 Prediction
-  Markets). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
+- **Chapters:** Part I Macroeconomics (1-6), Part II Financial Markets (7-11), Part III Applications (12 Prediction
+  Markets, 13 Cryptocurrencies, 14 Insurance, 15 Foreign Exchange; Colin renamed it from New Topics Dec 23, 2026, since these chapters apply
+  Parts I and II; 13-15 are "coming soon" placeholders for now; a 2008 financial crisis chapter may come later). Written so far: 1 Money and Markets (finished Dec 21, 2026; Colin wants exactly two
   numbered sections, Origins of Money (only subsection: Functions of Money) and Three Key Markets, and more early currencies than his notes have), 2 Classical Economics,
   3 Keynesian Economics (first draft finished Dec 21, 2026, reviewed by Colin; its figures are in
   `_figures/money-and-banking/keynesian-economics-chapter/`, built into `images/money-and-banking/keynesian-economics/`)), 4 Money and the Federal Reserve (slug `money-and-the-federal-reserve`; first draft Dec 22, 2026, reviewed by Colin; combines notes sections 5 and 6
@@ -152,8 +153,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Efficient Market Hypothesis; intro links chapters 5-7 of Brent Evans's freefinancebook.com, which much of it is based on; SPIVA footnote;
   figures from `_figures/money-and-banking/active-vs-passive-investing-chapter/make.py`), and
   12 Prediction Markets; the rest say "coming soon" but already
-  show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
-  navigation and Table of Contents).
+  show their practice problems.
 - **Figures:** `cd _figures/money-and-banking/<folder> && sh ../../build.sh ../../../images/money-and-banking/<chapter>`.
   Figures use `scale=0.01` with coordinates in the hundreds; keep every coordinate under about 575 or TeX overflows
   (use `scale=0.02` and halve the numbers if more room is needed). In the page:

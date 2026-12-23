@@ -1,7 +1,6 @@
 ---
-title: "Cryptocurrency"
-permalink: /money-and-banking/cryptocurrency/
-published: false
+title: "Cryptocurrencies"
+permalink: /money-and-banking/cryptocurrencies/
 ---
 
 {% include money-and-banking/toc %}

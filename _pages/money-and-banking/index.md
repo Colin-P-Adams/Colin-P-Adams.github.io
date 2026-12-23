@@ -24,12 +24,12 @@ permalink: /money-and-banking/
 - [{% include money-and-banking/chapter page="stocks" title=true plain=true %}](/money-and-banking/stocks/)
 - [{% include money-and-banking/chapter page="active-vs-passive-investing" title=true plain=true %}](/money-and-banking/active-vs-passive-investing/)
 
-## Part III: New Topics in Finance
+## Part III: Applications
 
 - [{% include money-and-banking/chapter page="prediction-markets" title=true plain=true %}](/money-and-banking/prediction-markets/)
-{% comment %}
-- [{% include money-and-banking/chapter page="cryptocurrency" title=true plain=true %}](/money-and-banking/cryptocurrency/)
-{% endcomment %}
+- [{% include money-and-banking/chapter page="cryptocurrencies" title=true plain=true %}](/money-and-banking/cryptocurrencies/)
+- [{% include money-and-banking/chapter page="insurance" title=true plain=true %}](/money-and-banking/insurance/)
+- [{% include money-and-banking/chapter page="foreign-exchange" title=true plain=true %}](/money-and-banking/foreign-exchange/)
 
 ## Practice
 

@@ -69,14 +69,20 @@ money-and-banking:
         url: /money-and-banking/active-vs-passive-investing/
         chapter: true
 
-  - title: "Part III: New Topics"
+  - title: "Part III: Applications"
     children:
       - title: "Prediction Markets"
         url: /money-and-banking/prediction-markets/
         chapter: true
-      # - title: "Cryptocurrency"
-      #   url: /money-and-banking/cryptocurrency/
-      #   chapter: true
+      - title: "Cryptocurrencies"
+        url: /money-and-banking/cryptocurrencies/
+        chapter: true
+      - title: "Insurance"
+        url: /money-and-banking/insurance/
+        chapter: true
+      - title: "Foreign Exchange"
+        url: /money-and-banking/foreign-exchange/
+        chapter: true
 
   - title: "Practice"
     children:
