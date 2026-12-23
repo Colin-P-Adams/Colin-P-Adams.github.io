@@ -70,21 +70,19 @@ An **Index Fund** is a collection of stocks chosen by fixed rules rather than by
 
 Stocks provide value in two ways.
 
-1. **Price increases.** A share price changes with demand and supply.
-   - Demand changes when people believe the company will become more or less profitable in the future.
-   - Supply changes when a company buys back its own stock, which raises the price of the remaining shares, or splits its stock, giving shareholders more shares for each one they had and lowering the share price. Neither changes the total value of the company, only the price of a share.
+1. **Price increases.** The hare price changes with demand and supply. Demand changes when people believe the company will become more or less profitable in the future. While supply changes when a company buys back its own stock, which raises the price of the remaining shares, or splits its stock, giving shareholders more shares for each one they had and lowering the share price. Neither changes the total value of the company, only the price of a share.
 2. **Dividends** are profits paid out to shareholders, and they are often underrated. A company has three choices for its profits:
    - Reinvest them in the business, hopefully making it more profitable and raising the share price.
    - Buy back shares, raising the price of the remaining shares. This is becoming more common and can be taxed more favorably than dividends.
    - Pay them out as dividends. Established companies almost always pay dividends.
 
-The value of a stock combines both. Its price today should be the present value of next year's dividend plus the present value of its price next year.
+The value of a stock combines both. Its price today is the present value of next year's dividend plus the present value of its price next year.
 
 $$
 P_0 = \frac{D_1}{1+i} + \frac{P_1}{1+i}
 $$
 
-Here $$P_0$$ is the price today, $$P_1$$ is the price in one year, $$D_1$$ is the dividend in one year, and $$i$$ is the interest rate. Suppose a stock will pay a $4 dividend next year and sell for $90, and the interest rate is 6%.
+Here $$P_0$$ is the price today, $$P_1$$ is the price in one year, $$D_1$$ is the dividend in one year, and $$i$$ is the interest rate or desired rate of return. Suppose a stock will pay a $4 dividend next year and sell for $90, and the interest rate is 6%.
 
 $$
 \begin{aligned}
