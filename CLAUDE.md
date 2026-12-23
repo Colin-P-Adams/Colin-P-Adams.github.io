@@ -142,7 +142,11 @@ notes and his practice problems. This file is excluded from the site build (`_co
   problems still use 2100, 2101...); Colin's track record numbers stay: last 8 recessions preceded by an inversion, 3 false positives
   (2022 to 2024 is one); 2020 (COVID) is the correlation-not-causation example; no random-dates probability (Colin says his 3% is
   inflated), but keep the point that the link could be chance that gained power once people believed it; bank runs/SVB/FDIC left out;
-  graphs from `_figures/money-and-banking/yield-curve-chapter/make.py`; the spread chart is interactive with recession shading), and
+  graphs from `_figures/money-and-banking/yield-curve-chapter/make.py`; the spread chart is interactive with recession shading),, 10 Stocks (first draft Dec 23, 2026, not yet reviewed by Colin; from notes section 13;
+  an untitled opening on what a stock is (residual claimants, limited liability, IPO, debt vs equity financing), then sections
+  Stock Market Indexes (subsections Price-Weighted, Value-Weighted), Value of Stocks, Dividend Discount Model, Stocks and Risk;
+  i* is the risk-free rate; Stocks and Risk says every earlier price assumed risk neutrality, so it is the most anyone would pay,
+  and reuses the Dividend Discount Model example with a risk premium; index example uses hypothetical Companies A and B), and
   12 Prediction Markets; the rest say "coming soon" but already
   show their practice problems. Chapter 13 Cryptocurrency is hidden (`published: false`, commented out in the
   navigation and Table of Contents).

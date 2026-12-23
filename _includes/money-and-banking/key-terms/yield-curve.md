@@ -1,6 +1,6 @@
 <div class="key-terms" markdown="1">
 
-**Expectations Hypothesis**: The return on a long-term bond equals the average return on the short-term bonds that cover the same period
+**Expectations Hypothesis**: If we know future bond rates, then the return on a long-term bond equals the average return on the short-term bonds that cover the same period
 
 **Portfolio Theory**: When the Fed buys government bonds, it reduces the supply of bonds, raising their price and lowering interest rates
 
