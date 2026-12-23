@@ -171,7 +171,7 @@ All of this is an estimate. There is no perfect way to value an asset, and every
 ## Footnotes
 
 <ol class="footnotes-list">
-<li id="fn-1">Economists John Shoven and Clemens Sialm open their study of the Dow, <a href="https://faculty.mccombs.utexas.edu/Clemens.Sialm/DJIA.pdf">"The Dow Jones Industrial Average: The Impact of Fixing Its Flaws,"</a> with "The Dow Jones Industrial Average is a flawed index." <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
+<li id="fn-1">Even the people who run the Dow agree. John Prestbo, longtime editor of the Dow Jones Indexes and chair of the committee that oversees the Dow, told <a href="https://www.cbsnews.com/news/the-silliness-of-the-dow-jones-industrial-average/">CBS News</a> that Charles Dow used price weighting only because it was the only measure available every day in the 1880s, and agreed that a total stock market index is a better measure of US stocks. When <a href="https://www.npr.org/transcripts/508261371">NPR's Planet Money</a> asked how often he checks the Dow, he answered, "Not every day, and I'm one of the people responsible for it." <a href="#fnref-1" class="fn-back" aria-label="Back to text">&#8617;&#xFE0E;</a></li>
 </ol>
 
 ## Key Terms
