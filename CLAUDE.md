@@ -136,7 +136,7 @@ notes and his practice problems. This file is excluded from the site build (`_co
   Characteristics, Types (one subsection per bond type), Bond Market (subsections Supply Shifters and Demand Shifters); the notes'
   Bond Market Practice is left out since it is in the practice problems; the Bond Market section shows the loanable funds and goods
   market versions side by side, with a translation table, then uses the goods version; "discount rate" for bonds is the prevailing
-  interest rate, flagged in the text as different from the Fed's discount rate; figures from `_figures/money-and-banking/bonds-chapter/make.py`, except `ch-coupon-price.tikz` (coupon bond price over time), written by hand; Consol shows a table of present values approaching the limit before the formula), 9 Yield Curve (first draft Dec 23, 2026, not yet reviewed by Colin; from notes section 12; sections
+  interest rate, flagged in the text as different from the Fed's discount rate; figures from `_figures/money-and-banking/bonds-chapter/make.py`, except `ch-coupon-price.tikz` (coupon bond price over time), written by hand; Consol shows a table of present values approaching the limit before the formula), 9 Yield Curve (first draft Dec 23, 2026, reviewed by Colin; from notes section 12; sections
   Interest Rate Drivers, Expectations Hypothesis, Term-Structure Premiums, Yield Curve (subsections Yield Curve and Expectations,
   Yield Curve as an Economic Indicator), Quantitative Easing; notation $$i_{n,t}$$, $$i_{1,t+1}$$ (future-proof, no years; the practice
   problems still use 2100, 2101...); Colin's track record numbers stay: last 8 recessions preceded by an inversion, 3 false positives

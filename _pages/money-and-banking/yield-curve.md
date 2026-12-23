@@ -152,6 +152,7 @@ Research shows that savers react more than borrowers. Together, the price of lon
 <figure class="wide"><img src="/images/money-and-banking/yield-curve/ch-short-long.svg" alt="Two bond markets when a recession is expected. In the short-term bond market, supply shifts right and demand shifts left, so the price falls from P star to P prime. In the long-term bond market, supply shifts left and demand shifts right, so the price rises from P star to P prime."></figure>
 
 2. **The inversion is the cause.** This is generally considered less likely, but is gaining popularity. Most borrowing in the economy is done by governments and businesses, and businesses watch interest rates closely. Suppose the yield curve inverts for some other, random reason not related to a recession. Businesses that believe the yield curve predicts recessions now expect the Fed to lower interest rates and the economy to get worse. Instead of reflecting people's expectations, the yield curve creates them.
+{: start="2"}
 
 - Borrowers wait for lower interest rates, so fewer people build or buy houses, start businesses or go to college.
 - Borrowers expect a worse economy, when profits are lower and loans are harder to pay back, so they borrow less.
@@ -159,7 +160,7 @@ Research shows that savers react more than borrowers. Together, the price of lon
 
 Less borrowing and spending is exactly what causes a recession. This would be causation, not just correlation. Optimism works like a public good: everyone else's expectations affect you, no matter what you believe about the economy's future.
 
-How good is the yield curve's track record? It inverted before each of the last 8 recessions, between 5 and 16 months before each one began. It also inverted 3 times with no recession afterward. Economists joke that the yield curve has predicted 11 of the last 8 recessions. Taken literally, an inverted yield curve is a necessary but not sufficient for a recession: every recession came after one, but not every inversion came before a recession. Two recent cases show the limits.
+How good is the yield curve's track record? It inverted before each of the last 8 recessions, between 5 and 16 months before each one began. It also inverted 3 times with no recession afterward. Economists joke that the yield curve has predicted 11 of the last 8 recessions. Taken literally, an inverted yield curve is necessary but not sufficient for a recession: every recession came after one, but not every inversion came before a recession. Two recent cases show the limits.
 
 - **2020.** The yield curve inverted in 2019, and a recession began in early 2020. That counts as a success, but the recession was caused by COVID, which no one saw coming in 2019. The inversion couldn't have predicted a pandemic, and the pandemic didn't need an inversion. The two lined up by chance.
 - **2022 to 2024.** The yield curve stayed inverted from late 2022 to late 2024, the longest inversion on record. The Fed was raising interest rates quickly to fight inflation, which pushed short-term interest rates up. As of 2027, no recession has followed.
@@ -170,7 +171,7 @@ How much should an inversion worry us? Recessions happen about every 7 or 8 year
 
 **Quantitative Easing** is when the Fed makes open market purchases of long-term assets, usually long-term government bonds. These are the same open market purchases from {% include money-and-banking/chapter page="monetary-policy" %}, aimed at long-term bonds. There are two theories of how they lower interest rates.
 
-1. **Portfolio Theory** says that when the Fed buys government bonds, those bonds leave the market. The Fed isn't a regular buyer in the bond market, so this is a decrease in supply, not an increase in demand. It's as if those bonds no longer exist since the Fed doesnt respond to changes in price.
+1. **Portfolio Theory** says that when the Fed buys government bonds, those bonds leave the market. The Fed isn't a regular buyer in the bond market, so this is a decrease in supply, not an increase in demand. It's as if those bonds no longer exist, since the Fed doesn't respond to changes in price.
 
 <figure><img src="/images/money-and-banking/yield-curve/ch-qe-portfolio.svg" alt="Bond market with quantitative easing. Supply shifts left to S prime. The price rises from P star to P prime and quantity falls from Q star to Q prime. A point on S prime at the old price P star marks Q dagger, to the left of Q prime."></figure>
 
@@ -178,11 +179,12 @@ How much should an inversion worry us? Recessions happen about every 7 or 8 year
 - The new quantity is $$Q'$$, not $$Q^\dagger$$. The price of bonds rises, so interest rates fall.
 - With lower interest rates, businesses and people borrow more. $$Q' - Q^\dagger$$ is this new private borrowing. This is crowding in, and it stimulates the economy.
 
-2. **Signaling Theory** says that when the Fed buys long-term bonds, it signals that it will keep interest rates low. While the Fed doesn't need to make a profit, it prefers to remain unintrusive. Because of this, the Fed does not like to have to create money for the sole reason of covering its loses, additionally, the Fed wants to make a profit since it gives those profits back to the government. When the Fed holds lots of government bonds, they make a profit by having interest rates low, leading to high prices. When the Fed buys lots of long-term bonds, people take this as a signal that the Fed will continue to keep interest rates low so that they can make a profit.
+2. **Signaling Theory** says that when the Fed buys long-term bonds, it signals that it will keep interest rates low. The Fed wants to profit on the bonds it holds, since it gives its profits to the government and doesn't want to create money just to cover losses. Bondholders profit when interest rates are low, since bond prices are high. So when the Fed buys a lot of long-term bonds, people expect it to keep interest rates low.
+{: start="2"}
+
+Government bonds are mostly long-term, so quantitative easing raises the price of long-term bonds and lowers their interest rates, with no effect on short-term bonds. The yield curve pivots downward at the long end. Nothing about quantitative easing changes the risk premium, so the lower yield curve must come from lower expectations.
 
 <figure class="wide"><img src="/images/money-and-banking/yield-curve/ch-qe-signal.svg" alt="Two graphs. In the long-term bond market, supply shifts left to S prime, so the price rises from P star to P prime. In the yield curve graph, the yield curve pivots down at the long end from YC to YC prime, and the dashed expectations line pivots down from Expectations to Expectations prime."></figure>
-
-Government bonds are mostly long-term, so quantitative easing raises the price of long-term bonds and lowers their interest rates, with no effect on short-term bonds resulting in the Yield Curve pivoting downwards. Nothing about quantitative easing changes the risk premium, so the lower yield curve must come from lower expectations.
 
 ## Footnotes
 
