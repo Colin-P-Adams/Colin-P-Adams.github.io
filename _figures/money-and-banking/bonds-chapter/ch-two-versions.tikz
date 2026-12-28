@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+\begin{scope}[xshift=0cm, scale=0.01]
+\node[font=\bfseries] at (330,545) {Loanable Funds Version};
+\draw[thick,->] (0,0) -- (0,500) node[above] {I (\%)};
+\draw[thick,->] (0,0) -- (500,0) node[right] {Quantity};
+\draw[thick] (50,50) -- (450,450);
+\node[font=\bfseries, anchor=west] at (455, 450) {S (Savers)};
+\draw[thick] (50,450) -- (450,50);
+\node[font=\bfseries, anchor=west] at (455, 50) {D (Borrowers)};
+\filldraw[black] (250,250) circle (6pt);
+\draw[dashed, thick] (250,250) -- (250,0);
+\draw[dashed, thick] (250,250) -- (0,250);
+\node[left] at (0,250) {$I^*$};
+\node[below] at (250,0) {$Q^*$};
+\end{scope}
+\begin{scope}[xshift=8.2cm, scale=0.01]
+\node[font=\bfseries] at (330,545) {Goods Market Version};
+\draw[thick,->] (0,0) -- (0,500) node[above] {Price (\$)};
+\draw[thick,->] (0,0) -- (500,0) node[right] {Quantity};
+\draw[thick] (50,50) -- (450,450);
+\node[font=\bfseries, anchor=west] at (455, 450) {S (Borrowers)};
+\draw[thick] (50,450) -- (450,50);
+\node[font=\bfseries, anchor=west] at (455, 50) {D (Savers)};
+\filldraw[black] (250,250) circle (6pt);
+\draw[dashed, thick] (250,250) -- (250,0);
+\draw[dashed, thick] (250,250) -- (0,250);
+\node[left] at (0,250) {$P^*$};
+\node[below] at (250,0) {$Q^*$};
+\end{scope}
+\end{tikzpicture}

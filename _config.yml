@@ -185,6 +185,11 @@ exclude:
   - README
   - tmp
   - vendor
+  # Hidden: the Money and Banking book (now at appliedmoneyandbanking.github.io). The files stay in this
+  # repository, but the site skips them, so no URL opens them. Delete these three lines to show the book again.
+  - _pages/money-and-banking
+  - images/money-and-banking
+  - assets/js/time-chart.js
 keep_files:
   - .git
   - .svn
@@ -248,6 +253,16 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # Money and Banking online textbook
+  - scope:
+      path: "_pages/money-and-banking"
+      type: pages
+    values:
+      layout: book
+      author_profile: false
+      sitemap: false
+      sidebar:
+        nav: "money-and-banking"
   # _teaching
   - scope:
       path: ""

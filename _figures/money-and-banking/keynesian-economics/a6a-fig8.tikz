@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.01]
+\draw[thick,->] (0,0) -- (0,500) node[above] {CPI};
+\draw[thick,->] (0,0) -- (500,0) node[right] {RGDP};
+
+
+\draw[thick] (50,200) -- (300,200) -- (300,450);
+
+
+\draw[thick] (50,405) -- (450,205);
+
+
+\filldraw[black] (300,280) circle (6pt);
+
+
+\draw[dashed, thick] (300,280) -- (0,280); 
+
+
+\draw[dashed, thick] (300,0) -- (300,200);
+
+
+\node[font=\bfseries] at (320,470) {AS}; 
+\node[font=\bfseries] at (470,205) {AD};  
+
+
+\node[left] at (0,280) {$CPI^*$};
+
+
+\node[below] at (300,0) {$Y^N=Y^*$};
+\end{tikzpicture}

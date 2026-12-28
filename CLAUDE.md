@@ -3,10 +3,13 @@
 Colin's academic website (GitHub Pages, AcademicPages / Minimal Mistakes theme), live at https://colinpadams.com.
 This file is excluded from the site build (`_config.yml` → `exclude`).
 
-**The Money and Banking textbook is not here.** On Dec 28, 2026 it moved to its own site, Applied Money and Banking
-(https://appliedmoneyandbanking.github.io, repo `appliedmoneyandbanking/appliedmoneyandbanking.github.io`), and Colin had every page,
-link and mention of it removed from this one. Don't mention or link the book here unless he asks. The branch `money-and-banking-book` keeps
-the site as it was just before the removal. `teaching/MoneyBanking.pdf` (practice problems) stays: the Teaching page and the book both link to it.
+**The Money and Banking textbook is hidden here, not deleted.** On Dec 28, 2026 it moved to its own site, Applied Money and Banking
+(https://appliedmoneyandbanking.github.io, repo `appliedmoneyandbanking/appliedmoneyandbanking.github.io`). **Edit the book there, not here.**
+Colin wants the old files kept in this repository but not reachable at any URL, so `_config.yml` → `exclude` lists `_pages/money-and-banking`,
+`images/money-and-banking` and `assets/js/time-chart.js`. Don't remove those lines, and don't mention or link the book on this site, unless he
+asks. The rest of the book's code is still in place (`_includes/money-and-banking/`, `_layouts/book.html`, `_sass/_book.scss`,
+`_data/navigation.yml`, `_figures/`, `_tools/`). The old guide to it is this file at commit `4cc3144`. `teaching/MoneyBanking.pdf`
+(practice problems) stays public: the Teaching page and the book both link to it.
 
 ## Colin's rules (always follow)
 

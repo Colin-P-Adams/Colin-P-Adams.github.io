@@ -1,0 +1,6 @@
+{%- comment -%}Sets page_title: "Chapter N: Title" for book chapters, else the page's own title.{%- endcomment -%}
+{%- assign page_title = page.title -%}
+{%- if page.title and page.url contains "/money-and-banking/" -%}
+{%- include money-and-banking/chapter-number url=page.url -%}
+{%- if chapter_number != "" -%}{%- assign page_title = "Chapter " | append: chapter_number | append: ": " | append: page.title -%}{%- endif -%}
+{%- endif -%}

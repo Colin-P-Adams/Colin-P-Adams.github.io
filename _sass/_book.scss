@@ -1,0 +1,544 @@
+/* ==========================================================================
+   MONEY AND BANKING ONLINE TEXTBOOK (/money-and-banking/ pages)
+   ========================================================================== */
+
+/* Left sidebar: chapter list (dark text instead of the header's white links) */
+.sidebar .nav__list {
+  font-size: 1rem;
+
+  a {
+    color: $text-color !important;
+    font-family: $sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    padding: 0.2em 0;
+  }
+
+  a:hover {
+    color: $primary-color !important;
+    text-decoration: underline;
+  }
+
+  .active,
+  .active:hover {
+    margin-left: 0;
+    padding: 0.2em 0.5em;
+    color: #fff !important;
+    background: $primary-color;
+    text-decoration: none;
+  }
+
+  li {
+    line-height: 1.35;
+  }
+
+  ul ul {
+    margin-left: 0;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .nav__sub-title {
+    margin: 1rem 0 0.35rem;
+    padding: 0.25rem 0;
+    color: $text-color;
+    font-size: 0.95rem;
+    line-height: 1.3;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .nav__sub-title.book-title {
+    margin-top: 0;
+    font-size: 1.45rem;
+    line-height: 1.2;
+  }
+}
+
+/* Right sidebar: "On This Page" box. On wide screens the chapter text and the
+   box sit in two columns, and the box stays on screen while scrolling. On
+   narrower screens the box sits above the chapter text. */
+.book .sidebar__right {
+  float: none;
+  width: auto;
+  margin: 0 0 1.5em;
+
+  .toc {
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .toc__menu a.toc-active {
+    color: #000;
+    background: $lighter-gray;
+    box-shadow: inset 3px 0 0 $primary-color;
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .book {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    column-gap: 2.5em;
+    margin-right: -200px;
+
+    > * {
+      grid-column: 1;
+    }
+
+    > .sidebar__right {
+      grid-column: 2;
+      grid-row: 1 / span 999;
+      margin: 0;
+
+      > details {
+        position: sticky;
+        top: 90px;
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+      }
+    }
+  }
+}
+
+/* Figures */
+.book figure {
+  display: block;
+  margin: 1.5em 0;
+  text-align: center;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  &.pair {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+
+    img {
+      max-width: 340px;
+      flex: 1 1 260px;
+    }
+  }
+}
+
+/* Practice problems */
+.book .problem {
+  margin-bottom: 1.75em;
+
+  > p:first-child strong:first-child {
+    margin-right: 0.25em;
+  }
+}
+
+.book ol.parts {
+  list-style: none;
+  counter-reset: part;
+  margin-left: 1.5em;
+  padding-left: 0;
+
+  > li {
+    counter-increment: part;
+    position: relative;
+    line-height: 1.5;
+    margin-bottom: 0.35em;
+
+    &::before {
+      content: "(" counter(part, lower-alpha) ")";
+      position: absolute;
+      left: -1.75em;
+    }
+  }
+}
+
+/* "Show answer" toggle: same look as the abstract toggle on the research page */
+details.answer-toggle {
+  margin: 0.25em 0 0.5em;
+
+  > summary {
+    cursor: pointer;
+    color: $primary-color;
+    font-weight: bold;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    outline: none;
+  }
+
+  > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  > summary::before {
+    content: "\25B8";
+    display: inline-block;
+    color: #666;
+  }
+
+  &[open] > summary::before {
+    content: "\25BE";
+  }
+
+  > .answer {
+    margin-top: 0.5em;
+    padding: 0.75em 1em;
+    border-left: 3px solid $border-color;
+    background: #fafafa;
+  }
+}
+
+/* Key terms */
+.book .key-terms p {
+  margin: 0 0 0.6em;
+  line-height: 1.5;
+}
+
+details.answer-toggle .when-open { display: none; }
+details.answer-toggle[open] .when-open { display: inline; }
+details.answer-toggle[open] .when-closed { display: none; }
+
+/* Collapsible boxes (chapter list and "On This Page"). They are always open on
+   wide screens and start closed on phones, so the chapter text comes first. */
+details.collapsible-box > summary {
+  display: none;
+}
+
+@media screen and (max-width: 1099px) {
+  .book .sidebar__right details.collapsible-box > summary {
+    display: block;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    font-family: $sans-serif;
+    font-weight: bold;
+    background: $primary-color;
+    border-radius: $border-radius;
+  }
+
+  .book .sidebar__right details.collapsible-box[open] > summary {
+    border-radius: $border-radius $border-radius 0 0;
+  }
+
+  .book .sidebar__right details.collapsible-box .toc .nav__title {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .sidebar .nav__list details.collapsible-box > summary {
+    display: block;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    font-family: $sans-serif;
+    font-weight: bold;
+    background: $primary-color;
+    border-radius: $border-radius;
+  }
+}
+
+details.collapsible-box > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.collapsible-box > summary::before {
+  content: "\25B8\00a0";
+}
+
+details.collapsible-box[open] > summary::before {
+  content: "\25BE\00a0";
+}
+
+/* Table of Contents page: chapter links styled like the sidebar, no bullets */
+.book .contents-list {
+  ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: $primary-color;
+    text-decoration: underline;
+  }
+}
+
+/* "On This Page": only the current section's subsections are shown */
+.book .toc__menu > li > ul {
+  display: none;
+}
+
+.book .toc__menu > li.toc-open > ul {
+  display: block;
+}
+
+/* Wide monitors: a little more space between the chapter list and the text.
+   The middle column keeps its width; it shifts right as a block. Phones and
+   smaller screens are unchanged. */
+@media screen and (min-width: 1400px) {
+  .page__inner-wrap:has(.book) {
+    margin-left: 1.5em;
+    margin-right: -1.5em;
+  }
+}
+
+/* Long equations scroll sideways instead of spilling past the text column. */
+.book mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+/* Phones: a long inline formula scrolls sideways instead of widening the page. */
+@media screen and (max-width: 600px) {
+  .book mjx-container:not([display="true"]) {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    vertical-align: middle;
+    padding: 2px 0;
+  }
+}
+
+/* "On This Page" box: same font, size, weight, and color as the chapter list. */
+.book .sidebar__right .toc__menu {
+  a {
+    font-family: $sans-serif;
+    font-size: 0.85rem;
+    font-weight: normal;
+    line-height: 1.35;
+    color: $text-color;
+  }
+
+  a:hover {
+    color: $primary-color;
+    text-decoration: underline;
+  }
+
+  a.toc-active {
+    color: $text-color;
+  }
+}
+
+/* Maps are wider than the supply and demand graphs. */
+.book figure.map img {
+  max-width: 640px;
+}
+
+/* Hover panel that shows a section's subsections beside the "On This Page" box */
+.toc-flyout {
+  display: none;
+  position: fixed;
+  z-index: 30;
+  width: 220px;
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  &.show {
+    display: block;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+    border-bottom: 1px solid $border-color;
+  }
+
+  li:last-child {
+    border-bottom: 0;
+  }
+
+  a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    font-family: $sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: $primary-color;
+    background: $lighter-gray;
+    text-decoration: underline;
+  }
+}
+
+/* The theme renders the left sidebar on its own layer (translate3d), which on
+   Windows draws its text thinner. Do the same for the "On This Page" box and the
+   hover panel so their text looks identical to the chapter list. */
+.book .sidebar__right > details,
+.toc-flyout {
+  -webkit-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
+}
+
+/* Full text width graphs, such as a line graph over time. */
+.book figure.wide img {
+  max-width: none;
+}
+
+/* Graphs with a key beside them: same text size as the 440px market graphs. */
+.book figure.keyed img {
+  max-width: 532px;
+}
+
+/* Small two-column tables: only as wide as their contents, and centered. */
+.book table.narrow {
+  width: auto;
+  margin-left: auto;
+  margin-right: auto;
+
+  th, td {
+    padding-right: 2em;
+  }
+}
+
+/* Footnotes: a small raised number in the text links down to the Footnotes
+   section; the arrow after each footnote links back up. */
+.book sup.fn-ref {
+  line-height: 0;
+  font-size: 0.75em;
+
+  a {
+    text-decoration: none;
+    padding: 0 0.1em;
+  }
+}
+
+.book .footnotes-list a.fn-back {
+  text-decoration: none;
+}
+
+/* Keep jump targets clear of the fixed top menu. */
+.book [id^="fn-"],
+.book [id^="fnref-"] {
+  scroll-margin-top: 100px;
+}
+
+/* Section numbers (12.1, 12.2, ...) on chapter pages, in the headings and in the
+   "On This Page" box. Set by `chapter:` in the page's front matter. Footnotes,
+   Key Terms and Practice Problems stay unnumbered. Subsections are not numbered. */
+.book[data-chapter] {
+  counter-reset: sec toc;
+
+  h2:not(#footnotes):not(#key-terms):not(#practice-problems) {
+    counter-increment: sec;
+
+    &::before {
+      content: var(--ch) "." counter(sec) "\00a0\00a0";
+    }
+  }
+
+  .toc__menu > li > a:not([href="#footnotes"]):not([href="#key-terms"]):not([href="#practice-problems"]) {
+    counter-increment: toc;
+
+    &::before {
+      content: var(--ch) "." counter(toc) "\00a0\00a0";
+    }
+  }
+}
+
+/* Links in the text (chapter links, footnote numbers and arrows, other in-text links) use the
+   site's main color, not the default link blue. */
+.book a.chapter-ref,
+.book sup.fn-ref a,
+.book a.fn-back,
+.book .page__content p a,
+.book p a {
+  color: $primary-color;
+  &:visited { color: $primary-color; }
+  &:hover { color: mix(#000, $primary-color, 25%); }
+}
+
+/* Interactive time-series chart (assets/js/time-chart.js). */
+.book .time-chart {
+  margin: 1.5em 0;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  svg text {
+    font-size: 15px;
+    fill: $text-color;
+  }
+
+  .grid { stroke: #e5e5e5; stroke-width: 1; }
+  .zero { stroke: #999; stroke-width: 1; }
+  .axis { stroke: $text-color; stroke-width: 1.5; }
+  .series { fill: none; stroke: $primary-color; stroke-width: 2; }
+  .shade { fill: #e3e3e3; }
+}
+
+.book .time-chart-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4em;
+  margin-bottom: 0.5em;
+
+  button {
+    font: inherit;
+    font-size: 0.8em;
+    padding: 0.2em 0.8em;
+    border: 1px solid $primary-color;
+    border-radius: 4px;
+    background: #fff;
+    color: $primary-color;
+    cursor: pointer;
+  }
+
+  button[aria-pressed="true"] {
+    background: $primary-color;
+    color: #fff;
+  }
+}
+
+.book .time-chart-slider {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 0.8em;
+
+  input { flex: 1; accent-color: $primary-color; }
+  span { white-space: nowrap; }
+}
+
+/* Numbered lists in the book text sit flush with the paragraphs, with paragraph spacing between items.
+   Practice problem parts and footnotes keep their own layout. */
+.book ol:not(.parts):not(.footnotes-list) {
+  margin-top: 0;
+  margin-left: 0;
+  padding-left: 0;
+  list-style-position: inside;
+
+  > li { margin-bottom: 1em; }
+  > li > p:first-child { display: inline; }
+}

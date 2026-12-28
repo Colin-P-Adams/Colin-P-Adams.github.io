@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.01]
+% Title
+\node[font=\bfseries] at (250,490) {Loanable Funds};
+% Axes
+\draw[thick,->] (0,0) -- (0,500) node[above] {Int Rate};
+\draw[thick,->] (0,0) -- (500,0) node[right] {Quantity};
+% Demand line: downward-sloping, slope = -1
+\draw[thick] (50,450) -- (450,50);
+% Supply line: upward-sloping, slope = +1
+\draw[thick] (50,50) -- (450,450);
+% Interest rate above the intersection
+\draw[dashed, thick] (0,325) -- (325,325);
+% Points where I* crosses demand (Q^D) and supply (Q^S)
+\filldraw[black] (175,325) circle (6pt);
+\filldraw[black] (325,325) circle (6pt);
+% Dashed lines down to quantity axis
+\draw[dashed, thick] (175,325) -- (175,0);
+\draw[dashed, thick] (325,325) -- (325,0);
+% Reserves: gap between Q^D and Q^S
+\draw[thick, <->] (175,360) -- (325,360);
+\node[above] at (250,360) {Reserves};
+% Curve labels
+\node[font=\bfseries] at (470,450) {S};
+\node[font=\bfseries] at (470,50) {D};
+% Axis labels
+\node[left] at (0,325) {$I^*$};
+\node[below] at (175,0) {$Q^D$};
+\node[below] at (325,0) {$Q^S$};
+\end{tikzpicture}

@@ -1,8 +1,11 @@
 {% include base_path %}
 {% assign navigation = site.data.navigation[include.nav] %}
+{% assign chapter_count = 0 %}
 
-<nav class="nav__list">
+<nav class="nav__list" aria-label="Chapters">
   {% if page.sidebar.title %}<header><h4 class="nav__title" style="padding: 0;">{{ page.sidebar.title }}</h4></header>{% endif %}
+  <details class="collapsible-box" open>
+  <summary>Chapters</summary>
   <ul>
     {% for nav in navigation %}
       <li>
@@ -14,9 +17,9 @@
             {% assign domain = base_path %}
           {% endif %}
 
-          <a href="{{ domain }}{{ nav.url }}"><span class="nav__sub-title">{{ nav.title }}</span></a>
+          <a href="{{ domain }}{{ nav.url }}"><span class="nav__sub-title {{ nav.class }}">{{ nav.title }}</span></a>
         {% else %}
-          <span class="nav__sub-title">{{ nav.title }}</span>
+          <span class="nav__sub-title {{ nav.class }}">{{ nav.title }}</span>
         {% endif %}
 
         {% if nav.children != null %}
@@ -36,11 +39,13 @@
               {% assign active = "" %}
             {% endif %}
 
-            <li><a href="{{ domain }}{{ child.url }}" class="{{ active }}">{{ child.title }}</a></li>
+            {% if child.chapter %}{% assign chapter_count = chapter_count | plus: 1 %}{% endif %}
+            <li><a href="{{ domain }}{{ child.url }}" class="{{ active }}">{% if child.chapter %}{{ chapter_count }}. {% endif %}{{ child.title }}</a></li>
           {% endfor %}
         </ul>
         {% endif %}
       </li>
     {% endfor %}
   </ul>
+  </details>
 </nav>
