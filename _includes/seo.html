@@ -41,8 +41,22 @@
 {% endif %}
 
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
-<meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page_title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<!-- Text and picture shown when someone shares a link -->
+{% if page.url == "/" %}
+  {% assign share_title = site.author.name %}
+{% else %}
+  {% assign share_title = page_title | default: page.title | default: site.title | append: " | " | append: site.author.name %}
+{% endif %}
+<meta property="og:site_name" content="{{ site.author.name }}">
+<meta property="og:title" content="{{ share_title | strip_html | strip_newlines | strip | escape_once }}">
+{% unless page.date %}<meta property="og:type" content="website">{% endunless %}
+{% unless page.header.image or page.header.overlay_image %}
+<meta property="og:image" content="{{ base_path }}/images/link-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.author.name }}">
+{% endunless %}
+<meta name="twitter:card" content="summary_large_image">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">

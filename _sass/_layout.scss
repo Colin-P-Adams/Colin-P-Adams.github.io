@@ -1,0 +1,106 @@
+/* ==========================================================================
+   PAGE LAYOUT
+   Replaces the template's fixed 925px / 1280px containers. Every width on the
+   site is set here.
+   ========================================================================== */
+
+:root {
+  --site-width: clamp(1280px, 62.5vw, 1600px);  /* 1280px up to a 2048px window, then grows to 1600px at 2560px */
+  --sidebar-width: 250px;   /* photo and links column */
+  --sidebar-gap: 14px;      /* space between that column and the text */
+  --post-width: 770px;      /* longest line in blog posts */
+}
+
+#main,
+.masthead__inner-wrap,
+.page__footer footer {
+  max-width: var(--site-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1em;
+  padding-right: 1em;
+}
+
+/* Phones and tablets: no photo, title and Links strip */
+@media screen and (max-width: 1023px) {
+  .sidebar:not(:has(.nav__list)) {
+    display: none;
+  }
+}
+
+/* Laptops and up: side column plus text */
+@media screen and (min-width: 1024px) {
+  #main.has-sidebar {
+    display: grid;
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+    column-gap: var(--sidebar-gap);
+    align-items: start;
+
+    &::after {
+      content: none;
+    }
+
+    > * {
+      grid-column: 2;
+    }
+
+    > .sidebar {
+      grid-column: 1;
+      grid-row: 1 / span 10;
+      position: sticky;
+      top: calc(#{$masthead-height} + 2em);
+      max-height: calc(100vh - #{$masthead-height} - 2em);
+      overflow-y: auto;
+      margin-bottom: -7em;  /* short pages such as Contact do not scroll */
+    }
+
+    > .page {
+      max-width: var(--post-width);
+    }
+  }
+}
+
+/* Home page: always centered */
+#main:not(.has-sidebar) > .page {
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Top menu: every link stays visible, spread evenly across phones */
+.nav-short {
+  display: none;
+}
+
+@media screen and (max-width: 639px) {
+  .nav-full {
+    display: none;
+  }
+
+  .nav-short {
+    display: inline;
+  }
+
+  .greedy-nav .visible-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    li {
+      display: block;
+      padding-right: 0;
+    }
+
+    a {
+      margin: 0;
+    }
+  }
+}
+
+/* The smallest phones */
+@media screen and (max-width: 359px) {
+  .greedy-nav .visible-links {
+    font-size: 14px;
+    line-height: 24px;
+  }
+}

@@ -15,6 +15,7 @@ main:
   #  url: /posts/
 
   - title: "Curriculum Vitae"
+    short_title: "CV"   # shown on phones
     url: /cv/  
 
   - title: "Contact"

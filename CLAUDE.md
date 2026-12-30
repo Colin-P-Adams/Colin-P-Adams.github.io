@@ -17,7 +17,8 @@ asks. The rest of the book's code is still in place (`_includes/money-and-bankin
 1. **Writing style:** no em dashes anywhere. Concise, direct, confident. No filler, no redundancy between sections.
 2. **Show before changing the look.** For any visual or layout change, build locally and send preview screenshots
    (before and after) first, then publish once Colin says yes. Number your options and thoughts.
-3. **Phones must not change** unless Colin asks. The mobile layout is approved as is.
+3. **Phones must not change** unless Colin asks. Approved Dec 30, 2026: all five menu links always visible (no menu button), and no photo,
+   title and Links strip above the page (the profile links are on the home page).
 4. **Keep few font styles and sizes.**
 5. **Accessibility may never change how the page looks.** Alt text, ARIA labels and hidden screen reader text are
    fine; anything visible is not (e.g., the footer's #777 gray was left as is). Every figure needs descriptive alt
@@ -30,12 +31,22 @@ asks. The rest of the book's code is still in place (`_includes/money-and-bankin
   Custom domain in `CNAME` (`colinpadams.com`). Site settings, the author sidebar (photo, bio, links), plugins and
   per-folder defaults are in `_config.yml`.
 - **Header menu:** `_data/navigation.yml` → `main` (Research, Teaching, Curriculum Vitae, Contact; Posts is commented
-  out). "Home" is the site title.
+  out). "Home" is the site title. `short_title` is the label used on phones ("CV"). Every link is always visible; a new link must
+  still fit at 320 px wide.
+- **Page width and screen sizes:** all in `_sass/_layout.scss` (Dec 30, 2026), which replaced the template's fixed 925px and 1280px containers.
+  `--site-width` is 1280px on screens up to 2048px wide, then grows to 1600px at 2560px (Colin's choice). One page can differ
+  with `width: 1500px` (any size, or `none`) in its front matter; the header and footer keep the site width. The side column shows from 1024px up.
+- **Home page:** always centered, content at most 980px wide.
+- **Site address:** `url` in `_config.yml` is `https://colinpadams.com`, never the github.io address (every click would redirect).
+- **Tab icon:** the CA monogram. `images/favicon.svg` is teal in light mode and white in dark mode; `images/favicon.ico` is the fallback;
+  `images/apple-touch-icon.png` is for phone home screens.
+- **Shared links** (texts, email, social media) show `images/link-preview.png` (monogram and name on white) and "Page | Colin P. Adams", set in
+  `_includes/seo.html`.
 - **Main pages** are written by hand in `_pages/` (mostly HTML inside Markdown files). Edit them directly:
 
 | Page | File | Notes |
 |---|---|---|
-| Home `/` | `_pages/home.md` | Custom full-width layout with its own `<style>` block; photo `images/8-5-26 (No Button).png`; social links |
+| Home `/` | `_pages/home.md` | Custom layout with its own `<style>` block; photo `images/8-5-26 (No Button).png`; social links |
 | Research `/research/` | `_pages/research.html` | Fields, working papers, published papers, RA work, presentations by year. Abstracts use `<details class="abstract-toggle">` (styled in the page). Paper PDFs in `papers/` |
 | Teaching `/teaching/` | `_pages/teaching.html` | GCSU courses (Personal Finance, Money and Banking) and FSU courses, each with Syllabus / Materials / other links; student comments. Files in `teaching/` (`syllabi/`, `evaluations/`, course PDFs) |
 | Personal Finance Resources | `_pages/personal-finance-resources.html` | Linked from Teaching ("Resources") |
@@ -62,7 +73,7 @@ asks. The rest of the book's code is still in place (`_includes/money-and-bankin
 ## How to work
 
 - **Preview locally:** build with `bundle exec jekyll build` and an extra config that sets `url: "http://localhost:4000"` (so the preview uses
-  local CSS), serve it on port 4000, and screenshot at 1920, 1280 and 390 px wide.
+  local CSS), serve it on port 4000, and screenshot at 2560, 1920, 1280, 1100, 768, 390 and 320 px wide.
 - **Push:** `git -c push.negotiate=true push origin HEAD:master`. GitHub Pages rebuilds in
   about a minute; check the live page.
 - **Gotchas:**

@@ -3,11 +3,7 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav" aria-label="Main">
-        <button>
-          <div class="navicon"></div>
-        </button>
-
+      <nav class="greedy-nav" aria-label="Main">
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg">
             <a href="{{ base_path }}/">{{ site.title }}</a>
@@ -20,12 +16,14 @@
               {% assign domain = base_path %}
             {% endif %}
             <li class="masthead__menu-item">
+              {% if link.short_title %}
+              <a href="{{ domain }}{{ link.url }}"><span class="nav-full">{{ link.title }}</span><span class="nav-short">{{ link.short_title }}</span></a>
+              {% else %}
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
+              {% endif %}
             </li>
           {% endfor %}
         </ul>
-
-        <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
   </div>

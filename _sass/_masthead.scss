@@ -17,14 +17,10 @@
   z-index: 20;
 
   &__inner-wrap {
-    @include container;
     @include clearfix;
-    padding: 1em 1em 1em;
+    padding-top: 1em;
+    padding-bottom: 1em;
     font-family: $sans-serif-narrow;
-
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
 
     nav {
       z-index: 10;

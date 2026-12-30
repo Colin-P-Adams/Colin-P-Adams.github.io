@@ -3,7 +3,7 @@ layout: default
 author_profile: false
 ---
 
-<div id="main" role="main">
+<div id="main" role="main"{% if page.author_profile or page.sidebar %} class="has-sidebar"{% endif %}{% if page.width %} style="--site-width: {{ page.width }}"{% endif %}>
   {% include sidebar.html %}
 
   <div class="archive">
